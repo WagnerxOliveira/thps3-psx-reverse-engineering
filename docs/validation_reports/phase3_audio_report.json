@@ -1,0 +1,11 @@
+{
+  "gate": "Phase 3 Audio & SFX Extraction",
+  "total_jobs": 535,
+  "ffprobe_passed": 535,
+  "failed": 0,
+  "fail_sample": [],
+  "soundtrack_tracks": 12,
+  "level_ambience_tracks": 9,
+  "sfx_vab_samples": 514,
+  "total_mp3_bytes": 95218042
+}

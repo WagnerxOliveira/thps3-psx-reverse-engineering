@@ -1,0 +1,16 @@
+id,name,type,psx,psx_wad_offset_hex,object_count,exported_triangles,exported_vertices,texture_count,width_x_m,depth_z_m,height_y_m,footprint_area_m2,glb_size_bytes
+foundry,Foundry,career,aafoun.psx,0x1DD6000,650,11546,24488,103,219.97,559.19,162.53,123006.2,1084648
+los_angeles,Los Angeles,career,aala.psx,0x1C86800,573,11176,25546,122,550.87,497.74,146.04,274189.0,1171416
+rio,Rio De Janeiro,competition,aario.psx,0x2137800,666,10268,22884,149,588.32,779.58,260.83,458645.9,1094532
+suburbia,Suburbia,career,aaburb.psx,0x1941000,478,11252,26432,122,1265.13,1417.32,129.73,1793096.0,1141004
+airport,Airport,career,aaair.psx,0x1B5D000,624,11857,26065,140,637.13,1128.77,215.95,719171.0,1061948
+skater_island,Skater Island,competition,aaskil.psx,0x2014800,554,11280,25086,113,850.93,558.09,375.84,474892.6,1055488
+canada,Canada,career,aacana.psx,0x1A70000,516,10500,24408,122,657.53,708.43,163.13,465815.4,1053548
+tokyo,Tokyo,competition,aajap.psx,0x1EF4000,762,9575,22291,86,277.39,568.87,214.26,157797.7,872308
+downhill,Downhill,career_ps1_exclusive,aadnhl.psx,0x182E800,674,11032,24378,117,407.33,1738.49,677.0,708132.7,978536
+new_york,New York (Hidden/Bonus),bonus_hidden,skny.psx,0x21D9000,1218,9739,21247,178,629.18,1158.28,256.64,728770.4,1063936
+skateshop,Skateshop / Hangar (Frontend),frontend,skhan.psx,0x0166000,470,5254,11708,0,478.02,312.19,207.51,149234.5,251340
+park_theme_1,Create-A-Park Theme 1,park_editor,sked1.psx,0x2300800,151,7260,15176,84,402.72,322.14,137.29,129729.6,697592
+park_theme_2,Create-A-Park Theme 2,park_editor,sked2.psx,0x2388000,151,7260,15176,91,402.72,322.14,137.29,129729.6,710380
+park_theme_3,Create-A-Park Theme 3,park_editor,sked3.psx,0x241F000,151,7260,15176,103,402.72,322.14,137.29,129729.6,681432
+park_theme_4,Create-A-Park Theme 4,park_editor,sked4.psx,0x24B3000,151,7260,15176,100,402.72,322.14,137.29,129729.6,674512

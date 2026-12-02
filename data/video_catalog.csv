@@ -1,0 +1,20 @@
+id,title,category,source_file,lba_start,lba_end,raw_offset_hex,width,height,fps,frame_count,duration_sec,has_audio,mp4_size_bytes
+str_intro,Opening Intro,intro,INTRO.STR,20318,35687,0x02D92FA0,320,240,15.0,1537,102.47,True,11918573
+str_activ,Activision Logo,logo,ACTIV.STR,35688,37287,0x0500CB80,320,240,15.0,160,10.67,True,434450
+str_logo,Neversoft / O2 Logo,logo,LOGO.STR,37288,40311,0x053A3780,320,240,15.0,302,20.16,True,841937
+str_shaba,Shaba Games Logo,logo,SHABA.STR,40312,41143,0x05A6BE80,320,240,15.0,82,5.55,True,374626
+str_hawk,Tony Hawk — Pro Video,pro_video,X/HAWK.STR,170105,177768,0x17D8D7B0,320,240,15.0,765,51.09,True,5772158
+str_bails02,Bails Video #2,bails,X/BAILS02.STR,177769,184680,0x18EBE4B0,320,240,15.0,690,46.08,True,6158170
+str_bam,Bam Margera — Pro Video,pro_video,X/BAM.STR,184681,192488,0x19E3F4B0,320,240,15.0,780,52.05,True,5356566
+str_caballer,Steve Caballero — Pro Video,pro_video,X/CABALLER.STR,192489,200224,0x1AFC2CB0,320,240,15.0,772,51.57,True,7716076
+str_campbell,Kareem Campbell — Pro Video,pro_video,X/CAMPBELL.STR,200225,208032,0x1C11CF30,320,240,15.0,780,52.05,True,7183955
+str_glifberg,Rune Glifberg — Pro Video,pro_video,X/GLIFBERG.STR,208033,215840,0x1D2A0730,320,240,15.0,780,52.05,True,6229297
+str_bails01,Bails Video #1,bails,X/BAILS01.STR,215841,222600,0x1E423F30,320,240,15.0,675,45.07,True,6597982
+str_koston,Eric Koston — Pro Video,pro_video,X/KOSTON.STR,222601,230264,0x1F34DAB0,320,240,15.0,765,51.09,True,6687730
+str_lasek,Bucky Lasek — Pro Video,pro_video,X/LASEK.STR,230265,238072,0x2047E7B0,320,240,15.0,780,52.05,True,6061807
+str_mullen,Rodney Mullen — Pro Video,pro_video,X/MULLEN.STR,238073,245736,0x21601FB0,320,240,15.0,765,51.09,True,6329717
+str_muska,Chad Muska — Pro Video,pro_video,X/MUSKA.STR,245737,253544,0x22732CB0,320,240,15.0,780,52.05,True,6099690
+str_reynolds,Andrew Reynolds — Pro Video,pro_video,X/REYNOLDS.STR,253545,261208,0x238B64B0,320,240,15.0,765,51.09,True,7203860
+str_rowley,Geoff Rowley — Pro Video,pro_video,X/ROWLEY.STR,261209,268872,0x249E71B0,320,240,15.0,765,51.09,True,6157502
+str_steamer,Elissa Steamer — Pro Video,pro_video,X/STEAMER.STR,268873,276608,0x25B17EB0,320,240,15.0,773,51.57,True,6951195
+str_thomas,Jamie Thomas — Pro Video,pro_video,X/THOMAS.STR,276609,284272,0x26C72130,320,240,15.0,765,51.09,True,7769975

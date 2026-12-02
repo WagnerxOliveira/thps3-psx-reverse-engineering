@@ -1,0 +1,4514 @@
+{
+  "disc_id": "SLUS-01419",
+  "total_tricks": 175,
+  "tricks": [
+    {
+      "slot_offset_hex": "0x0702",
+      "bytecode_offset_hex": "0x4D84",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        2,
+        4,
+        10
+      ],
+      "combo": "\u2193 + \u2192 + \u25a1",
+      "name": "360 flip backfoot flip",
+      "short_name": "360 flip backfoot flip",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 1500,
+      "raw_bytes_hex": "0300020004000a00844d1980",
+      "assigned_skaters": [
+        "Chad Muska"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0157584",
+      "verification_status": "binary_parsed",
+      "trick_id": 0
+    },
+    {
+      "slot_offset_hex": "0x0428",
+      "bytecode_offset_hex": "0x503D",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        3,
+        1,
+        10
+      ],
+      "combo": "\u2190 + \u2191 + \u25a1",
+      "name": "540 Flip",
+      "short_name": "540 Flip",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 1250,
+      "raw_bytes_hex": "0300030001000a003d501980",
+      "assigned_skaters": [
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x015783D",
+      "verification_status": "binary_parsed",
+      "trick_id": 1
+    },
+    {
+      "slot_offset_hex": "0x0D06",
+      "bytecode_offset_hex": "0x6541",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        1,
+        3,
+        10
+      ],
+      "combo": "\u2191 + \u2190 + \u25a1",
+      "name": "540 TailWhip",
+      "short_name": "540 TailWhip",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 1500,
+      "raw_bytes_hex": "0300010003000a0041651980",
+      "assigned_skaters": [
+        "Bam Margera"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0158D41",
+      "verification_status": "binary_parsed",
+      "trick_id": 2
+    },
+    {
+      "slot_offset_hex": "0x0A0A",
+      "bytecode_offset_hex": "0x58B2",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        2,
+        4,
+        10
+      ],
+      "combo": "\u2193 + \u2192 + \u25a1",
+      "name": "Air Casper",
+      "short_name": "Air Casper",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 1250,
+      "raw_bytes_hex": "0300020004000a00b2581980",
+      "assigned_skaters": [
+        "Geoff Rowley"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01580B2",
+      "verification_status": "binary_parsed",
+      "trick_id": 3
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x66B0",
+      "flags_hex": "0x8000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "BS Grab BackFlip",
+      "short_name": "BS Grab BackFlip",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 0,
+      "raw_bytes_hex": "0b7b42532047726162204261636b466c69707d0036a2000a",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0158EB0",
+      "verification_status": "binary_parsed",
+      "trick_id": 4
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x69D9",
+      "flags_hex": "0x8000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "Backflip",
+      "short_name": "Backflip",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 4000,
+      "raw_bytes_hex": "0b7b4261636b666c69707d000aa00f013a00022b00000010",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01591D9",
+      "verification_status": "binary_parsed",
+      "trick_id": 5
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x38E1",
+      "flags_hex": "0x8000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "Beni F-flip. Crooks",
+      "short_name": "Beni F-flip. Crooks",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 0,
+      "raw_bytes_hex": "507b42656e6920462d666c69702e2043726f6f6b737d001d",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01560E1",
+      "verification_status": "binary_parsed",
+      "trick_id": 6
+    },
+    {
+      "slot_offset_hex": "0x17A2",
+      "bytecode_offset_hex": "0x4CD1",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        3,
+        4,
+        10
+      ],
+      "combo": "\u2190 + \u2192 + \u25a1",
+      "name": "Claw Punch",
+      "short_name": "Stalefish BackFlip",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 3500,
+      "raw_bytes_hex": "0300030004000a00d14c1980",
+      "assigned_skaters": [
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01574D1",
+      "verification_status": "binary_parsed",
+      "trick_id": 7
+    },
+    {
+      "slot_offset_hex": "0x19F0",
+      "bytecode_offset_hex": "0x4FC8",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        4,
+        2,
+        10
+      ],
+      "combo": "\u2192 + \u2193 + \u25a1",
+      "name": "Double Hardflip",
+      "short_name": "Double Hardflip",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 1500,
+      "raw_bytes_hex": "0300040002000a00c84f1980",
+      "assigned_skaters": [
+        "Selectable Pool (Create-A-Skater / Edit Tricks)"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01577C8",
+      "verification_status": "binary_parsed",
+      "trick_id": 8
+    },
+    {
+      "slot_offset_hex": "0x0108",
+      "bytecode_offset_hex": "0x5900",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        3,
+        2,
+        10
+      ],
+      "combo": "\u2190 + \u2193 + \u25a1",
+      "name": "Double KF to Indy",
+      "short_name": "Double KF to Indy",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 1250,
+      "raw_bytes_hex": "0300030002000a0000591980",
+      "assigned_skaters": [
+        "Tony Hawk"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0158100",
+      "verification_status": "binary_parsed",
+      "trick_id": 9
+    },
+    {
+      "slot_offset_hex": "0x0624",
+      "bytecode_offset_hex": "0x53D3",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        1,
+        1,
+        10
+      ],
+      "combo": "\u2191 + \u2191 + \u25a1",
+      "name": "Front Foot Impossible",
+      "short_name": "Front Foot Impos.",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 700,
+      "raw_bytes_hex": "0300010001000a00d3531400",
+      "assigned_skaters": [
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Rune Glifberg",
+        "Bucky Lasek",
+        "Rodney Mullen",
+        "Elissa Steamer",
+        "Bam Margera",
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3",
+        "Officer Dick"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0157BD3",
+      "verification_status": "binary_parsed",
+      "trick_id": 10
+    },
+    {
+      "slot_offset_hex": "0x1A74",
+      "bytecode_offset_hex": "0x576B",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        3,
+        2,
+        10
+      ],
+      "combo": "\u2190 + \u2193 + \u25a1",
+      "name": "Front-Back Kickflip",
+      "short_name": "Hflip. Varial Lien",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 1000,
+      "raw_bytes_hex": "0300030002000a006b571980",
+      "assigned_skaters": [
+        "Selectable Pool (Create-A-Skater / Edit Tricks)"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0157F6B",
+      "verification_status": "binary_parsed",
+      "trick_id": 11
+    },
+    {
+      "slot_offset_hex": "0x028C",
+      "bytecode_offset_hex": "0x4E98",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        1,
+        2,
+        10
+      ],
+      "combo": "\u2191 + \u2193 + \u25a1",
+      "name": "Gazelle UnderFlip",
+      "short_name": "Gazelle UnderFlip",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 1500,
+      "raw_bytes_hex": "0300010002000a00984e1980",
+      "assigned_skaters": [
+        "Rodney Mullen"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0157698",
+      "verification_status": "binary_parsed",
+      "trick_id": 12
+    },
+    {
+      "slot_offset_hex": "0x1A38",
+      "bytecode_offset_hex": "0x4F50",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        2,
+        1,
+        10
+      ],
+      "combo": "\u2193 + \u2191 + \u25a1",
+      "name": "Ghetto Bird",
+      "short_name": "Ghetto Bird",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 1750,
+      "raw_bytes_hex": "0300020001000a00504f1980",
+      "assigned_skaters": [
+        "Selectable Pool (Create-A-Skater / Edit Tricks)"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0157750",
+      "verification_status": "binary_parsed",
+      "trick_id": 13
+    },
+    {
+      "slot_offset_hex": "0x19E4",
+      "bytecode_offset_hex": "0x59E9",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        4,
+        3,
+        10
+      ],
+      "combo": "\u2192 + \u2190 + \u25a1",
+      "name": "Half Flip Casper",
+      "short_name": "Half Flip Casper",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 1250,
+      "raw_bytes_hex": "0300040003000a00e9591980",
+      "assigned_skaters": [
+        "Selectable Pool (Create-A-Skater / Edit Tricks)"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01581E9",
+      "verification_status": "binary_parsed",
+      "trick_id": 14
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x7654",
+      "flags_hex": "0x8000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "Handstand 5-0 360 flip",
+      "short_name": "Handstand 5-0 360 flip",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 0,
+      "raw_bytes_hex": "507b48616e647374616e6420352d302033363020666c6970",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0159E54",
+      "verification_status": "binary_parsed",
+      "trick_id": 15
+    },
+    {
+      "slot_offset_hex": "0x1192",
+      "bytecode_offset_hex": "0x4F84",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        3,
+        4,
+        10
+      ],
+      "combo": "\u2190 + \u2192 + \u25a1",
+      "name": "Hardflip Late Flip",
+      "short_name": "Hardflip Late Flip",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 1500,
+      "raw_bytes_hex": "0300030004000a00844f1980",
+      "assigned_skaters": [
+        "Andrew Reynolds"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0157784",
+      "verification_status": "binary_parsed",
+      "trick_id": 16
+    },
+    {
+      "slot_offset_hex": "0x1930",
+      "bytecode_offset_hex": "0x5807",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        6,
+        10
+      ],
+      "combo": "\u2197 + \u25a1",
+      "name": "Heelflip Varial Lien",
+      "short_name": "Hflip. Varial Lien",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 800,
+      "raw_bytes_hex": "020006000a0007581400",
+      "assigned_skaters": [
+        "Selectable Pool (Create-A-Skater / Edit Tricks)"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0158007",
+      "verification_status": "binary_parsed",
+      "trick_id": 17
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x580D",
+      "flags_hex": "0x8000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "Hflip. Varial Lien",
+      "short_name": "Hflip. Varial Lien",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 0,
+      "raw_bytes_hex": "507b48666c69702e2056617269616c204c69656e7d000b48",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x015800D",
+      "verification_status": "binary_parsed",
+      "trick_id": 18
+    },
+    {
+      "slot_offset_hex": "0x1A5C",
+      "bytecode_offset_hex": "0x599D",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        3,
+        4,
+        10
+      ],
+      "combo": "\u2190 + \u2192 + \u25a1",
+      "name": "Hospital Flip",
+      "short_name": "Hospital Flip",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 1250,
+      "raw_bytes_hex": "0300030004000a009d591980",
+      "assigned_skaters": [
+        "Selectable Pool (Create-A-Skater / Edit Tricks)"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x015819D",
+      "verification_status": "binary_parsed",
+      "trick_id": 19
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x6668",
+      "flags_hex": "0x8000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "Indy BackFlip",
+      "short_name": "Indy BackFlip",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 0,
+      "raw_bytes_hex": "0b7b496e6479204261636b466c69707d0036a2000aa00f01",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0158E68",
+      "verification_status": "binary_parsed",
+      "trick_id": 20
+    },
+    {
+      "slot_offset_hex": "0x01D2",
+      "bytecode_offset_hex": "0x534C",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        6,
+        10
+      ],
+      "combo": "\u2197 + \u25a1",
+      "name": "Inward Heelflip",
+      "short_name": "Front Foot Impos.",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 350,
+      "raw_bytes_hex": "020006000a004c531400",
+      "assigned_skaters": [
+        "Tony Hawk",
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Rune Glifberg",
+        "Eric Koston",
+        "Bucky Lasek",
+        "Rodney Mullen",
+        "Chad Muska",
+        "Andrew Reynolds",
+        "Geoff Rowley",
+        "Elissa Steamer",
+        "Jamie Thomas",
+        "Bam Margera",
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3",
+        "Officer Dick",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0157B4C",
+      "verification_status": "binary_parsed",
+      "trick_id": 21
+    },
+    {
+      "slot_offset_hex": "0x0562",
+      "bytecode_offset_hex": "0x5949",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        4,
+        1,
+        10
+      ],
+      "combo": "\u2192 + \u2191 + \u25a1",
+      "name": "KF Superman Tailgrab ",
+      "short_name": "KF Superman Tailgrab ",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 2000,
+      "raw_bytes_hex": "0300040001000a0049591980",
+      "assigned_skaters": [
+        "Steve Caballero"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0158149",
+      "verification_status": "binary_parsed",
+      "trick_id": 22
+    },
+    {
+      "slot_offset_hex": "0x1A14",
+      "bytecode_offset_hex": "0x5866",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        3,
+        2,
+        10
+      ],
+      "combo": "\u2190 + \u2193 + \u25a1",
+      "name": "Kickflip 1 Foot Tail",
+      "short_name": "Kickflip 1 Foot Tail",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 1250,
+      "raw_bytes_hex": "0300030002000a0066581980",
+      "assigned_skaters": [
+        "Selectable Pool (Create-A-Skater / Edit Tricks)"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0158066",
+      "verification_status": "binary_parsed",
+      "trick_id": 23
+    },
+    {
+      "slot_offset_hex": "0x1A08",
+      "bytecode_offset_hex": "0x4E16",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        2,
+        4,
+        10
+      ],
+      "combo": "\u2193 + \u2192 + \u25a1",
+      "name": "Laser Flip",
+      "short_name": "Laser Flip",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 1500,
+      "raw_bytes_hex": "0300020004000a00164e1980",
+      "assigned_skaters": [
+        "Selectable Pool (Create-A-Skater / Edit Tricks)"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0157616",
+      "verification_status": "binary_parsed",
+      "trick_id": 24
+    },
+    {
+      "slot_offset_hex": "0x100E",
+      "bytecode_offset_hex": "0x6433",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        4,
+        2,
+        10
+      ],
+      "combo": "\u2192 + \u2193 + \u25a1",
+      "name": "Misty Flip",
+      "short_name": "Misty Flip",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 3500,
+      "raw_bytes_hex": "0300040002000a0033641980",
+      "assigned_skaters": [
+        "Bucky Lasek"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0158C33",
+      "verification_status": "binary_parsed",
+      "trick_id": 25
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x6983",
+      "flags_hex": "0x8000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "Mute Backflip",
+      "short_name": "Mute Backflip",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 4500,
+      "raw_bytes_hex": "0b7b4d757465204261636b666c69707d000a941101890002",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0159183",
+      "verification_status": "binary_parsed",
+      "trick_id": 26
+    },
+    {
+      "slot_offset_hex": "0x0298",
+      "bytecode_offset_hex": "0x4E52",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        3,
+        1,
+        10
+      ],
+      "combo": "\u2190 + \u2191 + \u25a1",
+      "name": "Nollieflip Underflip",
+      "short_name": "Nollieflip Underflip",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 1500,
+      "raw_bytes_hex": "0300030001000a00524e1980",
+      "assigned_skaters": [
+        "Rodney Mullen"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0157652",
+      "verification_status": "binary_parsed",
+      "trick_id": 27
+    },
+    {
+      "slot_offset_hex": "0x1A68",
+      "bytecode_offset_hex": "0x69A7",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        3,
+        2,
+        10
+      ],
+      "combo": "\u2190 + \u2193 + \u25a1",
+      "name": "Rocket Backflip",
+      "short_name": "Rocket Backflip",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 4000,
+      "raw_bytes_hex": "0300030002000a00a7691980",
+      "assigned_skaters": [
+        "Selectable Pool (Create-A-Skater / Edit Tricks)"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01591A7",
+      "verification_status": "binary_parsed",
+      "trick_id": 28
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x6856",
+      "flags_hex": "0x8000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "Rodeo Flip",
+      "short_name": "Rodeo Flip",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 5000,
+      "raw_bytes_hex": "0b7b526f64656f20466c69707d000a88133b016b00022b00",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0159056",
+      "verification_status": "binary_parsed",
+      "trick_id": 29
+    },
+    {
+      "slot_offset_hex": "0x0154",
+      "bytecode_offset_hex": "0x53AB",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        1,
+        1,
+        10
+      ],
+      "combo": "\u2191 + \u2191 + \u25a1",
+      "name": "Sal Flip",
+      "short_name": "Front Foot Impos.",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 900,
+      "raw_bytes_hex": "0300010001000a00ab531400",
+      "assigned_skaters": [
+        "Tony Hawk",
+        "Rune Glifberg",
+        "Eric Koston",
+        "Bucky Lasek",
+        "Chad Muska",
+        "Andrew Reynolds",
+        "Geoff Rowley",
+        "Jamie Thomas",
+        "Bam Margera",
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0157BAB",
+      "verification_status": "binary_parsed",
+      "trick_id": 30
+    },
+    {
+      "slot_offset_hex": "0x0B8E",
+      "bytecode_offset_hex": "0x506A",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        4,
+        1,
+        10
+      ],
+      "combo": "\u2192 + \u2191 + \u25a1",
+      "name": "Shove It Rewind",
+      "short_name": "Shove It Rewind",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 1250,
+      "raw_bytes_hex": "0300040001000a006a501980",
+      "assigned_skaters": [
+        "Jamie Thomas"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x015786A",
+      "verification_status": "binary_parsed",
+      "trick_id": 31
+    },
+    {
+      "slot_offset_hex": "0x087A",
+      "bytecode_offset_hex": "0x4F1C",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        4,
+        3,
+        10
+      ],
+      "combo": "\u2192 + \u2190 + \u25a1",
+      "name": "Slamma Jamma",
+      "short_name": "Slamma Jamma",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 1750,
+      "raw_bytes_hex": "0300040003000a001c4f1980",
+      "assigned_skaters": [
+        "Eric Koston"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x015771C",
+      "verification_status": "binary_parsed",
+      "trick_id": 32
+    },
+    {
+      "slot_offset_hex": "0x0886",
+      "bytecode_offset_hex": "0x4D24",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        2,
+        4,
+        10
+      ],
+      "combo": "\u2193 + \u2192 + \u25a1",
+      "name": "Stalefish BackFlip",
+      "short_name": "Stalefish BackFlip",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 3500,
+      "raw_bytes_hex": "0300020004000a00244d1980",
+      "assigned_skaters": [
+        "Eric Koston"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0157524",
+      "verification_status": "binary_parsed",
+      "trick_id": 33
+    },
+    {
+      "slot_offset_hex": "0x1A20",
+      "bytecode_offset_hex": "0x4EDB",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        1,
+        4,
+        10
+      ],
+      "combo": "\u2191 + \u2192 + \u25a1",
+      "name": "Triple Heelflip",
+      "short_name": "Triple Heelflip",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 1500,
+      "raw_bytes_hex": "0300010004000a00db4e1980",
+      "assigned_skaters": [
+        "Selectable Pool (Create-A-Skater / Edit Tricks)"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01576DB",
+      "verification_status": "binary_parsed",
+      "trick_id": 34
+    },
+    {
+      "slot_offset_hex": "0x19CC",
+      "bytecode_offset_hex": "0x5009",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        1,
+        3,
+        10
+      ],
+      "combo": "\u2191 + \u2190 + \u25a1",
+      "name": "Triple Kickflip",
+      "short_name": "Triple Kickflip",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 1250,
+      "raw_bytes_hex": "0300010003000a0009501980",
+      "assigned_skaters": [
+        "Selectable Pool (Create-A-Skater / Edit Tricks)"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0157809",
+      "verification_status": "binary_parsed",
+      "trick_id": 35
+    },
+    {
+      "slot_offset_hex": "0x016C",
+      "bytecode_offset_hex": "0x5385",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        3,
+        3,
+        10
+      ],
+      "combo": "\u2190 + \u2190 + \u25a1",
+      "name": "Varial",
+      "short_name": "Front Foot Impos.",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 900,
+      "raw_bytes_hex": "0300030003000a0085531400",
+      "assigned_skaters": [
+        "Tony Hawk"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0157B85",
+      "verification_status": "binary_parsed",
+      "trick_id": 36
+    },
+    {
+      "slot_offset_hex": "0x0D12",
+      "bytecode_offset_hex": "0x4DD9",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        2,
+        1,
+        10
+      ],
+      "combo": "\u2193 + \u2191 + \u25a1",
+      "name": "the Jackass",
+      "short_name": "the Jackass",
+      "category": "flip",
+      "is_special": true,
+      "base_score": 1750,
+      "raw_bytes_hex": "0300020001000a00d94d1980",
+      "assigned_skaters": [
+        "Bam Margera"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01575D9",
+      "verification_status": "binary_parsed",
+      "trick_id": 37
+    },
+    {
+      "slot_offset_hex": "0x0120",
+      "bytecode_offset_hex": "0x64FA",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        1,
+        2,
+        9
+      ],
+      "combo": "\u2191 + \u2193 + \u25cb",
+      "name": "1234 air",
+      "short_name": "1234 air",
+      "category": "grab",
+      "is_special": true,
+      "base_score": 1500,
+      "raw_bytes_hex": "0300010002000900fa641980",
+      "assigned_skaters": [
+        "Tony Hawk"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0158CFA",
+      "verification_status": "binary_parsed",
+      "trick_id": 38
+    },
+    {
+      "slot_offset_hex": "0x164E",
+      "bytecode_offset_hex": "0x57BE",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        1,
+        2,
+        9
+      ],
+      "combo": "\u2191 + \u2193 + \u25cb",
+      "name": "Assume The Position",
+      "short_name": "Hflip. Varial Lien",
+      "category": "grab",
+      "is_special": true,
+      "base_score": 1500,
+      "raw_bytes_hex": "0300010002000900be571980",
+      "assigned_skaters": [
+        "Officer Dick"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0157FBE",
+      "verification_status": "binary_parsed",
+      "trick_id": 39
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x6A79",
+      "flags_hex": "0x8000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "BS Hurricane",
+      "short_name": "BS Hurricane",
+      "category": "grab",
+      "is_special": true,
+      "base_score": 500,
+      "raw_bytes_hex": "0b7b425320487572726963616e657d000af40119d96a0183",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0159279",
+      "verification_status": "binary_parsed",
+      "trick_id": 40
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x6B3E",
+      "flags_hex": "0x8000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "BS Overturn",
+      "short_name": "BS Overturn",
+      "category": "grab",
+      "is_special": true,
+      "base_score": 500,
+      "raw_bytes_hex": "0b7b4253204f7665727475726e7d000af40119a56b016300",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x015933E",
+      "verification_status": "binary_parsed",
+      "trick_id": 41
+    },
+    {
+      "slot_offset_hex": "0x17BA",
+      "bytecode_offset_hex": "0x4C82",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        1,
+        2,
+        9
+      ],
+      "combo": "\u2191 + \u2193 + \u25cb",
+      "name": "Bezerker",
+      "short_name": "Stalefish BackFlip",
+      "category": "grab",
+      "is_special": true,
+      "base_score": 3500,
+      "raw_bytes_hex": "0300010002000900824c1980",
+      "assigned_skaters": [
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0157482",
+      "verification_status": "binary_parsed",
+      "trick_id": 42
+    },
+    {
+      "slot_offset_hex": "0x1984",
+      "bytecode_offset_hex": "0x6941",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        4,
+        3,
+        9
+      ],
+      "combo": "\u2192 + \u2190 + \u25cb",
+      "name": "C Flip",
+      "short_name": "C Flip",
+      "category": "grab",
+      "is_special": true,
+      "base_score": 5000,
+      "raw_bytes_hex": "030004000300090041691980",
+      "assigned_skaters": [
+        "Selectable Pool (Create-A-Skater / Edit Tricks)"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0159141",
+      "verification_status": "binary_parsed",
+      "trick_id": 43
+    },
+    {
+      "slot_offset_hex": "0x0E96",
+      "bytecode_offset_hex": "0x645B",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        3,
+        4,
+        9
+      ],
+      "combo": "\u2190 + \u2192 + \u25cb",
+      "name": "Christ Air",
+      "short_name": "Christ Air",
+      "category": "grab",
+      "is_special": true,
+      "base_score": 1000,
+      "raw_bytes_hex": "03000300040009005b641980",
+      "assigned_skaters": [
+        "Rune Glifberg"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0158C5B",
+      "verification_status": "binary_parsed",
+      "trick_id": 44
+    },
+    {
+      "slot_offset_hex": "0x0EA2",
+      "bytecode_offset_hex": "0x658C",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        4,
+        3,
+        9
+      ],
+      "combo": "\u2192 + \u2190 + \u25cb",
+      "name": "Dbl KF madonna flip",
+      "short_name": "Dbl KF madonna flip",
+      "category": "grab",
+      "is_special": true,
+      "base_score": 1500,
+      "raw_bytes_hex": "03000400030009008c651980",
+      "assigned_skaters": [
+        "Rune Glifberg"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0158D8C",
+      "verification_status": "binary_parsed",
+      "trick_id": 45
+    },
+    {
+      "slot_offset_hex": "0x19C0",
+      "bytecode_offset_hex": "0x6727",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        4,
+        3,
+        9
+      ],
+      "combo": "\u2192 + \u2190 + \u25cb",
+      "name": "FS 540",
+      "short_name": "FS 540",
+      "category": "grab",
+      "is_special": true,
+      "base_score": 3500,
+      "raw_bytes_hex": "030004000300090027671980",
+      "assigned_skaters": [
+        "Selectable Pool (Create-A-Skater / Edit Tricks)"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0158F27",
+      "verification_status": "binary_parsed",
+      "trick_id": 46
+    },
+    {
+      "slot_offset_hex": "0x1026",
+      "bytecode_offset_hex": "0x674C",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        3,
+        4,
+        9
+      ],
+      "combo": "\u2190 + \u2192 + \u25cb",
+      "name": "Fingerflip Airwalk",
+      "short_name": "Fingerflip Airwalk",
+      "category": "grab",
+      "is_special": true,
+      "base_score": 1500,
+      "raw_bytes_hex": "03000300040009004c671980",
+      "assigned_skaters": [
+        "Bucky Lasek"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0158F4C",
+      "verification_status": "binary_parsed",
+      "trick_id": 47
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x53D6",
+      "flags_hex": "0x8000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "Front Foot Impos.",
+      "short_name": "Front Foot Impos.",
+      "category": "grab",
+      "is_special": true,
+      "base_score": 0,
+      "raw_bytes_hex": "507b46726f6e7420466f6f7420496d706f732e7d003df86b",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0157BD6",
+      "verification_status": "binary_parsed",
+      "trick_id": 48
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x75C2",
+      "flags_hex": "0x8000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "Handstand Nose Man.",
+      "short_name": "Handstand Nose Man.",
+      "category": "grab",
+      "is_special": true,
+      "base_score": 0,
+      "raw_bytes_hex": "507b48616e647374616e64204e6f7365204d616e2e7d0052",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0159DC2",
+      "verification_status": "binary_parsed",
+      "trick_id": 49
+    },
+    {
+      "slot_offset_hex": "0x1990",
+      "bytecode_offset_hex": "0x6619",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        2,
+        1,
+        9
+      ],
+      "combo": "\u2193 + \u2191 + \u25cb",
+      "name": "Indy Frontflip",
+      "short_name": "Indy Frontflip",
+      "category": "grab",
+      "is_special": true,
+      "base_score": 4000,
+      "raw_bytes_hex": "030002000100090019661980",
+      "assigned_skaters": [
+        "Selectable Pool (Create-A-Skater / Edit Tricks)"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0158E19",
+      "verification_status": "binary_parsed",
+      "trick_id": 50
+    },
+    {
+      "slot_offset_hex": "0x14B2",
+      "bytecode_offset_hex": "0x5733",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        3,
+        4,
+        9
+      ],
+      "combo": "\u2190 + \u2192 + \u25cb",
+      "name": "Judo Madonna",
+      "short_name": "Judo Madonna",
+      "category": "grab",
+      "is_special": true,
+      "base_score": 1500,
+      "raw_bytes_hex": "030003000400090033571980",
+      "assigned_skaters": [
+        "Elissa Steamer"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0157F33",
+      "verification_status": "binary_parsed",
+      "trick_id": 51
+    },
+    {
+      "slot_offset_hex": "0x1322",
+      "bytecode_offset_hex": "0x4C24",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        3,
+        2,
+        9
+      ],
+      "combo": "\u2190 + \u2193 + \u25cb",
+      "name": "KickFlip BackFlip",
+      "short_name": "Claw Punch",
+      "category": "grab",
+      "is_special": true,
+      "base_score": 3500,
+      "raw_bytes_hex": "0300030002000900244c1980",
+      "assigned_skaters": [
+        "Kareem Campbell"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0157424",
+      "verification_status": "binary_parsed",
+      "trick_id": 52
+    },
+    {
+      "slot_offset_hex": "0x0410",
+      "bytecode_offset_hex": "0x66FB",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        4,
+        2,
+        9
+      ],
+      "combo": "\u2192 + \u2193 + \u25cb",
+      "name": "Kickflip McTwist",
+      "short_name": "Kickflip McTwist",
+      "category": "grab",
+      "is_special": true,
+      "base_score": 3500,
+      "raw_bytes_hex": "0300040002000900fb661980",
+      "assigned_skaters": [
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0158EFB",
+      "verification_status": "binary_parsed",
+      "trick_id": 53
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x6796",
+      "flags_hex": "0x8000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "McTwist",
+      "short_name": "McTwist",
+      "category": "grab",
+      "is_special": true,
+      "base_score": 5000,
+      "raw_bytes_hex": "0b7b4d6354776973747d000a88133b016b00022b00000002",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0158F96",
+      "verification_status": "binary_parsed",
+      "trick_id": 54
+    },
+    {
+      "slot_offset_hex": "0x1642",
+      "bytecode_offset_hex": "0x649F",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        3,
+        2,
+        9
+      ],
+      "combo": "\u2190 + \u2193 + \u25cb",
+      "name": "Salute!!!",
+      "short_name": "Salute!!!",
+      "category": "grab",
+      "is_special": true,
+      "base_score": 2500,
+      "raw_bytes_hex": "03000300020009009f641980",
+      "assigned_skaters": [
+        "Officer Dick"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0158C9F",
+      "verification_status": "binary_parsed",
+      "trick_id": 55
+    },
+    {
+      "slot_offset_hex": "0x0114",
+      "bytecode_offset_hex": "0x6A06",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        4,
+        2,
+        9
+      ],
+      "combo": "\u2192 + \u2193 + \u25cb",
+      "name": "The 900",
+      "short_name": "The 900",
+      "category": "grab",
+      "is_special": true,
+      "base_score": 8000,
+      "raw_bytes_hex": "0300040002000900066a1980",
+      "assigned_skaters": [
+        "Tony Hawk"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0159206",
+      "verification_status": "binary_parsed",
+      "trick_id": 56
+    },
+    {
+      "slot_offset_hex": "0x119E",
+      "bytecode_offset_hex": "0x35D6",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        3,
+        1,
+        12
+      ],
+      "combo": "\u2190 + \u2191 + \u25b3",
+      "name": "BS Noseslide Lipslide Crook",
+      "short_name": "BS Noseslide Lipslide Crook",
+      "category": "grind",
+      "is_special": true,
+      "base_score": 500,
+      "raw_bytes_hex": "0300030001000c00d6351980",
+      "assigned_skaters": [
+        "Andrew Reynolds"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0155DD6",
+      "verification_status": "binary_parsed",
+      "trick_id": 57
+    },
+    {
+      "slot_offset_hex": "0x19FC",
+      "bytecode_offset_hex": "0x38DB",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        2,
+        1,
+        12
+      ],
+      "combo": "\u2193 + \u2191 + \u25b3",
+      "name": "Beni Fingerflip Crooks",
+      "short_name": "Beni F-flip. Crooks",
+      "category": "grind",
+      "is_special": true,
+      "base_score": 500,
+      "raw_bytes_hex": "0300020001000c00db381980",
+      "assigned_skaters": [
+        "Selectable Pool (Create-A-Skater / Edit Tricks)"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01560DB",
+      "verification_status": "binary_parsed",
+      "trick_id": 58
+    },
+    {
+      "slot_offset_hex": "0x17AE",
+      "bytecode_offset_hex": "0x37B6",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        2,
+        1,
+        12
+      ],
+      "combo": "\u2193 + \u2191 + \u25b3",
+      "name": "Claw Drag",
+      "short_name": "Claw Drag",
+      "category": "grind",
+      "is_special": true,
+      "base_score": 500,
+      "raw_bytes_hex": "0300020001000c00b6371980",
+      "assigned_skaters": [
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0155FB6",
+      "verification_status": "binary_parsed",
+      "trick_id": 59
+    },
+    {
+      "slot_offset_hex": "0x149A",
+      "bytecode_offset_hex": "0x3721",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        1,
+        3,
+        12
+      ],
+      "combo": "\u2191 + \u2190 + \u25b3",
+      "name": "Coffin Grind",
+      "short_name": "Coffin Grind",
+      "category": "grind",
+      "is_special": true,
+      "base_score": 500,
+      "raw_bytes_hex": "0300010003000c0021371980",
+      "assigned_skaters": [
+        "Elissa Steamer"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0155F21",
+      "verification_status": "binary_parsed",
+      "trick_id": 60
+    },
+    {
+      "slot_offset_hex": "0x0E8A",
+      "bytecode_offset_hex": "0x3300",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        4,
+        2,
+        12
+      ],
+      "combo": "\u2192 + \u2193 + \u25b3",
+      "name": "Crail Slide",
+      "short_name": "Crail Slide",
+      "category": "grind",
+      "is_special": true,
+      "base_score": 500,
+      "raw_bytes_hex": "0300040002000c0000331980",
+      "assigned_skaters": [
+        "Rune Glifberg"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0155B00",
+      "verification_status": "binary_parsed",
+      "trick_id": 61
+    },
+    {
+      "slot_offset_hex": "0x041C",
+      "bytecode_offset_hex": "0x3547",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        3,
+        4,
+        12
+      ],
+      "combo": "\u2190 + \u2192 + \u25b3",
+      "name": "Darkslide",
+      "short_name": "Darkslide",
+      "category": "grind",
+      "is_special": true,
+      "base_score": 400,
+      "raw_bytes_hex": "0300030004000c0047351980",
+      "assigned_skaters": [
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0155D47",
+      "verification_status": "binary_parsed",
+      "trick_id": 62
+    },
+    {
+      "slot_offset_hex": "0x06F6",
+      "bytecode_offset_hex": "0x6A40",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        2,
+        4,
+        12
+      ],
+      "combo": "\u2193 + \u2192 + \u25b3",
+      "name": "FS Hurricane",
+      "short_name": "FS Hurricane",
+      "category": "grind",
+      "is_special": true,
+      "base_score": 500,
+      "raw_bytes_hex": "0300020004000c00406a1980",
+      "assigned_skaters": [
+        "Chad Muska"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0159240",
+      "verification_status": "binary_parsed",
+      "trick_id": 63
+    },
+    {
+      "slot_offset_hex": "0x0B82",
+      "bytecode_offset_hex": "0x313A",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        3,
+        4,
+        12
+      ],
+      "combo": "\u2190 + \u2192 + \u25b3",
+      "name": "FS LayBack Feeble",
+      "short_name": "FS LayBack Feeble",
+      "category": "grind",
+      "is_special": true,
+      "base_score": 600,
+      "raw_bytes_hex": "0300030004000c003a311980",
+      "assigned_skaters": [
+        "Jamie Thomas"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x015593A",
+      "verification_status": "binary_parsed",
+      "trick_id": 64
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x3689",
+      "flags_hex": "0x8000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "FS Noseslide Lipslide Crook",
+      "short_name": "FS Noseslide Lipslide Crook",
+      "category": "grind",
+      "is_special": true,
+      "base_score": 500,
+      "raw_bytes_hex": "0b7b4653204e6f7365736c696465204c6970736c69646520",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0155E89",
+      "verification_status": "binary_parsed",
+      "trick_id": 65
+    },
+    {
+      "slot_offset_hex": "0x199C",
+      "bytecode_offset_hex": "0x6AFE",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        2,
+        3,
+        12
+      ],
+      "combo": "\u2193 + \u2190 + \u25b3",
+      "name": "FS Overturn",
+      "short_name": "FS Overturn",
+      "category": "grind",
+      "is_special": true,
+      "base_score": 500,
+      "raw_bytes_hex": "0300020003000c00fe6a1980",
+      "assigned_skaters": [
+        "Selectable Pool (Create-A-Skater / Edit Tricks)"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01592FE",
+      "verification_status": "binary_parsed",
+      "trick_id": 66
+    },
+    {
+      "slot_offset_hex": "0x070E",
+      "bytecode_offset_hex": "0x3ACD",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        4,
+        2,
+        12
+      ],
+      "combo": "\u2192 + \u2193 + \u25b3",
+      "name": "HandStand Nosegrind",
+      "short_name": "HandStand Nosegrind",
+      "category": "grind",
+      "is_special": true,
+      "base_score": 500,
+      "raw_bytes_hex": "0300040002000c00cd3a1980",
+      "assigned_skaters": [
+        "Chad Muska"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01562CD",
+      "verification_status": "binary_parsed",
+      "trick_id": 67
+    },
+    {
+      "slot_offset_hex": "0x054A",
+      "bytecode_offset_hex": "0x3996",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        2,
+        1,
+        12
+      ],
+      "combo": "\u2193 + \u2191 + \u25b3",
+      "name": "Hang Ten",
+      "short_name": "Hang Ten",
+      "category": "grind",
+      "is_special": true,
+      "base_score": 500,
+      "raw_bytes_hex": "0300020001000c0096391980",
+      "assigned_skaters": [
+        "Steve Caballero"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0156196",
+      "verification_status": "binary_parsed",
+      "trick_id": 68
+    },
+    {
+      "slot_offset_hex": "0x19A8",
+      "bytecode_offset_hex": "0x30A7",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        4,
+        3,
+        12
+      ],
+      "combo": "\u2192 + \u2190 + \u25b3",
+      "name": "Heelflip Darkslide",
+      "short_name": "Heelflip Darkslide",
+      "category": "grind",
+      "is_special": true,
+      "base_score": 550,
+      "raw_bytes_hex": "0300040003000c00a7301980",
+      "assigned_skaters": [
+        "Selectable Pool (Create-A-Skater / Edit Tricks)"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01558A7",
+      "verification_status": "binary_parsed",
+      "trick_id": 69
+    },
+    {
+      "slot_offset_hex": "0x0D1E",
+      "bytecode_offset_hex": "0x3848",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        1,
+        2,
+        12
+      ],
+      "combo": "\u2191 + \u2193 + \u25b3",
+      "name": "Human Dart",
+      "short_name": "Beni F-flip. Crooks",
+      "category": "grind",
+      "is_special": true,
+      "base_score": 500,
+      "raw_bytes_hex": "0300010002000c0048381980",
+      "assigned_skaters": [
+        "Bam Margera"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0156048",
+      "verification_status": "binary_parsed",
+      "trick_id": 70
+    },
+    {
+      "slot_offset_hex": "0x1636",
+      "bytecode_offset_hex": "0x7A42",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        3,
+        2,
+        12
+      ],
+      "combo": "\u2190 + \u2193 + \u25b3",
+      "name": "Lazy A. Grind",
+      "short_name": "Lazy A. Grind",
+      "category": "grind",
+      "is_special": true,
+      "base_score": 600,
+      "raw_bytes_hex": "0300030002000c00427a1980",
+      "assigned_skaters": [
+        "Officer Dick"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x015A242",
+      "verification_status": "binary_parsed",
+      "trick_id": 71
+    },
+    {
+      "slot_offset_hex": "0x1A2C",
+      "bytecode_offset_hex": "0x3271",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        1,
+        2,
+        12
+      ],
+      "combo": "\u2191 + \u2193 + \u25b3",
+      "name": "Nosegrab Tailslide",
+      "short_name": "Nosegrab Tailslide",
+      "category": "grind",
+      "is_special": true,
+      "base_score": 500,
+      "raw_bytes_hex": "0300010002000c0071321980",
+      "assigned_skaters": [
+        "Selectable Pool (Create-A-Skater / Edit Tricks)"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0155A71",
+      "verification_status": "binary_parsed",
+      "trick_id": 72
+    },
+    {
+      "slot_offset_hex": "0x132E",
+      "bytecode_offset_hex": "0x3418",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        2,
+        1,
+        12
+      ],
+      "combo": "\u2193 + \u2191 + \u25b3",
+      "name": "Nosegrind to Pivot",
+      "short_name": "Nosegrind to Pivot",
+      "category": "grind",
+      "is_special": true,
+      "base_score": 500,
+      "raw_bytes_hex": "0300020001000c0018341980",
+      "assigned_skaters": [
+        "Kareem Campbell"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0155C18",
+      "verification_status": "binary_parsed",
+      "trick_id": 73
+    },
+    {
+      "slot_offset_hex": "0x1316",
+      "bytecode_offset_hex": "0x34B3",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        2,
+        3,
+        12
+      ],
+      "combo": "\u2193 + \u2190 + \u25b3",
+      "name": "Reemo Slide",
+      "short_name": "Reemo Slide",
+      "category": "grind",
+      "is_special": true,
+      "base_score": 500,
+      "raw_bytes_hex": "0300020003000c00b3341980",
+      "assigned_skaters": [
+        "Kareem Campbell"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0155CB3",
+      "verification_status": "binary_parsed",
+      "trick_id": 74
+    },
+    {
+      "slot_offset_hex": "0x09FE",
+      "bytecode_offset_hex": "0x338B",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        1,
+        4,
+        12
+      ],
+      "combo": "\u2191 + \u2192 + \u25b3",
+      "name": "Rowley Darkslide",
+      "short_name": "Rowley Darkslide",
+      "category": "grind",
+      "is_special": true,
+      "base_score": 500,
+      "raw_bytes_hex": "0300010004000c008b331980",
+      "assigned_skaters": [
+        "Geoff Rowley"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0155B8B",
+      "verification_status": "binary_parsed",
+      "trick_id": 75
+    },
+    {
+      "slot_offset_hex": "0x101A",
+      "bytecode_offset_hex": "0x31D4",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        1,
+        3,
+        12
+      ],
+      "combo": "\u2191 + \u2190 + \u25b3",
+      "name": "The Big Hitter II",
+      "short_name": "The Big Hitter II",
+      "category": "grind",
+      "is_special": true,
+      "base_score": 500,
+      "raw_bytes_hex": "0300010003000c00d4311980",
+      "assigned_skaters": [
+        "Bucky Lasek"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01559D4",
+      "verification_status": "binary_parsed",
+      "trick_id": 76
+    },
+    {
+      "slot_offset_hex": "0x0892",
+      "bytecode_offset_hex": "0x3A2F",
+      "flags_hex": "0x8019",
+      "keys_raw": [
+        1,
+        4,
+        12
+      ],
+      "combo": "\u2191 + \u2192 + \u25b3",
+      "name": "The Fandangle II",
+      "short_name": "HandStand Nosegrind",
+      "category": "grind",
+      "is_special": true,
+      "base_score": 500,
+      "raw_bytes_hex": "0300010004000c002f3a1980",
+      "assigned_skaters": [
+        "Eric Koston"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x015622F",
+      "verification_status": "binary_parsed",
+      "trick_id": 77
+    },
+    {
+      "slot_offset_hex": "0x14A6",
+      "bytecode_offset_hex": "0x29B6",
+      "flags_hex": "0xC032",
+      "keys_raw": [
+        4,
+        3,
+        12
+      ],
+      "combo": "\u2192 + \u2190 + \u25b3",
+      "name": "BigSpin 360Flip To Tail",
+      "short_name": "BigSpin 360Flip To Tail",
+      "category": "lip",
+      "is_special": true,
+      "base_score": 2000,
+      "raw_bytes_hex": "0300040003000c00b62932c0",
+      "assigned_skaters": [
+        "Elissa Steamer"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01551B6",
+      "verification_status": "binary_parsed",
+      "trick_id": 78
+    },
+    {
+      "slot_offset_hex": "0x11AA",
+      "bytecode_offset_hex": "0x2A1D",
+      "flags_hex": "0xC032",
+      "keys_raw": [
+        3,
+        4,
+        12
+      ],
+      "combo": "\u2190 + \u2192 + \u25b3",
+      "name": "Dark Disaster",
+      "short_name": "Dark Disaster",
+      "category": "lip",
+      "is_special": true,
+      "base_score": 2000,
+      "raw_bytes_hex": "0300030004000c001d2a32c0",
+      "assigned_skaters": [
+        "Andrew Reynolds"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x015521D",
+      "verification_status": "binary_parsed",
+      "trick_id": 79
+    },
+    {
+      "slot_offset_hex": "0x0B9A",
+      "bytecode_offset_hex": "0x76E7",
+      "flags_hex": "0xA032",
+      "keys_raw": [
+        2,
+        1,
+        9
+      ],
+      "combo": "\u2193 + \u2191 + \u25cb",
+      "name": "1 Foot 1 Whl. Nose Man.",
+      "short_name": "1 Foot 1 Whl. Nose Man.",
+      "category": "manual",
+      "is_special": true,
+      "base_score": 500,
+      "raw_bytes_hex": "0300020001000900e77632a0",
+      "assigned_skaters": [
+        "Jamie Thomas"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0159EE7",
+      "verification_status": "binary_parsed",
+      "trick_id": 80
+    },
+    {
+      "slot_offset_hex": "0x02A4",
+      "bytecode_offset_hex": "0x7977",
+      "flags_hex": "0xA032",
+      "keys_raw": [
+        4,
+        1,
+        9
+      ],
+      "combo": "\u2192 + \u2191 + \u25cb",
+      "name": "Anti Casper",
+      "short_name": "Anti Casper",
+      "category": "manual",
+      "is_special": true,
+      "base_score": 500,
+      "raw_bytes_hex": "0300040001000900777932a0",
+      "assigned_skaters": [
+        "Rodney Mullen"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x015A177",
+      "verification_status": "binary_parsed",
+      "trick_id": 81
+    },
+    {
+      "slot_offset_hex": "0x1A44",
+      "bytecode_offset_hex": "0x7840",
+      "flags_hex": "0xA032",
+      "keys_raw": [
+        3,
+        2,
+        9
+      ],
+      "combo": "\u2190 + \u2193 + \u25cb",
+      "name": "Casper",
+      "short_name": "Casper",
+      "category": "manual",
+      "is_special": true,
+      "base_score": 500,
+      "raw_bytes_hex": "0300030002000900407832a0",
+      "assigned_skaters": [
+        "Selectable Pool (Create-A-Skater / Edit Tricks)"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x015A040",
+      "verification_status": "binary_parsed",
+      "trick_id": 82
+    },
+    {
+      "slot_offset_hex": "0x19B4",
+      "bytecode_offset_hex": "0x78D1",
+      "flags_hex": "0xA032",
+      "keys_raw": [
+        2,
+        4,
+        9
+      ],
+      "combo": "\u2193 + \u2192 + \u25cb",
+      "name": "Casper to 360 Flip",
+      "short_name": "Casper to 360 Flip",
+      "category": "manual",
+      "is_special": true,
+      "base_score": 500,
+      "raw_bytes_hex": "0300020004000900d17832a0",
+      "assigned_skaters": [
+        "Selectable Pool (Create-A-Skater / Edit Tricks)"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x015A0D1",
+      "verification_status": "binary_parsed",
+      "trick_id": 83
+    },
+    {
+      "slot_offset_hex": "0x0556",
+      "bytecode_offset_hex": "0x764C",
+      "flags_hex": "0xA032",
+      "keys_raw": [
+        3,
+        1,
+        9
+      ],
+      "combo": "\u2190 + \u2191 + \u25cb",
+      "name": "Handstand 5-0 360flip",
+      "short_name": "1 Foot 1 Whl. Nose Man.",
+      "category": "manual",
+      "is_special": true,
+      "base_score": 500,
+      "raw_bytes_hex": "03000300010009004c7632a0",
+      "assigned_skaters": [
+        "Steve Caballero"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0159E4C",
+      "verification_status": "binary_parsed",
+      "trick_id": 84
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x75DB",
+      "flags_hex": "0x8000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "Handstand Nose Manual",
+      "short_name": "Handstand Nose Manual",
+      "category": "manual",
+      "is_special": true,
+      "base_score": 500,
+      "raw_bytes_hex": "0b7b48616e647374616e64204e6f7365204d616e75616c7d",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0159DDB",
+      "verification_status": "binary_parsed",
+      "trick_id": 85
+    },
+    {
+      "slot_offset_hex": "0x00EA",
+      "bytecode_offset_hex": "0x7545",
+      "flags_hex": "0x241E",
+      "keys_raw": [
+        1,
+        2
+      ],
+      "combo": "\u2191 + \u2193",
+      "name": "MANUAL",
+      "short_name": "Handstand Nose Man.",
+      "category": "manual",
+      "is_special": true,
+      "base_score": 100,
+      "raw_bytes_hex": "02000100020045751e24",
+      "assigned_skaters": [
+        "Tony Hawk",
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Rune Glifberg",
+        "Eric Koston",
+        "Bucky Lasek",
+        "Rodney Mullen",
+        "Chad Muska",
+        "Andrew Reynolds",
+        "Geoff Rowley",
+        "Elissa Steamer",
+        "Jamie Thomas",
+        "Bam Margera",
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3",
+        "Officer Dick",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0159D45",
+      "verification_status": "binary_parsed",
+      "trick_id": 86
+    },
+    {
+      "slot_offset_hex": "0x1A50",
+      "bytecode_offset_hex": "0x7785",
+      "flags_hex": "0xA032",
+      "keys_raw": [
+        3,
+        1,
+        9
+      ],
+      "combo": "\u2190 + \u2191 + \u25cb",
+      "name": "One Foot 5-0 Manual",
+      "short_name": "One Foot 5-0 Manual",
+      "category": "manual",
+      "is_special": true,
+      "base_score": 500,
+      "raw_bytes_hex": "0300030001000900857732a0",
+      "assigned_skaters": [
+        "Selectable Pool (Create-A-Skater / Edit Tricks)"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0159F85",
+      "verification_status": "binary_parsed",
+      "trick_id": 87
+    },
+    {
+      "slot_offset_hex": "0x0A16",
+      "bytecode_offset_hex": "0x7801",
+      "flags_hex": "0xA032",
+      "keys_raw": [
+        1,
+        2,
+        9
+      ],
+      "combo": "\u2191 + \u2193 + \u25cb",
+      "name": "Sproing!",
+      "short_name": "Sproing!",
+      "category": "manual",
+      "is_special": true,
+      "base_score": 500,
+      "raw_bytes_hex": "0300010002000900017832a0",
+      "assigned_skaters": [
+        "Geoff Rowley"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x015A001",
+      "verification_status": "binary_parsed",
+      "trick_id": 88
+    },
+    {
+      "slot_offset_hex": "0x0160",
+      "bytecode_offset_hex": "0x5290",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        2,
+        2,
+        10
+      ],
+      "combo": "\u2193 + \u2193 + \u25a1",
+      "name": "360 Flip",
+      "short_name": "360 Flip",
+      "category": "flip",
+      "is_special": false,
+      "base_score": 500,
+      "raw_bytes_hex": "0300020002000a0090521400",
+      "assigned_skaters": [
+        "Tony Hawk",
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Rune Glifberg",
+        "Eric Koston",
+        "Bucky Lasek",
+        "Rodney Mullen",
+        "Chad Muska",
+        "Andrew Reynolds",
+        "Geoff Rowley",
+        "Elissa Steamer",
+        "Jamie Thomas",
+        "Bam Margera",
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3",
+        "Officer Dick",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0157A90",
+      "verification_status": "binary_parsed",
+      "trick_id": 89
+    },
+    {
+      "slot_offset_hex": "0x196C",
+      "bytecode_offset_hex": "0x56F0",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        3,
+        3,
+        10
+      ],
+      "combo": "\u2190 + \u2190 + \u25a1",
+      "name": "360 Flip to Mute",
+      "short_name": "360 Flip to Mute",
+      "category": "flip",
+      "is_special": false,
+      "base_score": 800,
+      "raw_bytes_hex": "0300030003000a00f0561400",
+      "assigned_skaters": [
+        "Selectable Pool (Create-A-Skater / Edit Tricks)"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0157EF0",
+      "verification_status": "binary_parsed",
+      "trick_id": 90
+    },
+    {
+      "slot_offset_hex": "0x1978",
+      "bytecode_offset_hex": "0x51F2",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        3,
+        2,
+        10
+      ],
+      "combo": "\u2190 + \u2193 + \u25a1",
+      "name": "Body Varial",
+      "short_name": "Body Varial",
+      "category": "flip",
+      "is_special": false,
+      "base_score": 500,
+      "raw_bytes_hex": "0300030002000a00f2511400",
+      "assigned_skaters": [
+        "Selectable Pool (Create-A-Skater / Edit Tricks)"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01579F2",
+      "verification_status": "binary_parsed",
+      "trick_id": 91
+    },
+    {
+      "slot_offset_hex": "0x0FBC",
+      "bytecode_offset_hex": "0x5184",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        1,
+        10
+      ],
+      "combo": "\u2191 + \u25a1",
+      "name": "FS Shove It",
+      "short_name": "FS Shove It",
+      "category": "flip",
+      "is_special": false,
+      "base_score": 100,
+      "raw_bytes_hex": "020001000a0084511400",
+      "assigned_skaters": [
+        "Rune Glifberg",
+        "Eric Koston",
+        "Chad Muska",
+        "Andrew Reynolds",
+        "Geoff Rowley",
+        "Jamie Thomas",
+        "Bam Margera",
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0157984",
+      "verification_status": "binary_parsed",
+      "trick_id": 92
+    },
+    {
+      "slot_offset_hex": "0x01C8",
+      "bytecode_offset_hex": "0x5221",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        5,
+        10
+      ],
+      "combo": "\u2196 + \u25a1",
+      "name": "Hardflip",
+      "short_name": "Hardflip",
+      "category": "flip",
+      "is_special": false,
+      "base_score": 300,
+      "raw_bytes_hex": "020005000a0021521400",
+      "assigned_skaters": [
+        "Tony Hawk",
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Rune Glifberg",
+        "Eric Koston",
+        "Bucky Lasek",
+        "Rodney Mullen",
+        "Chad Muska",
+        "Andrew Reynolds",
+        "Geoff Rowley",
+        "Elissa Steamer",
+        "Jamie Thomas",
+        "Bam Margera",
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3",
+        "Officer Dick",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0157A21",
+      "verification_status": "binary_parsed",
+      "trick_id": 93
+    },
+    {
+      "slot_offset_hex": "0x0222",
+      "bytecode_offset_hex": "0x50D6",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        4,
+        10
+      ],
+      "combo": "\u2192 + \u25a1",
+      "name": "HeelFlip",
+      "short_name": "HeelFlip",
+      "category": "flip",
+      "is_special": false,
+      "base_score": 100,
+      "raw_bytes_hex": "020004000a00d6501400",
+      "assigned_skaters": [
+        "Tony Hawk",
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Rune Glifberg",
+        "Eric Koston",
+        "Bucky Lasek",
+        "Rodney Mullen",
+        "Chad Muska",
+        "Andrew Reynolds",
+        "Geoff Rowley",
+        "Elissa Steamer",
+        "Jamie Thomas",
+        "Bam Margera",
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3",
+        "Officer Dick",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01578D6",
+      "verification_status": "binary_parsed",
+      "trick_id": 94
+    },
+    {
+      "slot_offset_hex": "0x0204",
+      "bytecode_offset_hex": "0x510E",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        1,
+        10
+      ],
+      "combo": "\u2191 + \u25a1",
+      "name": "Impossible",
+      "short_name": "Impossible",
+      "category": "flip",
+      "is_special": false,
+      "base_score": 250,
+      "raw_bytes_hex": "020001000a000e511400",
+      "assigned_skaters": [
+        "Tony Hawk",
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Rodney Mullen",
+        "Elissa Steamer",
+        "Officer Dick"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x015790E",
+      "verification_status": "binary_parsed",
+      "trick_id": 95
+    },
+    {
+      "slot_offset_hex": "0x0218",
+      "bytecode_offset_hex": "0x509E",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        3,
+        10
+      ],
+      "combo": "\u2190 + \u25a1",
+      "name": "Kickflip",
+      "short_name": "Kickflip",
+      "category": "flip",
+      "is_special": false,
+      "base_score": 100,
+      "raw_bytes_hex": "020003000a009e501400",
+      "assigned_skaters": [
+        "Tony Hawk",
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Rune Glifberg",
+        "Eric Koston",
+        "Bucky Lasek",
+        "Rodney Mullen",
+        "Chad Muska",
+        "Andrew Reynolds",
+        "Geoff Rowley",
+        "Elissa Steamer",
+        "Jamie Thomas",
+        "Bam Margera",
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3",
+        "Officer Dick",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x015789E",
+      "verification_status": "binary_parsed",
+      "trick_id": 96
+    },
+    {
+      "slot_offset_hex": "0x193A",
+      "bytecode_offset_hex": "0x56AF",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        5,
+        10
+      ],
+      "combo": "\u2196 + \u25a1",
+      "name": "Kickflip to Indy",
+      "short_name": "Kickflip to Indy",
+      "category": "flip",
+      "is_special": false,
+      "base_score": 700,
+      "raw_bytes_hex": "020005000a00af561400",
+      "assigned_skaters": [
+        "Selectable Pool (Create-A-Skater / Edit Tricks)"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0157EAF",
+      "verification_status": "binary_parsed",
+      "trick_id": 97
+    },
+    {
+      "slot_offset_hex": "0x063C",
+      "bytecode_offset_hex": "0x5259",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        3,
+        3,
+        10
+      ],
+      "combo": "\u2190 + \u2190 + \u25a1",
+      "name": "Ollie Airwalk",
+      "short_name": "Ollie Airwalk",
+      "category": "flip",
+      "is_special": false,
+      "base_score": 300,
+      "raw_bytes_hex": "0300030003000a0059521400",
+      "assigned_skaters": [
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Eric Koston",
+        "Rodney Mullen",
+        "Chad Muska",
+        "Andrew Reynolds",
+        "Geoff Rowley",
+        "Elissa Steamer",
+        "Jamie Thomas",
+        "Officer Dick",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0157A59",
+      "verification_status": "binary_parsed",
+      "trick_id": 98
+    },
+    {
+      "slot_offset_hex": "0x1140",
+      "bytecode_offset_hex": "0x5A3F",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        1,
+        10
+      ],
+      "combo": "\u2191 + \u25a1",
+      "name": "Ollie north",
+      "short_name": "Ollie north",
+      "category": "flip",
+      "is_special": false,
+      "base_score": 500,
+      "raw_bytes_hex": "020001000a003f5a1400",
+      "assigned_skaters": [
+        "Bucky Lasek"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x015823F",
+      "verification_status": "binary_parsed",
+      "trick_id": 99
+    },
+    {
+      "slot_offset_hex": "0x020E",
+      "bytecode_offset_hex": "0x5148",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        2,
+        10
+      ],
+      "combo": "\u2193 + \u25a1",
+      "name": "Pop Shove It",
+      "short_name": "Pop Shove It",
+      "category": "flip",
+      "is_special": false,
+      "base_score": 100,
+      "raw_bytes_hex": "020002000a0048511400",
+      "assigned_skaters": [
+        "Tony Hawk",
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Rune Glifberg",
+        "Eric Koston",
+        "Bucky Lasek",
+        "Rodney Mullen",
+        "Chad Muska",
+        "Andrew Reynolds",
+        "Geoff Rowley",
+        "Elissa Steamer",
+        "Jamie Thomas",
+        "Bam Margera",
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3",
+        "Officer Dick",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0157948",
+      "verification_status": "binary_parsed",
+      "trick_id": 100
+    },
+    {
+      "slot_offset_hex": "0x01BE",
+      "bytecode_offset_hex": "0x530A",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        8,
+        10
+      ],
+      "combo": "\u2198 + \u25a1",
+      "name": "Varial Heelflip",
+      "short_name": "Varial Heelflip",
+      "category": "flip",
+      "is_special": false,
+      "base_score": 300,
+      "raw_bytes_hex": "020008000a000a531400",
+      "assigned_skaters": [
+        "Tony Hawk",
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Rune Glifberg",
+        "Eric Koston",
+        "Bucky Lasek",
+        "Rodney Mullen",
+        "Chad Muska",
+        "Andrew Reynolds",
+        "Geoff Rowley",
+        "Elissa Steamer",
+        "Jamie Thomas",
+        "Bam Margera",
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3",
+        "Officer Dick",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0157B0A",
+      "verification_status": "binary_parsed",
+      "trick_id": 101
+    },
+    {
+      "slot_offset_hex": "0x01B4",
+      "bytecode_offset_hex": "0x52C8",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        7,
+        10
+      ],
+      "combo": "\u2199 + \u25a1",
+      "name": "Varial Kickflip",
+      "short_name": "Varial Kickflip",
+      "category": "flip",
+      "is_special": false,
+      "base_score": 300,
+      "raw_bytes_hex": "020007000a00c8521400",
+      "assigned_skaters": [
+        "Tony Hawk",
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Rune Glifberg",
+        "Eric Koston",
+        "Bucky Lasek",
+        "Rodney Mullen",
+        "Chad Muska",
+        "Andrew Reynolds",
+        "Geoff Rowley",
+        "Elissa Steamer",
+        "Jamie Thomas",
+        "Bam Margera",
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3",
+        "Officer Dick",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0157AC8",
+      "verification_status": "binary_parsed",
+      "trick_id": 102
+    },
+    {
+      "slot_offset_hex": "0x0178",
+      "bytecode_offset_hex": "0x5427",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        4,
+        4,
+        10
+      ],
+      "combo": "\u2192 + \u2192 + \u25a1",
+      "name": "fingerflip",
+      "short_name": "fingerflip",
+      "category": "flip",
+      "is_special": false,
+      "base_score": 900,
+      "raw_bytes_hex": "0300040004000a0027541400",
+      "assigned_skaters": [
+        "Tony Hawk",
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Rune Glifberg",
+        "Eric Koston",
+        "Bucky Lasek",
+        "Rodney Mullen",
+        "Chad Muska",
+        "Andrew Reynolds",
+        "Geoff Rowley",
+        "Elissa Steamer",
+        "Jamie Thomas",
+        "Bam Margera",
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3",
+        "Officer Dick",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0157C27",
+      "verification_status": "binary_parsed",
+      "trick_id": 103
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x2E6E",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "180 Rock n Roll",
+      "short_name": "180 Rock n Roll",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 750,
+      "raw_bytes_hex": "5031383020526f636b206e20526f6c6c000aee020c017400",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x015566E",
+      "verification_status": "binary_parsed",
+      "trick_id": 104
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x51C2",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "360 Shove It",
+      "short_name": "360 Shove It",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 250,
+      "raw_bytes_hex": "0b3336302053686f7665204974000afa002df6ff01320002",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01579C2",
+      "verification_status": "binary_parsed",
+      "trick_id": 105
+    },
+    {
+      "slot_offset_hex": "0x024A",
+      "bytecode_offset_hex": "0x635C",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        2,
+        9
+      ],
+      "combo": "\u2193 + \u25cb",
+      "name": "Airwalk",
+      "short_name": "Airwalk",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 250,
+      "raw_bytes_hex": "0200020009005c631400",
+      "assigned_skaters": [
+        "Tony Hawk",
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Rune Glifberg",
+        "Bucky Lasek",
+        "Rodney Mullen",
+        "Elissa Steamer",
+        "Bam Margera",
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3",
+        "Officer Dick"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0158B5C",
+      "verification_status": "binary_parsed",
+      "trick_id": 106
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x478C",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "BS 5-0",
+      "short_name": "BS 5-0",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 100,
+      "raw_bytes_hex": "0b425320352d30000a64002a084819db47013e00020d0400",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0156F8C",
+      "verification_status": "binary_parsed",
+      "trick_id": 107
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x4A14",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "BS 50-50",
+      "short_name": "BS 50-50",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 75,
+      "raw_bytes_hex": "0b42532035302d3530000a4b002a904a19634a014100020d",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0157214",
+      "verification_status": "binary_parsed",
+      "trick_id": 108
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x3FCE",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "BS Crooked",
+      "short_name": "BS Crooked",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 125,
+      "raw_bytes_hex": "0b42532043726f6f6b6564000a7d0041e03f1934402a3a40",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01567CE",
+      "verification_status": "binary_parsed",
+      "trick_id": 109
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x42F4",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "BS Feeble",
+      "short_name": "BS Feeble",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 125,
+      "raw_bytes_hex": "0b425320466565626c65000a7d004108433f08001959432a",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0156AF4",
+      "verification_status": "binary_parsed",
+      "trick_id": 110
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x40E0",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "BS Overcrook",
+      "short_name": "BS Overcrook",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 125,
+      "raw_bytes_hex": "0b4253204f76657263726f6f6b000a7d0041f4401948412a",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01568E0",
+      "verification_status": "binary_parsed",
+      "trick_id": 111
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x41F6",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "BS Smith",
+      "short_name": "BS Smith",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 125,
+      "raw_bytes_hex": "0b425320536d697468000a7d004109423f0800195a422a60",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01569F6",
+      "verification_status": "binary_parsed",
+      "trick_id": 112
+    },
+    {
+      "slot_offset_hex": "0x019C",
+      "bytecode_offset_hex": "0x5A7E",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        3,
+        3,
+        9
+      ],
+      "combo": "\u2190 + \u2190 + \u25cb",
+      "name": "Benihana",
+      "short_name": "Benihana",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 300,
+      "raw_bytes_hex": "03000300030009007e5a1400",
+      "assigned_skaters": [
+        "Tony Hawk",
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Rune Glifberg",
+        "Eric Koston",
+        "Rodney Mullen",
+        "Chad Muska",
+        "Andrew Reynolds",
+        "Geoff Rowley",
+        "Elissa Steamer",
+        "Jamie Thomas",
+        "Bam Margera",
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3",
+        "Officer Dick",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x015827E",
+      "verification_status": "binary_parsed",
+      "trick_id": 113
+    },
+    {
+      "slot_offset_hex": "0x0240",
+      "bytecode_offset_hex": "0x5D92",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        4,
+        9
+      ],
+      "combo": "\u2192 + \u25cb",
+      "name": "Cannonball",
+      "short_name": "Cannonball",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 150,
+      "raw_bytes_hex": "020004000900925d1400",
+      "assigned_skaters": [
+        "Tony Hawk",
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Rune Glifberg",
+        "Eric Koston",
+        "Bucky Lasek",
+        "Rodney Mullen",
+        "Chad Muska",
+        "Andrew Reynolds",
+        "Geoff Rowley",
+        "Elissa Steamer",
+        "Jamie Thomas",
+        "Bam Margera",
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3",
+        "Officer Dick",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0158592",
+      "verification_status": "binary_parsed",
+      "trick_id": 114
+    },
+    {
+      "slot_offset_hex": "0x05F4",
+      "bytecode_offset_hex": "0x61C6",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        1,
+        1,
+        9
+      ],
+      "combo": "\u2191 + \u2191 + \u25cb",
+      "name": "Crail Grab",
+      "short_name": "Crail Grab",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 150,
+      "raw_bytes_hex": "0300010001000900c6611400",
+      "assigned_skaters": [
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Rune Glifberg",
+        "Rodney Mullen",
+        "Elissa Steamer",
+        "Bam Margera",
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3",
+        "Officer Dick"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01589C6",
+      "verification_status": "binary_parsed",
+      "trick_id": 115
+    },
+    {
+      "slot_offset_hex": "0x09A2",
+      "bytecode_offset_hex": "0x6027",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        7,
+        9
+      ],
+      "combo": "\u2199 + \u25cb",
+      "name": "CrookedCop",
+      "short_name": "CrookedCop",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 150,
+      "raw_bytes_hex": "02000700090027601400",
+      "assigned_skaters": [
+        "Eric Koston",
+        "Chad Muska",
+        "Andrew Reynolds",
+        "Geoff Rowley",
+        "Jamie Thomas",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0158827",
+      "verification_status": "binary_parsed",
+      "trick_id": 116
+    },
+    {
+      "slot_offset_hex": "0x01A8",
+      "bytecode_offset_hex": "0x5CBE",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        4,
+        4,
+        9
+      ],
+      "combo": "\u2192 + \u2192 + \u25cb",
+      "name": "Crossbone",
+      "short_name": "Crossbone",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 175,
+      "raw_bytes_hex": "0300040004000900be5c1400",
+      "assigned_skaters": [
+        "Tony Hawk",
+        "Eric Koston",
+        "Chad Muska",
+        "Andrew Reynolds",
+        "Geoff Rowley",
+        "Jamie Thomas",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01584BE",
+      "verification_status": "binary_parsed",
+      "trick_id": 117
+    },
+    {
+      "slot_offset_hex": "0x01F0",
+      "bytecode_offset_hex": "0x5DF7",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        8,
+        9
+      ],
+      "combo": "\u2198 + \u25cb",
+      "name": "Del Mar Indy",
+      "short_name": "Del Mar Indy",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 175,
+      "raw_bytes_hex": "020008000900f75d1400",
+      "assigned_skaters": [
+        "Tony Hawk",
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Rune Glifberg",
+        "Bucky Lasek",
+        "Rodney Mullen",
+        "Elissa Steamer",
+        "Bam Margera",
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3",
+        "Officer Dick"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01585F7",
+      "verification_status": "binary_parsed",
+      "trick_id": 118
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x46EF",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "FS 5-0",
+      "short_name": "FS 5-0",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 100,
+      "raw_bytes_hex": "0b465320352d30000a64002a6b47193e47013e00020d0400",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0156EEF",
+      "verification_status": "binary_parsed",
+      "trick_id": 119
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x4977",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "FS 50-50",
+      "short_name": "FS 50-50",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 75,
+      "raw_bytes_hex": "0b46532035302d3530000a4b002af34919c649014100020d",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0157177",
+      "verification_status": "binary_parsed",
+      "trick_id": 120
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x4057",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "FS Crooked",
+      "short_name": "FS Crooked",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 125,
+      "raw_bytes_hex": "0b46532043726f6f6b6564000a7d0041694019bd402ac340",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0156857",
+      "verification_status": "binary_parsed",
+      "trick_id": 121
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x4374",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "FS Feeble",
+      "short_name": "FS Feeble",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 125,
+      "raw_bytes_hex": "0b465320466565626c65000a7d004188433f080019d9432a",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0156B74",
+      "verification_status": "binary_parsed",
+      "trick_id": 122
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x416B",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "FS Overcrook",
+      "short_name": "FS Overcrook",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 125,
+      "raw_bytes_hex": "0b4653204f76657263726f6f6b000a7d00417f4119d3412a",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x015696B",
+      "verification_status": "binary_parsed",
+      "trick_id": 123
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x4275",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "FS Smith",
+      "short_name": "FS Smith",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 125,
+      "raw_bytes_hex": "0b465320536d697468000a7d004188423f080019d9422adf",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0156A75",
+      "verification_status": "binary_parsed",
+      "trick_id": 124
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x5BF7",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "Indy",
+      "short_name": "Indy",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 150,
+      "raw_bytes_hex": "0b496e6479000a9600010f00020d0a00120d5c153e5c1010",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01583F7",
+      "verification_status": "binary_parsed",
+      "trick_id": 125
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x6101",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "Indy Nosebone",
+      "short_name": "Indy Nosebone",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 150,
+      "raw_bytes_hex": "0b496e6479204e6f7365626f6e65000a9600011300020d0f",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0158901",
+      "verification_status": "binary_parsed",
+      "trick_id": 126
+    },
+    {
+      "slot_offset_hex": "0x0600",
+      "bytecode_offset_hex": "0x63C6",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        2,
+        2,
+        9
+      ],
+      "combo": "\u2193 + \u2193 + \u25cb",
+      "name": "Indy Stiffy",
+      "short_name": "Indy Stiffy",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 250,
+      "raw_bytes_hex": "0300020002000900c6631400",
+      "assigned_skaters": [
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Rune Glifberg",
+        "Eric Koston",
+        "Rodney Mullen",
+        "Chad Muska",
+        "Andrew Reynolds",
+        "Geoff Rowley",
+        "Elissa Steamer",
+        "Jamie Thomas",
+        "Bam Margera",
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3",
+        "Officer Dick",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0158BC6",
+      "verification_status": "binary_parsed",
+      "trick_id": 127
+    },
+    {
+      "slot_offset_hex": "0x10B4",
+      "bytecode_offset_hex": "0x5B28",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        4,
+        4,
+        9
+      ],
+      "combo": "\u2192 + \u2192 + \u25cb",
+      "name": "Japan Air",
+      "short_name": "Japan Air",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 175,
+      "raw_bytes_hex": "0300040004000900285b1400",
+      "assigned_skaters": [
+        "Bucky Lasek"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0158328",
+      "verification_status": "binary_parsed",
+      "trick_id": 128
+    },
+    {
+      "slot_offset_hex": "0x10A8",
+      "bytecode_offset_hex": "0x62F8",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        3,
+        3,
+        9
+      ],
+      "combo": "\u2190 + \u2190 + \u25cb",
+      "name": "Judo",
+      "short_name": "Judo",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 300,
+      "raw_bytes_hex": "0300030003000900f8621400",
+      "assigned_skaters": [
+        "Bucky Lasek"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0158AF8",
+      "verification_status": "binary_parsed",
+      "trick_id": 129
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x3068",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "Kissed the Rail",
+      "short_name": "Kissed the Rail",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 100,
+      "raw_bytes_hex": "0b4b697373656420746865205261696c000a64000c20010e",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0155868",
+      "verification_status": "binary_parsed",
+      "trick_id": 130
+    },
+    {
+      "slot_offset_hex": "0x109C",
+      "bytecode_offset_hex": "0x5AC9",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        2,
+        2,
+        9
+      ],
+      "combo": "\u2193 + \u2193 + \u25cb",
+      "name": "Madonna",
+      "short_name": "Madonna",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 250,
+      "raw_bytes_hex": "0300020002000900c95a1400",
+      "assigned_skaters": [
+        "Bucky Lasek"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01582C9",
+      "verification_status": "binary_parsed",
+      "trick_id": 131
+    },
+    {
+      "slot_offset_hex": "0x0236",
+      "bytecode_offset_hex": "0x5D2C",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        3,
+        9
+      ],
+      "combo": "\u2190 + \u25cb",
+      "name": "Melon",
+      "short_name": "Melon",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 150,
+      "raw_bytes_hex": "0200030009002c5d1400",
+      "assigned_skaters": [
+        "Tony Hawk",
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Rune Glifberg",
+        "Eric Koston",
+        "Bucky Lasek",
+        "Rodney Mullen",
+        "Chad Muska",
+        "Andrew Reynolds",
+        "Geoff Rowley",
+        "Elissa Steamer",
+        "Jamie Thomas",
+        "Bam Margera",
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3",
+        "Officer Dick",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x015852C",
+      "verification_status": "binary_parsed",
+      "trick_id": 132
+    },
+    {
+      "slot_offset_hex": "0x01E6",
+      "bytecode_offset_hex": "0x622B",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        6,
+        9
+      ],
+      "combo": "\u2197 + \u25cb",
+      "name": "Method",
+      "short_name": "Method",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 250,
+      "raw_bytes_hex": "0200060009002b621400",
+      "assigned_skaters": [
+        "Tony Hawk",
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Rune Glifberg",
+        "Rodney Mullen",
+        "Elissa Steamer",
+        "Bam Margera",
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3",
+        "Officer Dick"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0158A2B",
+      "verification_status": "binary_parsed",
+      "trick_id": 133
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x6903",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "Mick Street",
+      "short_name": "Mick Street",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 5000,
+      "raw_bytes_hex": "0b4d69636b20537472656574000a88133b016b00022b0000",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0159103",
+      "verification_status": "binary_parsed",
+      "trick_id": 134
+    },
+    {
+      "slot_offset_hex": "0x098E",
+      "bytecode_offset_hex": "0x5EF7",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        6,
+        9
+      ],
+      "combo": "\u2197 + \u25cb",
+      "name": "Mute",
+      "short_name": "Mute",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 175,
+      "raw_bytes_hex": "020006000900f75e1400",
+      "assigned_skaters": [
+        "Eric Koston",
+        "Chad Muska",
+        "Andrew Reynolds",
+        "Geoff Rowley",
+        "Jamie Thomas",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01586F7",
+      "verification_status": "binary_parsed",
+      "trick_id": 135
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x6137",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "Nosebone",
+      "short_name": "Nosebone",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 300,
+      "raw_bytes_hex": "0b4e6f7365626f6e65000a2c010c171e000000161245611d",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0158937",
+      "verification_status": "binary_parsed",
+      "trick_id": 136
+    },
+    {
+      "slot_offset_hex": "0x022C",
+      "bytecode_offset_hex": "0x608C",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        1,
+        9
+      ],
+      "combo": "\u2191 + \u25cb",
+      "name": "Nosegrab",
+      "short_name": "Nosegrab",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 150,
+      "raw_bytes_hex": "0200010009008c601400",
+      "assigned_skaters": [
+        "Tony Hawk",
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Rune Glifberg",
+        "Eric Koston",
+        "Bucky Lasek",
+        "Rodney Mullen",
+        "Chad Muska",
+        "Andrew Reynolds",
+        "Geoff Rowley",
+        "Elissa Steamer",
+        "Jamie Thomas",
+        "Bam Margera",
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3",
+        "Officer Dick",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x015888C",
+      "verification_status": "binary_parsed",
+      "trick_id": 137
+    },
+    {
+      "slot_offset_hex": "0x01DC",
+      "bytecode_offset_hex": "0x5E60",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        5,
+        9
+      ],
+      "combo": "\u2196 + \u25cb",
+      "name": "One Foot Japan",
+      "short_name": "One Foot Japan",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 350,
+      "raw_bytes_hex": "020005000900605e1400",
+      "assigned_skaters": [
+        "Tony Hawk",
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Rune Glifberg",
+        "Bucky Lasek",
+        "Rodney Mullen",
+        "Elissa Steamer",
+        "Bam Margera",
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3",
+        "Officer Dick"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0158660",
+      "verification_status": "binary_parsed",
+      "trick_id": 138
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x5FCD",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "Roastbeef",
+      "short_name": "Roastbeef",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 150,
+      "raw_bytes_hex": "0b526f61737462656566000a9600017000020d0f0012e85f",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01587CD",
+      "verification_status": "binary_parsed",
+      "trick_id": 139
+    },
+    {
+      "slot_offset_hex": "0x0184",
+      "bytecode_offset_hex": "0x6293",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        1,
+        1,
+        9
+      ],
+      "combo": "\u2191 + \u2191 + \u25cb",
+      "name": "Rocket Air",
+      "short_name": "Rocket Air",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 250,
+      "raw_bytes_hex": "030001000100090093621400",
+      "assigned_skaters": [
+        "Tony Hawk",
+        "Bucky Lasek"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0158A93",
+      "verification_status": "binary_parsed",
+      "trick_id": 140
+    },
+    {
+      "slot_offset_hex": "0x08FC",
+      "bytecode_offset_hex": "0x5F5B",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        1,
+        1,
+        9
+      ],
+      "combo": "\u2191 + \u2191 + \u25cb",
+      "name": "Seatbelt air",
+      "short_name": "Seatbelt air",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 175,
+      "raw_bytes_hex": "03000100010009005b5f1400",
+      "assigned_skaters": [
+        "Eric Koston",
+        "Chad Muska",
+        "Andrew Reynolds",
+        "Geoff Rowley",
+        "Jamie Thomas",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x015875B",
+      "verification_status": "binary_parsed",
+      "trick_id": 141
+    },
+    {
+      "slot_offset_hex": "0x0920",
+      "bytecode_offset_hex": "0x6169",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        4,
+        4,
+        9
+      ],
+      "combo": "\u2192 + \u2192 + \u25cb",
+      "name": "Shifty",
+      "short_name": "Shifty",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 150,
+      "raw_bytes_hex": "030004000400090069611400",
+      "assigned_skaters": [
+        "Eric Koston",
+        "Chad Muska",
+        "Andrew Reynolds",
+        "Geoff Rowley",
+        "Jamie Thomas",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0158969",
+      "verification_status": "binary_parsed",
+      "trick_id": 142
+    },
+    {
+      "slot_offset_hex": "0x01FA",
+      "bytecode_offset_hex": "0x5B8B",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        7,
+        9
+      ],
+      "combo": "\u2199 + \u25cb",
+      "name": "Stalefish",
+      "short_name": "Stalefish",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 175,
+      "raw_bytes_hex": "0200070009008b5b1400",
+      "assigned_skaters": [
+        "Tony Hawk",
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Rune Glifberg",
+        "Eric Koston",
+        "Rodney Mullen",
+        "Chad Muska",
+        "Andrew Reynolds",
+        "Geoff Rowley",
+        "Elissa Steamer",
+        "Jamie Thomas",
+        "Bam Margera",
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3",
+        "Officer Dick",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x015838B",
+      "verification_status": "binary_parsed",
+      "trick_id": 143
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x6403",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "Stiffy",
+      "short_name": "Stiffy",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 500,
+      "raw_bytes_hex": "0b537469666679000af4010c173200000016120f641d1e00",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0158C03",
+      "verification_status": "binary_parsed",
+      "trick_id": 144
+    },
+    {
+      "slot_offset_hex": "0x0190",
+      "bytecode_offset_hex": "0x5C52",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        2,
+        2,
+        9
+      ],
+      "combo": "\u2193 + \u2193 + \u25cb",
+      "name": "Tailgrab",
+      "short_name": "Tailgrab",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 150,
+      "raw_bytes_hex": "0300020002000900525c1400",
+      "assigned_skaters": [
+        "Tony Hawk",
+        "Eric Koston",
+        "Chad Muska",
+        "Andrew Reynolds",
+        "Geoff Rowley",
+        "Jamie Thomas",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0158452",
+      "verification_status": "binary_parsed",
+      "trick_id": 145
+    },
+    {
+      "slot_offset_hex": "0x0686",
+      "bytecode_offset_hex": "0x5EBB",
+      "flags_hex": "0x0014",
+      "keys_raw": [
+        6,
+        9
+      ],
+      "combo": "\u2197 + \u25cb",
+      "name": "Wrap Around",
+      "short_name": "Wrap Around",
+      "category": "grab",
+      "is_special": false,
+      "base_score": 700,
+      "raw_bytes_hex": "020006000900bb5e1400",
+      "assigned_skaters": [
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Rune Glifberg",
+        "Bucky Lasek",
+        "Rodney Mullen",
+        "Elissa Steamer",
+        "Bam Margera",
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3",
+        "Officer Dick"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01586BB",
+      "verification_status": "binary_parsed",
+      "trick_id": 146
+    },
+    {
+      "slot_offset_hex": "0x00DE",
+      "bytecode_offset_hex": "0x444E",
+      "flags_hex": "0x0814",
+      "keys_raw": [
+        2,
+        2,
+        12
+      ],
+      "combo": "\u2193 + \u2193 + \u25b3",
+      "name": "BS Bluntslide",
+      "short_name": "BS Bluntslide",
+      "category": "grind",
+      "is_special": false,
+      "base_score": 250,
+      "raw_bytes_hex": "0300020002000c004e441408",
+      "assigned_skaters": [
+        "Tony Hawk",
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Rune Glifberg",
+        "Eric Koston",
+        "Bucky Lasek",
+        "Rodney Mullen",
+        "Chad Muska",
+        "Andrew Reynolds",
+        "Geoff Rowley",
+        "Elissa Steamer",
+        "Jamie Thomas",
+        "Bam Margera",
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3",
+        "Officer Dick",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0156C4E",
+      "verification_status": "binary_parsed",
+      "trick_id": 147
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x3DA7",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "BS Boardslide",
+      "short_name": "BS Boardslide",
+      "category": "grind",
+      "is_special": false,
+      "base_score": 200,
+      "raw_bytes_hex": "0b425320426f617264736c696465000ac80041bf3d3f0800",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01565A7",
+      "verification_status": "binary_parsed",
+      "trick_id": 148
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x3EBB",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "BS Lipslide",
+      "short_name": "BS Lipslide",
+      "category": "grind",
+      "is_special": false,
+      "base_score": 200,
+      "raw_bytes_hex": "0b4253204c6970736c696465000ac80041d13e3f0900192b",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01566BB",
+      "verification_status": "binary_parsed",
+      "trick_id": 149
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x48D0",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "BS NoseGrind",
+      "short_name": "BS NoseGrind",
+      "category": "grind",
+      "is_special": false,
+      "base_score": 100,
+      "raw_bytes_hex": "0b4253204e6f73654772696e64000a64002a524919254901",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01570D0",
+      "verification_status": "binary_parsed",
+      "trick_id": 150
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x465F",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "BS Nosebluntslide",
+      "short_name": "BS Nosebluntslide",
+      "category": "grind",
+      "is_special": false,
+      "base_score": 250,
+      "raw_bytes_hex": "0b4253204e6f7365626c756e74736c696465000afa004178",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0156E5F",
+      "verification_status": "binary_parsed",
+      "trick_id": 151
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x3B86",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "BS Noseslide",
+      "short_name": "BS Noseslide",
+      "category": "grind",
+      "is_special": false,
+      "base_score": 150,
+      "raw_bytes_hex": "0b4253204e6f7365736c696465000a9600419a3b19f13b2a",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0156386",
+      "verification_status": "binary_parsed",
+      "trick_id": 152
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x3CA0",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "BS Tailslide",
+      "short_name": "BS Tailslide",
+      "category": "grind",
+      "is_special": false,
+      "base_score": 150,
+      "raw_bytes_hex": "0b4253205461696c736c696465000a960041b43c190b3d2a",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01564A0",
+      "verification_status": "binary_parsed",
+      "trick_id": 153
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x4500",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "FS Bluntslide",
+      "short_name": "FS Bluntslide",
+      "category": "grind",
+      "is_special": false,
+      "base_score": 250,
+      "raw_bytes_hex": "0b465320426c756e74736c696465000afa00411545196c45",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0156D00",
+      "verification_status": "binary_parsed",
+      "trick_id": 154
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x3E31",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "FS Boardslide",
+      "short_name": "FS Boardslide",
+      "category": "grind",
+      "is_special": false,
+      "base_score": 200,
+      "raw_bytes_hex": "0b465320426f617264736c696465000ac80041493e3f0900",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0156631",
+      "verification_status": "binary_parsed",
+      "trick_id": 155
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x3F43",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "FS Lipslide",
+      "short_name": "FS Lipslide",
+      "category": "grind",
+      "is_special": false,
+      "base_score": 200,
+      "raw_bytes_hex": "0b4653204c6970736c696465000ac80041593f3f080019b3",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0156743",
+      "verification_status": "binary_parsed",
+      "trick_id": 156
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x4829",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "FS NoseGrind",
+      "short_name": "FS NoseGrind",
+      "category": "grind",
+      "is_special": false,
+      "base_score": 100,
+      "raw_bytes_hex": "0b4653204e6f73654772696e64000a64002aab48197e4801",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0157029",
+      "verification_status": "binary_parsed",
+      "trick_id": 157
+    },
+    {
+      "slot_offset_hex": "0x00D2",
+      "bytecode_offset_hex": "0x4581",
+      "flags_hex": "0x0814",
+      "keys_raw": [
+        1,
+        1,
+        12
+      ],
+      "combo": "\u2191 + \u2191 + \u25b3",
+      "name": "FS Nosebluntslide",
+      "short_name": "FS Nosebluntslide",
+      "category": "grind",
+      "is_special": false,
+      "base_score": 250,
+      "raw_bytes_hex": "0300010001000c0081451408",
+      "assigned_skaters": [
+        "Tony Hawk",
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Rune Glifberg",
+        "Eric Koston",
+        "Bucky Lasek",
+        "Rodney Mullen",
+        "Chad Muska",
+        "Andrew Reynolds",
+        "Geoff Rowley",
+        "Elissa Steamer",
+        "Jamie Thomas",
+        "Bam Margera",
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3",
+        "Officer Dick",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0156D81",
+      "verification_status": "binary_parsed",
+      "trick_id": 158
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x3C14",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "FS Noseslide",
+      "short_name": "FS Noseslide",
+      "category": "grind",
+      "is_special": false,
+      "base_score": 150,
+      "raw_bytes_hex": "0b4653204e6f7365736c696465000a960041283c197d3c2a",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0156414",
+      "verification_status": "binary_parsed",
+      "trick_id": 159
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x3D26",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "FS Tailslide",
+      "short_name": "FS Tailslide",
+      "category": "grind",
+      "is_special": false,
+      "base_score": 150,
+      "raw_bytes_hex": "0b4653205461696c736c696465000a9600413a3d198f3d2a",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0156526",
+      "verification_status": "binary_parsed",
+      "trick_id": 160
+    },
+    {
+      "slot_offset_hex": null,
+      "bytecode_offset_hex": "0x4BB0",
+      "flags_hex": "0x0000",
+      "keys_raw": [],
+      "combo": "Special / Modifier / Sub-trick",
+      "name": "Nosegrind",
+      "short_name": "Nosegrind",
+      "category": "grind",
+      "is_special": false,
+      "base_score": 100,
+      "raw_bytes_hex": "0b4e6f73656772696e64000a640022012800021c02090500",
+      "assigned_skaters": [
+        "Engine Trick Table"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01573B0",
+      "verification_status": "binary_parsed",
+      "trick_id": 161
+    },
+    {
+      "slot_offset_hex": "0x014A",
+      "bytecode_offset_hex": "0x2E45",
+      "flags_hex": "0x4032",
+      "keys_raw": [
+        2,
+        12
+      ],
+      "combo": "\u2193 + \u25b3",
+      "name": "180 BS Rock n Roll",
+      "short_name": "180 BS Rock n Roll",
+      "category": "lip",
+      "is_special": false,
+      "base_score": 750,
+      "raw_bytes_hex": "020002000c00452e3240",
+      "assigned_skaters": [
+        "Tony Hawk",
+        "Steve Caballero",
+        "Eric Koston",
+        "Bucky Lasek",
+        "Chad Muska",
+        "Geoff Rowley",
+        "Jamie Thomas",
+        "Officer Dick",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0155645",
+      "verification_status": "binary_parsed",
+      "trick_id": 162
+    },
+    {
+      "slot_offset_hex": "0x05A4",
+      "bytecode_offset_hex": "0x2D87",
+      "flags_hex": "0x4032",
+      "keys_raw": [
+        5,
+        12
+      ],
+      "combo": "\u2196 + \u25b3",
+      "name": "BS Axle Stall",
+      "short_name": "BS Axle Stall",
+      "category": "lip",
+      "is_special": false,
+      "base_score": 500,
+      "raw_bytes_hex": "020005000c00872d3240",
+      "assigned_skaters": [
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Rodney Mullen",
+        "Andrew Reynolds",
+        "Elissa Steamer",
+        "Bam Margera"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0155587",
+      "verification_status": "binary_parsed",
+      "trick_id": 163
+    },
+    {
+      "slot_offset_hex": "0x05D6",
+      "bytecode_offset_hex": "0x2B2C",
+      "flags_hex": "0x4032",
+      "keys_raw": [
+        2,
+        12
+      ],
+      "combo": "\u2193 + \u25b3",
+      "name": "BS Disaster",
+      "short_name": "BS Disaster",
+      "category": "lip",
+      "is_special": false,
+      "base_score": 800,
+      "raw_bytes_hex": "020002000c002c2b3240",
+      "assigned_skaters": [
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Rune Glifberg",
+        "Eric Koston",
+        "Rodney Mullen",
+        "Chad Muska",
+        "Andrew Reynolds",
+        "Geoff Rowley",
+        "Elissa Steamer",
+        "Jamie Thomas",
+        "Bam Margera",
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3",
+        "Officer Dick",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x015532C",
+      "verification_status": "binary_parsed",
+      "trick_id": 164
+    },
+    {
+      "slot_offset_hex": "0x0136",
+      "bytecode_offset_hex": "0x2D34",
+      "flags_hex": "0x4032",
+      "keys_raw": [
+        4,
+        12
+      ],
+      "combo": "\u2192 + \u25b3",
+      "name": "Eggplant",
+      "short_name": "Eggplant",
+      "category": "lip",
+      "is_special": false,
+      "base_score": 900,
+      "raw_bytes_hex": "020004000c00342d3240",
+      "assigned_skaters": [
+        "Tony Hawk",
+        "Rune Glifberg",
+        "Bucky Lasek"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0155534",
+      "verification_status": "binary_parsed",
+      "trick_id": 165
+    },
+    {
+      "slot_offset_hex": "0x0BDC",
+      "bytecode_offset_hex": "0x2C01",
+      "flags_hex": "0x4032",
+      "keys_raw": [
+        1,
+        12
+      ],
+      "combo": "\u2191 + \u25b3",
+      "name": "FS Nosepick",
+      "short_name": "FS Nosepick",
+      "category": "lip",
+      "is_special": false,
+      "base_score": 900,
+      "raw_bytes_hex": "020001000c00012c3240",
+      "assigned_skaters": [
+        "Jamie Thomas"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0155401",
+      "verification_status": "binary_parsed",
+      "trick_id": 166
+    },
+    {
+      "slot_offset_hex": "0x012C",
+      "bytecode_offset_hex": "0x2DEF",
+      "flags_hex": "0x4032",
+      "keys_raw": [
+        1,
+        12
+      ],
+      "combo": "\u2191 + \u25b3",
+      "name": "Gymnast Plant",
+      "short_name": "Gymnast Plant",
+      "category": "lip",
+      "is_special": false,
+      "base_score": 1500,
+      "raw_bytes_hex": "020001000c00ef2d3240",
+      "assigned_skaters": [
+        "Tony Hawk"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01555EF",
+      "verification_status": "binary_parsed",
+      "trick_id": 167
+    },
+    {
+      "slot_offset_hex": "0x0EE4",
+      "bytecode_offset_hex": "0x2CE1",
+      "flags_hex": "0x4032",
+      "keys_raw": [
+        1,
+        12
+      ],
+      "combo": "\u2191 + \u25b3",
+      "name": "Handplant",
+      "short_name": "Handplant",
+      "category": "lip",
+      "is_special": false,
+      "base_score": 750,
+      "raw_bytes_hex": "020001000c00e12c3240",
+      "assigned_skaters": [
+        "Rune Glifberg",
+        "Bucky Lasek"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01554E1",
+      "verification_status": "binary_parsed",
+      "trick_id": 168
+    },
+    {
+      "slot_offset_hex": "0x0140",
+      "bytecode_offset_hex": "0x2AD5",
+      "flags_hex": "0x4032",
+      "keys_raw": [
+        3,
+        12
+      ],
+      "combo": "\u2190 + \u25b3",
+      "name": "Mute Invert",
+      "short_name": "Mute Invert",
+      "category": "lip",
+      "is_special": false,
+      "base_score": 1000,
+      "raw_bytes_hex": "020003000c00d52a3240",
+      "assigned_skaters": [
+        "Tony Hawk",
+        "Bucky Lasek"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x01552D5",
+      "verification_status": "binary_parsed",
+      "trick_id": 169
+    },
+    {
+      "slot_offset_hex": "0x05E0",
+      "bytecode_offset_hex": "0x2B97",
+      "flags_hex": "0x4032",
+      "keys_raw": [
+        3,
+        12
+      ],
+      "combo": "\u2190 + \u25b3",
+      "name": "Nosestall",
+      "short_name": "Nosestall",
+      "category": "lip",
+      "is_special": false,
+      "base_score": 750,
+      "raw_bytes_hex": "020003000c00972b3240",
+      "assigned_skaters": [
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Eric Koston",
+        "Rodney Mullen",
+        "Chad Muska",
+        "Andrew Reynolds",
+        "Geoff Rowley",
+        "Elissa Steamer",
+        "Bam Margera",
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3",
+        "Officer Dick",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0155397",
+      "verification_status": "binary_parsed",
+      "trick_id": 170
+    },
+    {
+      "slot_offset_hex": "0x1944",
+      "bytecode_offset_hex": "0x2A7A",
+      "flags_hex": "0x4032",
+      "keys_raw": [
+        3,
+        12
+      ],
+      "combo": "\u2190 + \u25b3",
+      "name": "One Foot Invert",
+      "short_name": "One Foot Invert",
+      "category": "lip",
+      "is_special": false,
+      "base_score": 1500,
+      "raw_bytes_hex": "020003000c007a2a3240",
+      "assigned_skaters": [
+        "Selectable Pool (Create-A-Skater / Edit Tricks)"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x015527A",
+      "verification_status": "binary_parsed",
+      "trick_id": 171
+    },
+    {
+      "slot_offset_hex": "0x05CC",
+      "bytecode_offset_hex": "0x2C75",
+      "flags_hex": "0x4032",
+      "keys_raw": [
+        4,
+        12
+      ],
+      "combo": "\u2192 + \u25b3",
+      "name": "Rock n Roll",
+      "short_name": "Rock n Roll",
+      "category": "lip",
+      "is_special": false,
+      "base_score": 500,
+      "raw_bytes_hex": "020004000c00752c3240",
+      "assigned_skaters": [
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Rune Glifberg",
+        "Eric Koston",
+        "Rodney Mullen",
+        "Chad Muska",
+        "Andrew Reynolds",
+        "Geoff Rowley",
+        "Elissa Steamer",
+        "Jamie Thomas",
+        "Bam Margera",
+        "Officer Dick",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0155475",
+      "verification_status": "binary_parsed",
+      "trick_id": 172
+    },
+    {
+      "slot_offset_hex": "0x00F4",
+      "bytecode_offset_hex": "0x74DD",
+      "flags_hex": "0x241E",
+      "keys_raw": [
+        2,
+        1
+      ],
+      "combo": "\u2193 + \u2191",
+      "name": "NOSE MANUAL",
+      "short_name": "NOSE MANUAL",
+      "category": "manual",
+      "is_special": false,
+      "base_score": 100,
+      "raw_bytes_hex": "020002000100dd741e24",
+      "assigned_skaters": [
+        "Tony Hawk",
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Rune Glifberg",
+        "Eric Koston",
+        "Bucky Lasek",
+        "Rodney Mullen",
+        "Chad Muska",
+        "Andrew Reynolds",
+        "Geoff Rowley",
+        "Elissa Steamer",
+        "Jamie Thomas",
+        "Bam Margera",
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3",
+        "Officer Dick",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x0159CDD",
+      "verification_status": "binary_parsed",
+      "trick_id": 173
+    },
+    {
+      "slot_offset_hex": "0x00FE",
+      "bytecode_offset_hex": "0x7A21",
+      "flags_hex": "0x200E",
+      "keys_raw": [
+        17,
+        16
+      ],
+      "combo": "L2 + R2",
+      "name": "Revert",
+      "short_name": "Revert",
+      "category": "revert",
+      "is_special": false,
+      "base_score": 100,
+      "raw_bytes_hex": "020011001000217a0e20",
+      "assigned_skaters": [
+        "Tony Hawk",
+        "Steve Caballero",
+        "Kareem Campbell",
+        "Rune Glifberg",
+        "Eric Koston",
+        "Bucky Lasek",
+        "Rodney Mullen",
+        "Chad Muska",
+        "Andrew Reynolds",
+        "Geoff Rowley",
+        "Elissa Steamer",
+        "Jamie Thomas",
+        "Bam Margera",
+        "Custom Skater 1",
+        "Custom Skater 2",
+        "Custom Skater 3",
+        "Officer Dick",
+        "Wolverine"
+      ],
+      "source_file": "CD.WAD/tricks.bin",
+      "wad_offset_hex": "0x015A221",
+      "verification_status": "binary_parsed",
+      "trick_id": 174
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "gate": "Phase 7B Google Cloud Firebase Provisioning & Media CDN",
+  "project_id": "thps3-psx-re-vault",
+  "web_app_id": "1:222227791916:web:84e28310ab4dc88ee51189",
+  "auth_providers_enabled": ["googleSignIn", "anonymous"],
+  "firestore_database": "(default) @ southamerica-east1",
+  "firestore_rules_deployed": true,
+  "media_cdn_url": "https://thps3-psx-re-vault.web.app/media",
+  "media_files_deployed": 555,
+  "cors_and_range_verified_http_200": true,
+  "gdrive_vault_url": "https://drive.google.com/drive/folders/1p77AaLmElz5lAN6DYo3mn1CfD3FYCt87",
+  "status": "PASS"
+}

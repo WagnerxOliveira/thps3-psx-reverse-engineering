@@ -1,0 +1,329 @@
+{
+  "account": "wagneroliveira2395@gmail.com",
+  "vault_folder_name": "THPS3-PSX-SLUS01419-Vault",
+  "vault_folder_id": "1p77AaLmElz5lAN6DYo3mn1CfD3FYCt87",
+  "vault_url": "https://drive.google.com/drive/folders/1p77AaLmElz5lAN6DYo3mn1CfD3FYCt87",
+  "privacy": "private_owner_only",
+  "subfolders": {
+    "01_disc_original_backup": {
+      "id": "1AUANZIUU5LZEHlA4c0RbyVbrC2rdF2-k",
+      "url": "https://drive.google.com/drive/folders/1AUANZIUU5LZEHlA4c0RbyVbrC2rdF2-k",
+      "file_count": 4
+    },
+    "02_audio_535_mp3_and_ost": {
+      "id": "1LZZ6KpSt4zc2WbhhgLsRbKETiBTHHXZh",
+      "url": "https://drive.google.com/drive/folders/1LZZ6KpSt4zc2WbhhgLsRbKETiBTHHXZh",
+      "file_count": 13
+    },
+    "03_videos_19_str_mp4": {
+      "id": "1B00Jn_Ru_SlkZj608f57JVrCL_dn84_j",
+      "url": "https://drive.google.com/drive/folders/1B00Jn_Ru_SlkZj608f57JVrCL_dn84_j",
+      "file_count": 19
+    },
+    "04_geometry_3d_glb_obj_blueprints": {
+      "id": "1LfV91Gswoj7fp1VVA0VL116kQ31lgJcW",
+      "url": "https://drive.google.com/drive/folders/1LfV91Gswoj7fp1VVA0VL116kQ31lgJcW",
+      "file_count": 1
+    },
+    "05_reverse_engineering_docs_data": {
+      "id": "1q2TXvVXa8icVysdYnOlPhYiY6kAguN6e",
+      "url": "https://drive.google.com/drive/folders/1q2TXvVXa8icVysdYnOlPhYiY6kAguN6e",
+      "file_count": 8
+    },
+    "06_cloud_saves_backup": {
+      "id": "1uTY-JX9QyGA3bbxN-Z4BVjc3oZPADwK4",
+      "url": "https://drive.google.com/drive/folders/1uTY-JX9QyGA3bbxN-Z4BVjc3oZPADwK4",
+      "file_count": 1
+    }
+  },
+  "files": {
+    "01_disc_original_backup": [
+      {
+        "name": "SHA256SUMS.txt",
+        "id": "1s22BRy64o9NMGK5K2xola4Bm1vswl3dT",
+        "size_bytes": 343,
+        "status": "existing"
+      },
+      {
+        "name": "Tony Hawk`s Pro Skater 3 [U] [SLUS-01419].ccd",
+        "id": "1_4xjEzdt_8sJ1JoKqX2h2ijATzznUaRB",
+        "size_bytes": 789,
+        "status": "existing"
+      },
+      {
+        "name": "Tony Hawk`s Pro Skater 3 [U] [SLUS-01419].img.ecm",
+        "id": "1U8sj0urzCz1Za2mx_qZYNObinVVg9v_d",
+        "size_bytes": 661628048,
+        "status": "existing"
+      },
+      {
+        "name": "Tony Hawk`s Pro Skater 3 [U] [SLUS-01419].sub",
+        "id": "1OjvGhvaMPHxRlT4TlFFZ_nCMvTDQDzTv",
+        "size_bytes": 28817856,
+        "status": "existing"
+      }
+    ],
+    "02_audio_535_mp3_and_ost": [
+      {
+        "name": "THPS3_PS1_All_535_Audio_MP3.zip",
+        "id": "11nv8zKRx25NgiFSLARGGNJgeYzB5y96B",
+        "size_bytes": 93149273,
+        "status": "existing"
+      },
+      {
+        "name": "ost_01_grp2_ch0.mp3",
+        "id": "1LYoCqc-7IayOF76CLmnDi2FpqAGFQwP9",
+        "size_bytes": 3143421,
+        "status": "existing"
+      },
+      {
+        "name": "ost_02_grp2_ch1.mp3",
+        "id": "1WrLZG6CoVmEs4JHpqCROPiKSYSLKlYmM",
+        "size_bytes": 4670109,
+        "status": "existing"
+      },
+      {
+        "name": "ost_03_grp2_ch2.mp3",
+        "id": "1ceCXYjML-7mJnyICqFZNPLPMwJ9hMTOg",
+        "size_bytes": 5445117,
+        "status": "existing"
+      },
+      {
+        "name": "ost_04_grp2_ch3.mp3",
+        "id": "1RkklAFhe6npGmBxeULW6MsUwabFvh9IW",
+        "size_bytes": 4509405,
+        "status": "existing"
+      },
+      {
+        "name": "ost_05_grp2_ch4.mp3",
+        "id": "1IjQZgISpCmcNxK0WmsEV8jA-QaJ4tG0a",
+        "size_bytes": 5900445,
+        "status": "existing"
+      },
+      {
+        "name": "ost_06_grp2_ch5.mp3",
+        "id": "1gGhu8lZjEmZ85S3tqIGAhHwCEgcd1-Gb",
+        "size_bytes": 4226013,
+        "status": "existing"
+      },
+      {
+        "name": "ost_07_grp2_ch6.mp3",
+        "id": "1c05glkM5o9j69yn_6D1_taZF1ikDXc8X",
+        "size_bytes": 4378941,
+        "status": "existing"
+      },
+      {
+        "name": "ost_08_grp2_ch7.mp3",
+        "id": "1zJhC0aozyhaSSsYx6Xi3fdHBIvNJAZL5",
+        "size_bytes": 5674077,
+        "status": "existing"
+      },
+      {
+        "name": "ost_09_grp3_ch0.mp3",
+        "id": "1oJso1Ejku6mo-RSjvLbYCnOgjMPqMpRZ",
+        "size_bytes": 5411421,
+        "status": "existing"
+      },
+      {
+        "name": "ost_10_grp3_ch1.mp3",
+        "id": "15ygDY-A0UFDj88Ao-4ul_BW2yVVwcDcf",
+        "size_bytes": 3440637,
+        "status": "existing"
+      },
+      {
+        "name": "ost_11_grp3_ch2.mp3",
+        "id": "1tZOzCIyZx-2vr-H9jDDcDMNVvwd2-FP7",
+        "size_bytes": 3959901,
+        "status": "existing"
+      },
+      {
+        "name": "ost_12_grp3_ch3.mp3",
+        "id": "1jx8WgSdEBgl62nKndhTu1ffdgyS9J5b_",
+        "size_bytes": 4238109,
+        "status": "existing"
+      }
+    ],
+    "03_videos_19_str_mp4": [
+      {
+        "name": "activ.mp4",
+        "id": "12f0xB_sW9R-IkWCe3eK-1Lgcbv_hHep9",
+        "size_bytes": 434450,
+        "status": "existing"
+      },
+      {
+        "name": "bails01.mp4",
+        "id": "1DYuIH1ZSH8pYj_-AmgmYf95kqQ5tpf2M",
+        "size_bytes": 6597982,
+        "status": "uploaded"
+      },
+      {
+        "name": "bails02.mp4",
+        "id": "1CqwO0PPr4ciNgc2iC9IXRqf0PmD-c-le",
+        "size_bytes": 6158170,
+        "status": "uploaded"
+      },
+      {
+        "name": "bam.mp4",
+        "id": "152Y5qhA09wxS2xmakxhEfe-9LSKfoWfe",
+        "size_bytes": 5356566,
+        "status": "uploaded"
+      },
+      {
+        "name": "caballer.mp4",
+        "id": "1FI-b_6KYs06svOibC8TTEd2nwIfU5Wo4",
+        "size_bytes": 7716076,
+        "status": "uploaded"
+      },
+      {
+        "name": "campbell.mp4",
+        "id": "1vARavCkX4PpbhSNLQJp9P-HXQ1mfdpGm",
+        "size_bytes": 7183955,
+        "status": "uploaded"
+      },
+      {
+        "name": "glifberg.mp4",
+        "id": "15EeAREIJazK3Teg8QAzd5blcRnAWqg1N",
+        "size_bytes": 6229297,
+        "status": "uploaded"
+      },
+      {
+        "name": "hawk.mp4",
+        "id": "1A7yXEM6D9j_RD_wF3dJxQZ3rP1SlBwWM",
+        "size_bytes": 5772158,
+        "status": "uploaded"
+      },
+      {
+        "name": "intro.mp4",
+        "id": "1NT8pD0hrggd-n9ADL6qqsLvkl4a90WKJ",
+        "size_bytes": 11918573,
+        "status": "uploaded"
+      },
+      {
+        "name": "koston.mp4",
+        "id": "1HCLK68HrVfmurY9JXwd4kAyzCbxUr4bU",
+        "size_bytes": 6687730,
+        "status": "uploaded"
+      },
+      {
+        "name": "lasek.mp4",
+        "id": "1PW7henokQY8Buz63I4WxyjAcfj-FGPKJ",
+        "size_bytes": 6061807,
+        "status": "uploaded"
+      },
+      {
+        "name": "logo.mp4",
+        "id": "1aQbhbVbOPWFDxDBSw6u5byBTb_JNj6Ad",
+        "size_bytes": 841937,
+        "status": "uploaded"
+      },
+      {
+        "name": "mullen.mp4",
+        "id": "1QxT-uPa9EVgEhXUVKZdHTxM3PZltqPS8",
+        "size_bytes": 6329717,
+        "status": "uploaded"
+      },
+      {
+        "name": "muska.mp4",
+        "id": "1EtUF7DIGYXjejrzbg9J5PQ7wUl1mW_Bo",
+        "size_bytes": 6099690,
+        "status": "uploaded"
+      },
+      {
+        "name": "reynolds.mp4",
+        "id": "1NVIlJkoq3_Njg6czQ-TBCjKsii2LRU5h",
+        "size_bytes": 7203860,
+        "status": "uploaded"
+      },
+      {
+        "name": "rowley.mp4",
+        "id": "1ej2sSYBmxCqNbk41XMPhVnjopFn4IcRx",
+        "size_bytes": 6157502,
+        "status": "uploaded"
+      },
+      {
+        "name": "shaba.mp4",
+        "id": "1ImPZ_owSm7WIlcZ-DpNIRmxDrYegB7KJ",
+        "size_bytes": 374626,
+        "status": "uploaded"
+      },
+      {
+        "name": "steamer.mp4",
+        "id": "1d37lHUXfovUj051KjvZhovCuDF2mG2eY",
+        "size_bytes": 6951195,
+        "status": "uploaded"
+      },
+      {
+        "name": "thomas.mp4",
+        "id": "1X9h1RCOu5DuojzOqUPiPXfXi1Fky1t_2",
+        "size_bytes": 7769975,
+        "status": "uploaded"
+      }
+    ],
+    "04_geometry_3d_glb_obj_blueprints": [
+      {
+        "name": "THPS3_PS1_3D_GLB_OBJ_Blueprints.zip",
+        "id": "1jZmGFpJq0SSstTPDg6UMvrkTBD1zjlkr",
+        "size_bytes": 15754726,
+        "status": "uploaded"
+      }
+    ],
+    "05_reverse_engineering_docs_data": [
+      {
+        "name": "README.md",
+        "id": "1xO4ohEemsYRtg6IDPOp3O-BK6THEkz4y",
+        "size_bytes": 13248,
+        "status": "uploaded"
+      },
+      {
+        "name": "MODDING_GUIDE.md",
+        "id": "1Dj5WhsZph8UgeuzZ_BuitizL75vaH6tC",
+        "size_bytes": 7817,
+        "status": "uploaded"
+      },
+      {
+        "name": "MEMORY_MAP.md",
+        "id": "1uMMwf-63O-fSfPXQ2GdBnT4CbC-xNOyL",
+        "size_bytes": 9966,
+        "status": "uploaded"
+      },
+      {
+        "name": "OFFSETS_MASTER.md",
+        "id": "1310uHNTBwvq1w_bYIYE1qVTgPxcnhNe2",
+        "size_bytes": 49644,
+        "status": "uploaded"
+      },
+      {
+        "name": "GAME_HISTORY.md",
+        "id": "1qaKKGpSBzAsUutCl_dMPQHs80iBchcVJ",
+        "size_bytes": 5690,
+        "status": "uploaded"
+      },
+      {
+        "name": "SLUS_014.19.sym",
+        "id": "107wxljHdKgtAfxie35dz7Fzg-xEjD-j7",
+        "size_bytes": 1186,
+        "status": "uploaded"
+      },
+      {
+        "name": "SLUS_014.19.cht",
+        "id": "1t4oy580tQ58Gx2zwWwLuBO7Abo3sF-X9",
+        "size_bytes": 533,
+        "status": "uploaded"
+      },
+      {
+        "name": "THPS3_PS1_RE_Data_Catalogs.zip",
+        "id": "1I5-lZ_CfWt5hZF66xqLTPjQTZAFGLheW",
+        "size_bytes": 306942,
+        "status": "uploaded"
+      }
+    ],
+    "06_cloud_saves_backup": [
+      {
+        "name": "README_CLOUD_SAVES.txt",
+        "id": "1ou7ZvvK58tSihIbyf8P3h11nN5nBok6A",
+        "size_bytes": 291,
+        "status": "uploaded"
+      }
+    ]
+  }
+}

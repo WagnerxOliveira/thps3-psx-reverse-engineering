@@ -1,0 +1,11 @@
+{
+  "volume_id": "SLUS_01419",
+  "system_cnf": "BOOT = cdrom:\\SLUS_014.19;1\r\nTCB = 4\r\nEVENT = 10\r\nSTACK = 801FFF00",
+  "license_string": "Licensed  by          Sony Computer Entertainment Amer  ica",
+  "file_count": 25,
+  "directory_count": 1,
+  "unmapped_ranges_count": 1,
+  "unmapped_total_sectors": 150,
+  "libcrypt_detected": true,
+  "bad_q_crc_count": 262
+}

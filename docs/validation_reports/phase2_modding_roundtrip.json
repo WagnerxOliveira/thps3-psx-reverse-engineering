@@ -1,0 +1,16 @@
+{
+  "gate": "Phase 2 Modding Round-Trip",
+  "bit_exact_cd_hed_roundtrip": true,
+  "bit_exact_cd_wad_roundtrip": true,
+  "orig_cd_hed_sha256": "33454323e158d729fce781d329e7144bb01abcd06c4fe7c2b29421bb9ec3d3e7",
+  "orig_cd_wad_sha256": "3885d6e52b53ed1185d3a9dce4ec2a82db40c99bf88eedf24f595aa635d09ed0",
+  "mod_test_target": "hawk2.psh",
+  "mod_test_orig_size": 1344,
+  "mod_test_new_size": 1391,
+  "mod_test_entries_count": 1671,
+  "mod_test_wad_size": 40675328,
+  "mod_test_wad_sha256": "5f6d30182620940f706edba50817f190a5ac120b085bfb1eb2853883b911f83d",
+  "mod_test_sector_aligned": true,
+  "mod_test_readback_verified": true,
+  "exe_patch_test_hunks": 1
+}

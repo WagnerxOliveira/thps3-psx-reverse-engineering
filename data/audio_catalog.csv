@@ -1,0 +1,536 @@
+id,category,title,artist_or_context,source_file,lba_start,raw_offset_hex,codec,sample_rate_hz,channels,duration_sec,mp3_size_bytes,rms,peak
+xa_00,ambience,Foundry — Ambient Background,Foundry (Level 0 Ambient Bed — COMPILED.XA Grp 0 Ch 0),COMPILED.XA,41144,0x05C49A80,CD-ROM XA ADPCM 4-bit Stereo,37800,2,121.6,2920528,5146.07,30949
+xa_01,ambience,Los Angeles — Ambient Background,Los Angeles (Level 1 Ambient Bed — COMPILED.XA Grp 0 Ch 1),COMPILED.XA,41144,0x05C49A80,CD-ROM XA ADPCM 4-bit Stereo,37800,2,221.17,5310360,5293.35,30814
+xa_02,ambience,Rio De Janeiro — Ambient Background,Rio De Janeiro (Level 2 Ambient Bed — COMPILED.XA Grp 0 Ch 2),COMPILED.XA,41144,0x05C49A80,CD-ROM XA ADPCM 4-bit Stereo,37800,2,150.61,3616926,3733.87,24307
+xa_03,ambience,Suburbia — Ambient Background,Suburbia (Level 3 Ambient Bed — COMPILED.XA Grp 0 Ch 3),COMPILED.XA,41144,0x05C49A80,CD-ROM XA ADPCM 4-bit Stereo,37800,2,225.44,5413170,3038.08,30780
+xa_04,ambience,Airport — Ambient Background,Airport (Level 4 Ambient Bed — COMPILED.XA Grp 0 Ch 4),COMPILED.XA,41144,0x05C49A80,CD-ROM XA ADPCM 4-bit Stereo,37800,2,122.24,2936080,4422.08,24157
+xa_05,ambience,Skater Island — Ambient Background (Quiet),Skater Island (Level 5 Ambient Bed — COMPILED.XA Grp 0 Ch 5),COMPILED.XA,41144,0x05C49A80,CD-ROM XA ADPCM 4-bit Stereo,37800,2,60,1442244,0.11,96
+xa_06,ambience,Canada — Ambient Background,Canada (Level 6 Ambient Bed — COMPILED.XA Grp 0 Ch 6),COMPILED.XA,41144,0x05C49A80,CD-ROM XA ADPCM 4-bit Stereo,37800,2,196,4706414,3285.7,30956
+xa_07,ambience,Tokyo — Ambient Background,Tokyo (Level 7 Ambient Bed — COMPILED.XA Grp 0 Ch 7),COMPILED.XA,41144,0x05C49A80,CD-ROM XA ADPCM 4-bit Stereo,37800,2,237.97,5713836,4748.12,25826
+xa_08,ambience,Downhill — Ambient Background,Downhill (Level 8 Ambient Bed — COMPILED.XA Grp 1 Ch 0),COMPILED.XA,76840,0x0AC5AF80,CD-ROM XA ADPCM 4-bit Stereo,37800,2,150.61,3616914,3733.87,24307
+xa_09,soundtrack,Soundtrack Track #01 (Slot 16),COMPILED.XA Grp 2 Ch 0 (Licensed OST),COMPILED.XA,99432,0x0DF07B80,CD-ROM XA ADPCM 4-bit Stereo,37800,2,130.88,3143421,6650.83,32768
+xa_10,soundtrack,Soundtrack Track #02 (Slot 17),COMPILED.XA Grp 2 Ch 1 (Licensed OST),COMPILED.XA,99432,0x0DF07B80,CD-ROM XA ADPCM 4-bit Stereo,37800,2,194.51,4670109,10309.8,32768
+xa_11,soundtrack,Soundtrack Track #03 (Slot 18),COMPILED.XA Grp 2 Ch 2 (Licensed OST),COMPILED.XA,99432,0x0DF07B80,CD-ROM XA ADPCM 4-bit Stereo,37800,2,226.77,5445117,8903.22,32768
+xa_12,soundtrack,Soundtrack Track #04 (Slot 19),COMPILED.XA Grp 2 Ch 3 (Licensed OST),COMPILED.XA,99432,0x0DF07B80,CD-ROM XA ADPCM 4-bit Stereo,37800,2,187.79,4509405,9618.41,32768
+xa_13,soundtrack,Soundtrack Track #05 (Slot 20),COMPILED.XA Grp 2 Ch 4 (Licensed OST),COMPILED.XA,99432,0x0DF07B80,CD-ROM XA ADPCM 4-bit Stereo,37800,2,245.76,5900445,6202.27,32663
+xa_14,soundtrack,Soundtrack Track #06 (Slot 21),COMPILED.XA Grp 2 Ch 5 (Licensed OST),COMPILED.XA,99432,0x0DF07B80,CD-ROM XA ADPCM 4-bit Stereo,37800,2,176,4226013,9415.38,32768
+xa_15,soundtrack,Soundtrack Track #07 (Slot 22),COMPILED.XA Grp 2 Ch 6 (Licensed OST),COMPILED.XA,99432,0x0DF07B80,CD-ROM XA ADPCM 4-bit Stereo,37800,2,182.35,4378941,9437.08,32768
+xa_16,soundtrack,Soundtrack Track #08 (Slot 23),COMPILED.XA Grp 2 Ch 7 (Licensed OST),COMPILED.XA,99432,0x0DF07B80,CD-ROM XA ADPCM 4-bit Stereo,37800,2,236.32,5674077,5217.84,32743
+xa_17,soundtrack,Soundtrack Track #09 (Slot 24),COMPILED.XA Grp 3 Ch 0 (Licensed OST),COMPILED.XA,136296,0x131B7B80,CD-ROM XA ADPCM 4-bit Stereo,37800,2,225.39,5411421,7714.39,32768
+xa_18,soundtrack,Soundtrack Track #10 (Slot 25),COMPILED.XA Grp 3 Ch 1 (Licensed OST),COMPILED.XA,136296,0x131B7B80,CD-ROM XA ADPCM 4-bit Stereo,37800,2,143.25,3440637,8859.48,32768
+xa_19,soundtrack,Soundtrack Track #11 (Slot 26),COMPILED.XA Grp 3 Ch 2 (Licensed OST),COMPILED.XA,136296,0x131B7B80,CD-ROM XA ADPCM 4-bit Stereo,37800,2,164.91,3959901,8660.41,32571
+xa_20,soundtrack,Soundtrack Track #12 (Slot 27),COMPILED.XA Grp 3 Ch 3 (Licensed OST),COMPILED.XA,136296,0x131B7B80,CD-ROM XA ADPCM 4-bit Stereo,37800,2,176.48,4238109,9146.7,32768
+sfx_skate2_01,sfx,SKATE2 SFX #01,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,525,0x0012D770,PS1 SPU ADPCM 4-bit Mono,44100,1,0.119,3124,8457.44,30310
+sfx_skate2_04,sfx,SKATE2 SFX #04,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,526,0x0012E0A0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.156,3542,6757.52,31600
+sfx_skate2_05,sfx,SKATE2 SFX #05,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,528,0x0012F300,PS1 SPU ADPCM 4-bit Mono,8818,1,0.489,6536,5523.42,31330
+sfx_skate2_09,sfx,SKATE2 SFX #09,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,530,0x00130560,PS1 SPU ADPCM 4-bit Mono,8818,1,0.365,5960,6151.05,28672
+sfx_skate2_10,sfx,SKATE2 SFX #10,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,530,0x00130560,PS1 SPU ADPCM 4-bit Mono,13232,1,0.546,6344,8414.95,31361
+sfx_skate2_12,sfx,SKATE2 SFX #12,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,532,0x001317C0,PS1 SPU ADPCM 4-bit Mono,17636,1,0.521,10568,8570.89,31163
+sfx_skate2_13,sfx,SKATE2 SFX #13,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,535,0x00133350,PS1 SPU ADPCM 4-bit Mono,44100,1,0.121,3124,5063.49,28672
+sfx_skate2_14,sfx,SKATE2 SFX #14,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,537,0x001345B0,PS1 SPU ADPCM 4-bit Mono,8818,1,0.667,8264,6476.51,28672
+sfx_skate2_15,sfx,SKATE2 SFX #15,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,538,0x00134EE0,PS1 SPU ADPCM 4-bit Mono,11025,1,0.348,4796,5841.84,29273
+sfx_skate2_16,sfx,SKATE2 SFX #16,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,539,0x00135810,PS1 SPU ADPCM 4-bit Mono,44100,1,0.095,2706,9305.13,31220
+sfx_skate2_17,sfx,SKATE2 SFX #17,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,540,0x00136140,PS1 SPU ADPCM 4-bit Mono,44100,1,0.119,3124,6219.33,29976
+sfx_skate2_18,sfx,SKATE2 SFX #18,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,542,0x001373A0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.106,3124,7558.81,31954
+sfx_skate2_19,sfx,SKATE2 SFX #19,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,543,0x00137CD0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.142,3542,8018.23,32546
+sfx_skate2_20,sfx,SKATE2 SFX #20,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,545,0x00138F30,PS1 SPU ADPCM 4-bit Mono,44100,1,0.403,7722,6167.65,31063
+sfx_skate2_21,sfx,SKATE2 SFX #21,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,550,0x0013BD20,PS1 SPU ADPCM 4-bit Mono,44100,1,0.281,5632,5218.06,29030
+sfx_skate2_22,sfx,SKATE2 SFX #22,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,553,0x0013D8B0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.211,4796,5366.89,30209
+sfx_skate2_23,sfx,SKATE2 SFX #23,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,556,0x0013F440,PS1 SPU ADPCM 4-bit Mono,44100,1,0.375,7304,7802.17,28672
+sfx_skate2_24,sfx,SKATE2 SFX #24,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,561,0x00142230,PS1 SPU ADPCM 4-bit Mono,13232,1,1.708,15560,3347.75,32510
+sfx_skate2_26,sfx,SKATE2 SFX #26,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,567,0x00145950,PS1 SPU ADPCM 4-bit Mono,44100,1,0.075,2288,5498.62,32613
+sfx_skate2_27,sfx,SKATE2 SFX #27,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,568,0x00146280,PS1 SPU ADPCM 4-bit Mono,44100,1,0.089,2706,5691.21,31672
+sfx_skate2_28,sfx,SKATE2 SFX #28,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,569,0x00146BB0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.072,2288,6124.36,31594
+sfx_skate2_29,sfx,SKATE2 SFX #29,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,570,0x001474E0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.088,2706,7307.65,31374
+sfx_skate2_31,sfx,SKATE2 SFX #31,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,571,0x00147E10,PS1 SPU ADPCM 4-bit Mono,44100,1,0.07,2288,7087.64,30976
+sfx_skate2_33,sfx,SKATE2 SFX #33,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,572,0x00148740,PS1 SPU ADPCM 4-bit Mono,44100,1,0.126,3124,7483.18,32283
+sfx_skate2_34,sfx,SKATE2 SFX #34,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,574,0x001499A0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.118,3124,7187.22,31579
+sfx_skate2_35,sfx,SKATE2 SFX #35,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,575,0x0014A2D0,PS1 SPU ADPCM 4-bit Mono,13232,1,0.4,5192,6492.29,31517
+sfx_skate2_37,sfx,SKATE2 SFX #37,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,576,0x0014AC00,PS1 SPU ADPCM 4-bit Mono,17636,1,0.727,14024,6248.91,32290
+sfx_skate2_38,sfx,SKATE2 SFX #38,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,580,0x0014D0C0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.168,3960,4583.77,28672
+sfx_skate2_39,sfx,SKATE2 SFX #39,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,582,0x0014E320,PS1 SPU ADPCM 4-bit Mono,44100,1,0.037,1870,13439.19,28672
+sfx_skate2_40,sfx,SKATE2 SFX #40,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,583,0x0014EC50,PS1 SPU ADPCM 4-bit Mono,44100,1,0.096,2706,5322.18,28672
+sfx_skate2_41,sfx,SKATE2 SFX #41,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,584,0x0014F580,PS1 SPU ADPCM 4-bit Mono,44100,1,0.314,6468,5878.65,32611
+sfx_skate2_42,sfx,SKATE2 SFX #42,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,588,0x00151A40,PS1 SPU ADPCM 4-bit Mono,44100,1,0.113,3124,6246.93,29887
+sfx_skate2_43,sfx,SKATE2 SFX #43,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,589,0x00152370,PS1 SPU ADPCM 4-bit Mono,44100,1,0.171,3960,7692.35,32485
+sfx_skate2_45,sfx,SKATE2 SFX #45,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,591,0x001535D0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.298,6050,7456.65,32383
+sfx_skate2_46,sfx,SKATE2 SFX #46,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,595,0x00155A90,PS1 SPU ADPCM 4-bit Mono,44100,1,0.234,4796,7736.3,32692
+sfx_skate2_48,sfx,SKATE2 SFX #48,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,598,0x00157620,PS1 SPU ADPCM 4-bit Mono,44100,1,0.01,1452,5709.77,28672
+sfx_skate2_49,sfx,SKATE2 SFX #49,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,598,0x00157620,PS1 SPU ADPCM 4-bit Mono,44100,1,0.091,2706,8249.29,31656
+sfx_skate2_50,sfx,SKATE2 SFX #50,"Core Skateboard & Tricks SFX (Ollie, Grind, Land, Bail, Special)",CD.WAD/skate2.vab,599,0x00157F50,PS1 SPU ADPCM 4-bit Mono,17636,1,0.024,2504,7675.9,28672
+sfx_la_01,sfx,LA SFX #01,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,603,0x0015A410,PS1 SPU ADPCM 4-bit Mono,44100,1,0.425,8110,10149.65,31136
+sfx_la_02,sfx,LA SFX #02,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,608,0x0015D200,PS1 SPU ADPCM 4-bit Mono,44100,1,0.382,7274,10517.81,32478
+sfx_la_03,sfx,LA SFX #03,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,613,0x0015FFF0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.272,5602,12211.13,31132
+sfx_la_04,sfx,LA SFX #04,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,617,0x001624B0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.43,8110,8416.31,31107
+sfx_la_05,sfx,LA SFX #05,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,622,0x001652A0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.216,4766,5516.67,27854
+sfx_la_06,sfx,LA SFX #06,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,624,0x00166500,PS1 SPU ADPCM 4-bit Mono,44100,1,0.522,9364,11081.1,30246
+sfx_la_07,sfx,LA SFX #07,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,631,0x0016A550,PS1 SPU ADPCM 4-bit Mono,44100,1,0.093,2676,8086.12,31934
+sfx_la_08,sfx,LA SFX #08,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,632,0x0016AE80,PS1 SPU ADPCM 4-bit Mono,44100,1,0.119,3094,4229.56,30542
+sfx_la_09,sfx,LA SFX #09,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,634,0x0016C0E0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.091,2676,5210.75,32026
+sfx_la_10,sfx,LA SFX #10,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,635,0x0016CA10,PS1 SPU ADPCM 4-bit Mono,44100,1,0.147,3512,5962.7,32149
+sfx_la_11,sfx,LA SFX #11,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,637,0x0016DC70,PS1 SPU ADPCM 4-bit Mono,44100,1,0.039,3930,7449.13,31124
+sfx_la_12,sfx,LA SFX #12,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,637,0x0016DC70,PS1 SPU ADPCM 4-bit Mono,44100,1,0.092,2676,5988.47,30913
+sfx_la_13,sfx,LA SFX #13,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,638,0x0016E5A0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.622,11036,5935.05,31882
+sfx_la_14,sfx,LA SFX #14,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,646,0x00172F20,PS1 SPU ADPCM 4-bit Mono,44100,1,0.39,7274,8451.12,30154
+sfx_la_15,sfx,LA SFX #15,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,651,0x00175D10,PS1 SPU ADPCM 4-bit Mono,44100,1,0.243,5184,10876.19,32435
+sfx_la_16,sfx,LA SFX #16,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,654,0x001778A0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.387,7274,7976.2,30941
+sfx_la_17,sfx,LA SFX #17,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,658,0x00179D60,PS1 SPU ADPCM 4-bit Mono,44100,1,0.239,5184,7180.26,29963
+sfx_la_18,sfx,LA SFX #18,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,661,0x0017B8F0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.199,4348,7875.39,31889
+sfx_la_19,sfx,LA SFX #19,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,664,0x0017D480,PS1 SPU ADPCM 4-bit Mono,44100,1,0.254,5184,7962.83,32424
+sfx_la_20,sfx,LA SFX #20,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,667,0x0017F010,PS1 SPU ADPCM 4-bit Mono,44100,1,0.278,5602,8035.95,30517
+sfx_la_21,sfx,LA SFX #21,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,670,0x00180BA0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.919,16051,5951.06,31273
+sfx_la_22,sfx,LA SFX #22,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,682,0x001879E0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.115,3094,7992.61,28672
+sfx_la_23,sfx,LA SFX #23,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,683,0x00188310,PS1 SPU ADPCM 4-bit Mono,44100,1,1.355,22738,8743.93,32135
+sfx_la_24,sfx,LA SFX #24,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,700,0x00191F40,PS1 SPU ADPCM 4-bit Mono,44100,1,0.983,16887,9703.97,31227
+sfx_la_25,sfx,LA SFX #25,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,712,0x00198D80,PS1 SPU ADPCM 4-bit Mono,44100,1,0.159,3930,4405.86,28672
+sfx_la_26,sfx,LA SFX #26,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,714,0x00199FE0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.252,5184,9993.93,29036
+sfx_la_27,sfx,LA SFX #27,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,717,0x0019BB70,PS1 SPU ADPCM 4-bit Mono,44100,1,0.257,5184,2917.08,27392
+sfx_la_28,sfx,LA SFX #28,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,720,0x0019D700,PS1 SPU ADPCM 4-bit Mono,44100,1,0.636,11453,8004.7,32347
+sfx_la_29,sfx,LA SFX #29,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,728,0x001A2080,PS1 SPU ADPCM 4-bit Mono,44100,1,0.157,3930,6674.08,32677
+sfx_la_30,sfx,LA SFX #30,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,730,0x001A32E0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.237,5184,5067.29,32725
+sfx_la_31,sfx,LA SFX #31,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,733,0x001A4E70,PS1 SPU ADPCM 4-bit Mono,44100,1,0.636,11453,8002.52,32347
+sfx_la_32,sfx,LA SFX #32,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,741,0x001A97F0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.373,7274,5261.33,29839
+sfx_la_33,sfx,LA SFX #33,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,745,0x001ABCB0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.411,7692,5412.97,32511
+sfx_la_34,sfx,LA SFX #34,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,750,0x001AEAA0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.636,11453,7310.98,32504
+sfx_la_35,sfx,LA SFX #35,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,758,0x001B3420,PS1 SPU ADPCM 4-bit Mono,44100,1,0.143,3512,5432.13,28672
+sfx_la_36,sfx,LA SFX #36,Los Angeles Level Ambient & Object SFX,CD.WAD/la.vab,760,0x001B4680,PS1 SPU ADPCM 4-bit Mono,44100,1,1.173,19813,8048.1,31388
+sfx_shell_01,ui,SHELL SFX #01,"Frontend Menu, UI & Shop SFX",CD.WAD/shell.vab,5853,0x00D20E70,PS1 SPU ADPCM 4-bit Mono,11025,1,43.137,347068,12906.39,32757
+sfx_shell_02,ui,SHELL SFX #02,"Frontend Menu, UI & Shop SFX",CD.WAD/shell.vab,5986,0x00D6D460,PS1 SPU ADPCM 4-bit Mono,44100,1,0.173,3923,4212.08,28672
+sfx_shell_03,ui,SHELL SFX #03,"Frontend Menu, UI & Shop SFX",CD.WAD/shell.vab,5988,0x00D6E6C0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.21,4759,3298.01,28672
+sfx_shell_04,ui,SHELL SFX #04,"Frontend Menu, UI & Shop SFX",CD.WAD/shell.vab,5991,0x00D70250,PS1 SPU ADPCM 4-bit Mono,35282,1,0.203,4771,6163.8,31839
+sfx_shell_05,ui,SHELL SFX #05,"Frontend Menu, UI & Shop SFX",CD.WAD/shell.vab,5993,0x00D714B0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.037,1833,13888.67,32361
+sfx_shell_06,ui,SHELL SFX #06,"Frontend Menu, UI & Shop SFX",CD.WAD/shell.vab,5993,0x00D714B0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.093,2669,8983.37,28672
+sfx_shell_08,ui,SHELL SFX #08,"Frontend Menu, UI & Shop SFX",CD.WAD/shell.vab,5994,0x00D71DE0,PS1 SPU ADPCM 4-bit Mono,13232,1,0.806,8227,5702.42,27992
+sfx_shell_09,ui,SHELL SFX #09,"Frontend Menu, UI & Shop SFX",CD.WAD/shell.vab,5997,0x00D73970,PS1 SPU ADPCM 4-bit Mono,26464,1,0.18,4387,4545.88,31815
+sfx_shell_11,ui,SHELL SFX #11,"Frontend Menu, UI & Shop SFX",CD.WAD/shell.vab,5999,0x00D74BD0,PS1 SPU ADPCM 4-bit Mono,11025,1,0.508,6013,5107.55,28672
+sfx_shell_12,ui,SHELL SFX #12,"Frontend Menu, UI & Shop SFX",CD.WAD/shell.vab,6000,0x00D75500,PS1 SPU ADPCM 4-bit Mono,39686,1,0.265,5595,5244.97,32747
+sfx_shell_13,ui,SHELL SFX #13,"Frontend Menu, UI & Shop SFX",CD.WAD/shell.vab,6003,0x00D77090,PS1 SPU ADPCM 4-bit Mono,26464,1,0.129,3619,5300.91,30863
+sfx_shell_14,ui,SHELL SFX #14,"Frontend Menu, UI & Shop SFX",CD.WAD/shell.vab,6004,0x00D779C0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.01,1415,5709.77,28672
+sfx_skate2g_01,sfx,SKATE2G SFX #01,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6008,0x00D79E80,PS1 SPU ADPCM 4-bit Mono,44100,1,0.119,3107,8457.44,30310
+sfx_skate2g_02,sfx,SKATE2G SFX #02,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6009,0x00D7A7B0,PS1 SPU ADPCM 4-bit Mono,22050,1,0.455,8959,9720.35,31053
+sfx_skate2g_04,sfx,SKATE2G SFX #04,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6012,0x00D7C340,PS1 SPU ADPCM 4-bit Mono,44100,1,0.156,3525,6757.52,31600
+sfx_skate2g_05,sfx,SKATE2G SFX #05,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6014,0x00D7D5A0,PS1 SPU ADPCM 4-bit Mono,8818,1,0.489,6519,5523.42,31330
+sfx_skate2g_09,sfx,SKATE2G SFX #09,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6015,0x00D7DED0,PS1 SPU ADPCM 4-bit Mono,8818,1,0.365,5943,6151.05,28672
+sfx_skate2g_10,sfx,SKATE2G SFX #10,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6016,0x00D7E800,PS1 SPU ADPCM 4-bit Mono,44100,1,0.164,3943,8414.95,31361
+sfx_skate2g_12,sfx,SKATE2G SFX #12,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6018,0x00D7FA60,PS1 SPU ADPCM 4-bit Mono,17636,1,0.521,10551,8570.89,31163
+sfx_skate2g_13,sfx,SKATE2G SFX #13,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6021,0x00D815F0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.121,3107,5063.49,28672
+sfx_skate2g_14,sfx,SKATE2G SFX #14,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6022,0x00D81F20,PS1 SPU ADPCM 4-bit Mono,8818,1,0.391,5943,6122.21,28672
+sfx_skate2g_15,sfx,SKATE2G SFX #15,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6023,0x00D82850,PS1 SPU ADPCM 4-bit Mono,11025,1,0.348,4779,5841.84,29273
+sfx_skate2g_16,sfx,SKATE2G SFX #16,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6024,0x00D83180,PS1 SPU ADPCM 4-bit Mono,35282,1,0.119,3639,9305.13,31220
+sfx_skate2g_17,sfx,SKATE2G SFX #17,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6026,0x00D843E0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.119,3107,6219.33,29976
+sfx_skate2g_18,sfx,SKATE2G SFX #18,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6027,0x00D84D10,PS1 SPU ADPCM 4-bit Mono,44100,1,0.106,3107,7558.81,31954
+sfx_skate2g_19,sfx,SKATE2G SFX #19,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6028,0x00D85640,PS1 SPU ADPCM 4-bit Mono,44100,1,0.142,3525,8018.23,32546
+sfx_skate2g_20,sfx,SKATE2G SFX #20,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6030,0x00D868A0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.403,7705,6167.65,31063
+sfx_skate2g_21,sfx,SKATE2G SFX #21,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6035,0x00D89690,PS1 SPU ADPCM 4-bit Mono,44100,1,0.281,5615,5218.06,29030
+sfx_skate2g_22,sfx,SKATE2G SFX #22,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6039,0x00D8BB50,PS1 SPU ADPCM 4-bit Mono,44100,1,0.211,4779,5366.89,30209
+sfx_skate2g_24,sfx,SKATE2G SFX #24,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6041,0x00D8CDB0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.512,9377,3347.75,32510
+sfx_skate2g_26,sfx,SKATE2G SFX #26,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6048,0x00D90E00,PS1 SPU ADPCM 4-bit Mono,35282,1,0.079,3063,6677.39,31905
+sfx_skate2g_27,sfx,SKATE2G SFX #27,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6048,0x00D90E00,PS1 SPU ADPCM 4-bit Mono,35282,1,0.094,3063,7268.12,32047
+sfx_skate2g_29,sfx,SKATE2G SFX #29,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6049,0x00D91730,PS1 SPU ADPCM 4-bit Mono,44100,1,0.065,2271,7275.39,32019
+sfx_skate2g_30,sfx,SKATE2G SFX #30,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6050,0x00D92060,PS1 SPU ADPCM 4-bit Mono,44100,1,0.109,3107,7540.72,32383
+sfx_skate2g_31,sfx,SKATE2G SFX #31,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6051,0x00D92990,PS1 SPU ADPCM 4-bit Mono,44100,1,0.135,3525,8234.71,32083
+sfx_skate2g_32,sfx,SKATE2G SFX #32,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6053,0x00D93BF0,PS1 SPU ADPCM 4-bit Mono,11025,1,0.439,5615,8848.85,32217
+sfx_skate2g_33,sfx,SKATE2G SFX #33,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6054,0x00D94520,PS1 SPU ADPCM 4-bit Mono,44100,1,0.103,2689,6832.49,29236
+sfx_skate2g_34,sfx,SKATE2G SFX #34,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6056,0x00D95780,PS1 SPU ADPCM 4-bit Mono,44100,1,0.245,5197,3580.35,31086
+sfx_skate2g_35,sfx,SKATE2G SFX #35,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6059,0x00D97310,PS1 SPU ADPCM 4-bit Mono,44100,1,0.133,3525,9558.82,32441
+sfx_skate2g_37,sfx,SKATE2G SFX #37,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6060,0x00D97C40,PS1 SPU ADPCM 4-bit Mono,17636,1,0.629,12279,13238.41,28672
+sfx_skate2g_38,sfx,SKATE2G SFX #38,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6064,0x00D9A100,PS1 SPU ADPCM 4-bit Mono,35282,1,0.21,4791,4583.77,28672
+sfx_skate2g_39,sfx,SKATE2G SFX #39,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6066,0x00D9B360,PS1 SPU ADPCM 4-bit Mono,35282,1,0.047,2487,13439.19,28672
+sfx_skate2g_40,sfx,SKATE2G SFX #40,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6066,0x00D9B360,PS1 SPU ADPCM 4-bit Mono,44100,1,0.096,2689,5322.18,28672
+sfx_skate2g_41,sfx,SKATE2G SFX #41,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6067,0x00D9BC90,PS1 SPU ADPCM 4-bit Mono,44100,1,0.314,6451,5878.65,32611
+sfx_skate2g_42,sfx,SKATE2G SFX #42,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6071,0x00D9E150,PS1 SPU ADPCM 4-bit Mono,44100,1,0.113,3107,6246.93,29887
+sfx_skate2g_43,sfx,SKATE2G SFX #43,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6073,0x00D9F3B0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.171,3943,7692.35,32485
+sfx_skate2g_45,sfx,SKATE2G SFX #45,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6075,0x00DA0610,PS1 SPU ADPCM 4-bit Mono,44100,1,0.298,6033,7456.65,32383
+sfx_skate2g_46,sfx,SKATE2G SFX #46,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6078,0x00DA21A0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.234,4779,7736.3,32692
+sfx_skate2g_48,sfx,SKATE2G SFX #48,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6081,0x00DA3D30,PS1 SPU ADPCM 4-bit Mono,44100,1,0.01,1435,5709.77,28672
+sfx_skate2g_49,sfx,SKATE2G SFX #49,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6081,0x00DA3D30,PS1 SPU ADPCM 4-bit Mono,35282,1,0.113,3639,8249.29,31656
+sfx_skate2g_50,sfx,SKATE2G SFX #50,Core Skateboard SFX Variant (Grind/Metal/Wood),CD.WAD/skate2g.vab,6083,0x00DA4F90,PS1 SPU ADPCM 4-bit Mono,17636,1,0.024,2487,7675.9,28672
+sfx_skate2p_01,sfx,SKATE2P SFX #01,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6087,0x00DA7450,PS1 SPU ADPCM 4-bit Mono,44100,1,0.119,3105,8457.44,30310
+sfx_skate2p_03,sfx,SKATE2P SFX #03,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6089,0x00DA86B0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.163,3941,6163.8,31839
+sfx_skate2p_05,sfx,SKATE2P SFX #05,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6091,0x00DA9910,PS1 SPU ADPCM 4-bit Mono,8818,1,0.489,6517,5523.42,31330
+sfx_skate2p_09,sfx,SKATE2P SFX #09,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6092,0x00DAA240,PS1 SPU ADPCM 4-bit Mono,8818,1,0.365,5941,6151.05,28672
+sfx_skate2p_10,sfx,SKATE2P SFX #10,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6093,0x00DAAB70,PS1 SPU ADPCM 4-bit Mono,44100,1,0.164,3941,8414.95,31361
+sfx_skate2p_12,sfx,SKATE2P SFX #12,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6095,0x00DABDD0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.208,4359,8570.89,31163
+sfx_skate2p_13,sfx,SKATE2P SFX #13,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6097,0x00DAD030,PS1 SPU ADPCM 4-bit Mono,44100,1,0.121,3105,5063.49,28672
+sfx_skate2p_15,sfx,SKATE2P SFX #15,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6099,0x00DAE290,PS1 SPU ADPCM 4-bit Mono,11025,1,0.348,4777,5841.84,29273
+sfx_skate2p_16,sfx,SKATE2P SFX #16,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6100,0x00DAEBC0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.095,2687,9305.13,31220
+sfx_skate2p_17,sfx,SKATE2P SFX #17,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6101,0x00DAF4F0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.119,3105,6219.33,29976
+sfx_skate2p_18,sfx,SKATE2P SFX #18,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6103,0x00DB0750,PS1 SPU ADPCM 4-bit Mono,44100,1,0.106,3105,7558.81,31954
+sfx_skate2p_19,sfx,SKATE2P SFX #19,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6104,0x00DB1080,PS1 SPU ADPCM 4-bit Mono,44100,1,0.142,3523,8018.23,32546
+sfx_skate2p_20,sfx,SKATE2P SFX #20,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6106,0x00DB22E0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.403,7703,6167.65,31063
+sfx_skate2p_21,sfx,SKATE2P SFX #21,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6111,0x00DB50D0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.281,5613,5218.06,29030
+sfx_skate2p_22,sfx,SKATE2P SFX #22,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6114,0x00DB6C60,PS1 SPU ADPCM 4-bit Mono,44100,1,0.211,4777,5366.89,30209
+sfx_skate2p_23,sfx,SKATE2P SFX #23,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6117,0x00DB87F0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.375,7285,7158.59,28672
+sfx_skate2p_26,sfx,SKATE2P SFX #26,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6121,0x00DBACB0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.075,2269,5498.62,32613
+sfx_skate2p_27,sfx,SKATE2P SFX #27,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6122,0x00DBB5E0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.089,2687,5691.21,31672
+sfx_skate2p_28,sfx,SKATE2P SFX #28,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6123,0x00DBBF10,PS1 SPU ADPCM 4-bit Mono,44100,1,0.076,2269,7268.12,32047
+sfx_skate2p_29,sfx,SKATE2P SFX #29,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6124,0x00DBC840,PS1 SPU ADPCM 4-bit Mono,44100,1,0.088,2687,7307.65,31374
+sfx_skate2p_30,sfx,SKATE2P SFX #30,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6125,0x00DBD170,PS1 SPU ADPCM 4-bit Mono,44100,1,0.09,2687,7472.31,31283
+sfx_skate2p_31,sfx,SKATE2P SFX #31,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6127,0x00DBE3D0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.063,2269,6677.39,31905
+sfx_skate2p_32,sfx,SKATE2P SFX #32,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6127,0x00DBE3D0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.126,3105,7483.18,32283
+sfx_skate2p_33,sfx,SKATE2P SFX #33,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6129,0x00DBF630,PS1 SPU ADPCM 4-bit Mono,44100,1,0.118,3105,7187.22,31579
+sfx_skate2p_34,sfx,SKATE2P SFX #34,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6130,0x00DBFF60,PS1 SPU ADPCM 4-bit Mono,44100,1,0.103,2687,6832.49,29236
+sfx_skate2p_37,sfx,SKATE2P SFX #37,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6132,0x00DC11C0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.168,3941,4583.77,28672
+sfx_skate2p_38,sfx,SKATE2P SFX #38,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6134,0x00DC2420,PS1 SPU ADPCM 4-bit Mono,44100,1,0.037,1851,13439.19,28672
+sfx_skate2p_39,sfx,SKATE2P SFX #39,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6134,0x00DC2420,PS1 SPU ADPCM 4-bit Mono,44100,1,0.096,2687,5322.18,28672
+sfx_skate2p_40,sfx,SKATE2P SFX #40,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6135,0x00DC2D50,PS1 SPU ADPCM 4-bit Mono,44100,1,0.314,6449,5878.65,32611
+sfx_skate2p_41,sfx,SKATE2P SFX #41,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6139,0x00DC5210,PS1 SPU ADPCM 4-bit Mono,44100,1,0.113,3105,6246.93,29887
+sfx_skate2p_42,sfx,SKATE2P SFX #42,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6141,0x00DC6470,PS1 SPU ADPCM 4-bit Mono,44100,1,0.171,3941,7692.35,32485
+sfx_skate2p_44,sfx,SKATE2P SFX #44,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6143,0x00DC76D0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.01,1433,5709.77,28672
+sfx_skate2p_48,sfx,SKATE2P SFX #48,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6143,0x00DC76D0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.375,7285,4084.12,28672
+sfx_skate2p_49,sfx,SKATE2P SFX #49,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6148,0x00DCA4C0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.253,5195,7193.02,32470
+sfx_skate2p_50,sfx,SKATE2P SFX #50,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6151,0x00DCC050,PS1 SPU ADPCM 4-bit Mono,44100,1,0.35,6867,6472.7,30191
+sfx_skate2p_51,sfx,SKATE2P SFX #51,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6155,0x00DCE510,PS1 SPU ADPCM 4-bit Mono,44100,1,0.01,1433,7792.63,28672
+sfx_skate2p_52,sfx,SKATE2P SFX #52,Core Skateboard SFX Variant (2-Player / Ped),CD.WAD/skate2p.vab,6155,0x00DCE510,PS1 SPU ADPCM 4-bit Mono,44100,1,0.091,2687,8249.29,31656
+sfx_foun_01,sfx,FOUN SFX #01,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6160,0x00DD1300,PS1 SPU ADPCM 4-bit Mono,44100,1,0.425,8108,10149.65,31136
+sfx_foun_02,sfx,FOUN SFX #02,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6165,0x00DD40F0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.382,7272,10517.81,32478
+sfx_foun_03,sfx,FOUN SFX #03,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6170,0x00DD6EE0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.272,5600,12211.13,31132
+sfx_foun_04,sfx,FOUN SFX #04,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6174,0x00DD93A0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.43,8108,8416.31,31107
+sfx_foun_05,sfx,FOUN SFX #05,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6179,0x00DDC190,PS1 SPU ADPCM 4-bit Mono,30868,1,0.308,6504,5516.67,27854
+sfx_foun_06,sfx,FOUN SFX #06,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6181,0x00DDD3F0,PS1 SPU ADPCM 4-bit Mono,30868,1,0.746,13416,11081.1,30246
+sfx_foun_07,sfx,FOUN SFX #07,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6188,0x00DE1440,PS1 SPU ADPCM 4-bit Mono,44100,1,0.093,2674,8086.12,31934
+sfx_foun_08,sfx,FOUN SFX #08,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6189,0x00DE1D70,PS1 SPU ADPCM 4-bit Mono,44100,1,0.119,3092,4229.56,30542
+sfx_foun_09,sfx,FOUN SFX #09,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6191,0x00DE2FD0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.091,2674,5210.75,32026
+sfx_foun_10,sfx,FOUN SFX #10,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6192,0x00DE3900,PS1 SPU ADPCM 4-bit Mono,44100,1,0.147,3510,5962.7,32149
+sfx_foun_11,sfx,FOUN SFX #11,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6194,0x00DE4B60,PS1 SPU ADPCM 4-bit Mono,30868,1,0.056,2472,7449.13,31124
+sfx_foun_12,sfx,FOUN SFX #12,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6194,0x00DE4B60,PS1 SPU ADPCM 4-bit Mono,30868,1,0.132,3624,5988.47,30913
+sfx_foun_13,sfx,FOUN SFX #13,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6195,0x00DE5490,PS1 SPU ADPCM 4-bit Mono,44100,1,0.622,11034,5935.05,31882
+sfx_foun_14,sfx,FOUN SFX #14,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6203,0x00DE9E10,PS1 SPU ADPCM 4-bit Mono,44100,1,0.39,7272,8451.12,30154
+sfx_foun_15,sfx,FOUN SFX #15,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6208,0x00DECC00,PS1 SPU ADPCM 4-bit Mono,44100,1,0.243,5182,10876.19,32435
+sfx_foun_16,sfx,FOUN SFX #16,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6211,0x00DEE790,PS1 SPU ADPCM 4-bit Mono,44100,1,0.387,7272,7976.2,30941
+sfx_foun_17,sfx,FOUN SFX #17,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6215,0x00DF0C50,PS1 SPU ADPCM 4-bit Mono,44100,1,0.636,11451,7310.98,32504
+sfx_foun_18,sfx,FOUN SFX #18,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6223,0x00DF55D0,PS1 SPU ADPCM 4-bit Mono,30868,1,0.284,5928,7875.39,31889
+sfx_foun_19,sfx,FOUN SFX #19,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6226,0x00DF7160,PS1 SPU ADPCM 4-bit Mono,30868,1,0.363,7656,7962.83,32424
+sfx_foun_20,sfx,FOUN SFX #20,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6229,0x00DF8CF0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.278,5600,8035.95,30517
+sfx_foun_22,sfx,FOUN SFX #22,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6232,0x00DFA880,PS1 SPU ADPCM 4-bit Mono,44100,1,0.115,3092,7992.61,28672
+sfx_foun_25,sfx,FOUN SFX #25,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6234,0x00DFBAE0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.159,3928,4405.86,28672
+sfx_foun_26,sfx,FOUN SFX #26,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6236,0x00DFCD40,PS1 SPU ADPCM 4-bit Mono,44100,1,0.252,5182,9993.93,29036
+sfx_foun_27,sfx,FOUN SFX #27,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6239,0x00DFE8D0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.257,5182,2917.08,27392
+sfx_foun_29,sfx,FOUN SFX #29,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6242,0x00E00460,PS1 SPU ADPCM 4-bit Mono,44100,1,0.157,3928,6674.08,32677
+sfx_foun_30,sfx,FOUN SFX #30,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6244,0x00E016C0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.507,9362,10235.53,32646
+sfx_foun_31,sfx,FOUN SFX #31,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6250,0x00E04DE0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.211,4764,8374.57,28672
+sfx_foun_32,sfx,FOUN SFX #32,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6253,0x00E06970,PS1 SPU ADPCM 4-bit Mono,11025,1,0.579,6854,5728.87,32322
+sfx_foun_33,sfx,FOUN SFX #33,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6254,0x00E072A0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.372,7272,9155.45,32739
+sfx_foun_34,sfx,FOUN SFX #34,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6259,0x00E0A090,PS1 SPU ADPCM 4-bit Mono,44100,1,0.392,7272,9018.72,30819
+sfx_foun_35,sfx,FOUN SFX #35,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6264,0x00E0CE80,PS1 SPU ADPCM 4-bit Mono,44100,1,0.318,6436,11645.42,32229
+sfx_foun_37,sfx,FOUN SFX #37,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6268,0x00E0F340,PS1 SPU ADPCM 4-bit Mono,30868,1,0.61,11112,7384.55,32738
+sfx_foun_38,sfx,FOUN SFX #38,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6273,0x00E12130,PS1 SPU ADPCM 4-bit Mono,30868,1,0.454,8808,12548.33,31632
+sfx_foun_39,sfx,FOUN SFX #39,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6277,0x00E145F0,PS1 SPU ADPCM 4-bit Mono,30868,1,0.718,12840,5339.25,29724
+sfx_foun_40,sfx,FOUN SFX #40,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6283,0x00E17D10,PS1 SPU ADPCM 4-bit Mono,44100,1,0.671,11869,7067.96,31894
+sfx_foun_41,sfx,FOUN SFX #41,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6291,0x00E1C690,PS1 SPU ADPCM 4-bit Mono,44100,1,0.318,6436,10610.53,31726
+sfx_foun_42,sfx,FOUN SFX #42,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6295,0x00E1EB50,PS1 SPU ADPCM 4-bit Mono,44100,1,0.455,8526,7498.56,32749
+sfx_foun_43,sfx,FOUN SFX #43,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6301,0x00E22270,PS1 SPU ADPCM 4-bit Mono,44100,1,0.159,3928,9848.28,31901
+sfx_foun_44,sfx,FOUN SFX #44,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6303,0x00E234D0,PS1 SPU ADPCM 4-bit Mono,11025,1,1.272,12287,8419.06,30917
+sfx_foun_45,sfx,FOUN SFX #45,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6307,0x00E25990,PS1 SPU ADPCM 4-bit Mono,44100,1,0.072,2256,4247,24576
+sfx_foun_46,sfx,FOUN SFX #46,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6308,0x00E262C0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.318,6436,7112.04,28672
+sfx_foun_47,sfx,FOUN SFX #47,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6312,0x00E28780,PS1 SPU ADPCM 4-bit Mono,44100,1,0.581,10616,9307.91,31686
+sfx_foun_48,sfx,FOUN SFX #48,Foundry Level Ambient & Object SFX,CD.WAD/foun.vab,6319,0x00E2C7D0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.443,8108,6775.17,30873
+sfx_can_01,sfx,CAN SFX #01,Canada Level Ambient & Object SFX,CD.WAD/can.vab,6328,0x00E31A80,PS1 SPU ADPCM 4-bit Mono,44100,1,0.425,8106,10149.65,31136
+sfx_can_02,sfx,CAN SFX #02,Canada Level Ambient & Object SFX,CD.WAD/can.vab,6333,0x00E34870,PS1 SPU ADPCM 4-bit Mono,44100,1,0.382,7270,10517.81,32478
+sfx_can_03,sfx,CAN SFX #03,Canada Level Ambient & Object SFX,CD.WAD/can.vab,6338,0x00E37660,PS1 SPU ADPCM 4-bit Mono,44100,1,0.272,5598,12211.13,31132
+sfx_can_04,sfx,CAN SFX #04,Canada Level Ambient & Object SFX,CD.WAD/can.vab,6341,0x00E391F0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.43,8106,8416.31,31107
+sfx_can_05,sfx,CAN SFX #05,Canada Level Ambient & Object SFX,CD.WAD/can.vab,6347,0x00E3C910,PS1 SPU ADPCM 4-bit Mono,30868,1,0.308,6502,5516.67,27854
+sfx_can_06,sfx,CAN SFX #06,Canada Level Ambient & Object SFX,CD.WAD/can.vab,6349,0x00E3DB70,PS1 SPU ADPCM 4-bit Mono,44100,1,0.522,9360,11081.1,30246
+sfx_can_07,sfx,CAN SFX #07,Canada Level Ambient & Object SFX,CD.WAD/can.vab,6356,0x00E41BC0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.093,2672,8086.12,31934
+sfx_can_08,sfx,CAN SFX #08,Canada Level Ambient & Object SFX,CD.WAD/can.vab,6357,0x00E424F0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.119,3090,4229.56,30542
+sfx_can_09,sfx,CAN SFX #09,Canada Level Ambient & Object SFX,CD.WAD/can.vab,6358,0x00E42E20,PS1 SPU ADPCM 4-bit Mono,44100,1,0.091,2672,5210.75,32026
+sfx_can_10,sfx,CAN SFX #10,Canada Level Ambient & Object SFX,CD.WAD/can.vab,6359,0x00E43750,PS1 SPU ADPCM 4-bit Mono,44100,1,0.147,3508,5962.7,32149
+sfx_can_11,sfx,CAN SFX #11,Canada Level Ambient & Object SFX,CD.WAD/can.vab,6361,0x00E449B0,PS1 SPU ADPCM 4-bit Mono,30868,1,0.056,2470,7449.13,31124
+sfx_can_12,sfx,CAN SFX #12,Canada Level Ambient & Object SFX,CD.WAD/can.vab,6362,0x00E452E0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.092,2672,5988.47,30913
+sfx_can_13,sfx,CAN SFX #13,Canada Level Ambient & Object SFX,CD.WAD/can.vab,6363,0x00E45C10,PS1 SPU ADPCM 4-bit Mono,44100,1,0.636,11449,7310.98,32504
+sfx_can_14,sfx,CAN SFX #14,Canada Level Ambient & Object SFX,CD.WAD/can.vab,6371,0x00E4A590,PS1 SPU ADPCM 4-bit Mono,44100,1,0.39,7270,8451.12,30154
+sfx_can_15,sfx,CAN SFX #15,Canada Level Ambient & Object SFX,CD.WAD/can.vab,6376,0x00E4D380,PS1 SPU ADPCM 4-bit Mono,44100,1,0.243,5180,10876.19,32435
+sfx_can_16,sfx,CAN SFX #16,Canada Level Ambient & Object SFX,CD.WAD/can.vab,6378,0x00E4E5E0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.387,7270,7976.2,30941
+sfx_can_18,sfx,CAN SFX #18,Canada Level Ambient & Object SFX,CD.WAD/can.vab,6383,0x00E513D0,PS1 SPU ADPCM 4-bit Mono,30868,1,0.284,5926,7875.39,31889
+sfx_can_19,sfx,CAN SFX #19,Canada Level Ambient & Object SFX,CD.WAD/can.vab,6386,0x00E52F60,PS1 SPU ADPCM 4-bit Mono,44100,1,0.254,5180,7962.83,32424
+sfx_can_20,sfx,CAN SFX #20,Canada Level Ambient & Object SFX,CD.WAD/can.vab,6389,0x00E54AF0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.278,5598,8035.95,30517
+sfx_can_22,sfx,CAN SFX #22,Canada Level Ambient & Object SFX,CD.WAD/can.vab,6392,0x00E56680,PS1 SPU ADPCM 4-bit Mono,44100,1,0.115,3090,7992.61,28672
+sfx_can_25,sfx,CAN SFX #25,Canada Level Ambient & Object SFX,CD.WAD/can.vab,6394,0x00E578E0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.159,3926,4405.86,28672
+sfx_can_26,sfx,CAN SFX #26,Canada Level Ambient & Object SFX,CD.WAD/can.vab,6396,0x00E58B40,PS1 SPU ADPCM 4-bit Mono,44100,1,0.252,5180,9993.93,29036
+sfx_can_27,sfx,CAN SFX #27,Canada Level Ambient & Object SFX,CD.WAD/can.vab,6399,0x00E5A6D0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.257,5180,2917.08,27392
+sfx_can_29,sfx,CAN SFX #29,Canada Level Ambient & Object SFX,CD.WAD/can.vab,6402,0x00E5C260,PS1 SPU ADPCM 4-bit Mono,44100,1,0.157,3926,6674.08,32677
+sfx_can_30,sfx,CAN SFX #30,Canada Level Ambient & Object SFX,CD.WAD/can.vab,6404,0x00E5D4C0,PS1 SPU ADPCM 4-bit Mono,44100,1,1.165,19809,3980.25,28672
+sfx_can_31,sfx,CAN SFX #31,Canada Level Ambient & Object SFX,CD.WAD/can.vab,6418,0x00E65560,PS1 SPU ADPCM 4-bit Mono,30868,1,0.864,15142,5384.47,31279
+sfx_can_32,sfx,CAN SFX #32,Canada Level Ambient & Object SFX,CD.WAD/can.vab,6426,0x00E69EE0,PS1 SPU ADPCM 4-bit Mono,44100,1,1.303,21898,6611.76,30989
+sfx_can_33,sfx,CAN SFX #33,Canada Level Ambient & Object SFX,CD.WAD/can.vab,6442,0x00E731E0,PS1 SPU ADPCM 4-bit Mono,44100,1,1.502,25242,2768.43,32593
+sfx_can_34,sfx,CAN SFX #34,Canada Level Ambient & Object SFX,CD.WAD/can.vab,6460,0x00E7D740,PS1 SPU ADPCM 4-bit Mono,44100,1,1.438,24406,6179.55,30214
+sfx_can_35,sfx,CAN SFX #35,Canada Level Ambient & Object SFX,CD.WAD/can.vab,6478,0x00E87CA0,PS1 SPU ADPCM 4-bit Mono,11025,1,1.379,13121,7412.45,31191
+sfx_can_37,sfx,CAN SFX #37,Canada Level Ambient & Object SFX,CD.WAD/can.vab,6482,0x00E8A160,PS1 SPU ADPCM 4-bit Mono,11025,1,4.742,39871,6803.68,32263
+sfx_can_38,sfx,CAN SFX #38,Canada Level Ambient & Object SFX,CD.WAD/can.vab,6497,0x00E92B30,PS1 SPU ADPCM 4-bit Mono,11025,1,0.957,9778,7180.26,29963
+sfx_ap_01,sfx,AP SFX #01,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6504,0x00E96B80,PS1 SPU ADPCM 4-bit Mono,44100,1,0.425,8106,10149.65,31136
+sfx_ap_02,sfx,AP SFX #02,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6509,0x00E99970,PS1 SPU ADPCM 4-bit Mono,44100,1,0.382,7270,10517.81,32478
+sfx_ap_03,sfx,AP SFX #03,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6514,0x00E9C760,PS1 SPU ADPCM 4-bit Mono,44100,1,0.272,5598,12211.13,31132
+sfx_ap_04,sfx,AP SFX #04,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6518,0x00E9EC20,PS1 SPU ADPCM 4-bit Mono,44100,1,0.43,8106,8416.31,31107
+sfx_ap_05,sfx,AP SFX #05,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6523,0x00EA1A10,PS1 SPU ADPCM 4-bit Mono,30868,1,0.308,6502,5516.67,27854
+sfx_ap_06,sfx,AP SFX #06,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6525,0x00EA2C70,PS1 SPU ADPCM 4-bit Mono,30868,1,0.746,13414,11081.1,30246
+sfx_ap_07,sfx,AP SFX #07,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6532,0x00EA6CC0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.093,2672,8086.12,31934
+sfx_ap_08,sfx,AP SFX #08,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6533,0x00EA75F0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.119,3090,4229.56,30542
+sfx_ap_09,sfx,AP SFX #09,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6535,0x00EA8850,PS1 SPU ADPCM 4-bit Mono,44100,1,0.091,2672,5210.75,32026
+sfx_ap_10,sfx,AP SFX #10,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6536,0x00EA9180,PS1 SPU ADPCM 4-bit Mono,44100,1,0.147,3508,5962.7,32149
+sfx_ap_11,sfx,AP SFX #11,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6538,0x00EAA3E0,PS1 SPU ADPCM 4-bit Mono,30868,1,0.056,2470,7449.13,31124
+sfx_ap_12,sfx,AP SFX #12,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6538,0x00EAA3E0,PS1 SPU ADPCM 4-bit Mono,30868,1,0.132,3622,5988.47,30913
+sfx_ap_13,sfx,AP SFX #13,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6539,0x00EAAD10,PS1 SPU ADPCM 4-bit Mono,44100,1,0.636,11449,7310.98,32504
+sfx_ap_14,sfx,AP SFX #14,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6547,0x00EAF690,PS1 SPU ADPCM 4-bit Mono,44100,1,0.39,7270,8451.12,30154
+sfx_ap_15,sfx,AP SFX #15,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6552,0x00EB2480,PS1 SPU ADPCM 4-bit Mono,44100,1,0.243,5180,10876.19,32435
+sfx_ap_16,sfx,AP SFX #16,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6555,0x00EB4010,PS1 SPU ADPCM 4-bit Mono,44100,1,0.387,7270,7976.2,30941
+sfx_ap_18,sfx,AP SFX #18,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6560,0x00EB6E00,PS1 SPU ADPCM 4-bit Mono,30868,1,0.284,5926,7875.39,31889
+sfx_ap_19,sfx,AP SFX #19,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6562,0x00EB8060,PS1 SPU ADPCM 4-bit Mono,30868,1,0.363,7654,7962.83,32424
+sfx_ap_20,sfx,AP SFX #20,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6565,0x00EB9BF0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.278,5598,8035.95,30517
+sfx_ap_22,sfx,AP SFX #22,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6569,0x00EBC0B0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.115,3090,7992.61,28672
+sfx_ap_25,sfx,AP SFX #25,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6570,0x00EBC9E0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.159,3926,4405.86,28672
+sfx_ap_26,sfx,AP SFX #26,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6572,0x00EBDC40,PS1 SPU ADPCM 4-bit Mono,44100,1,0.252,5180,9993.93,29036
+sfx_ap_27,sfx,AP SFX #27,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6575,0x00EBF7D0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.257,5180,2917.08,27392
+sfx_ap_29,sfx,AP SFX #29,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6578,0x00EC1360,PS1 SPU ADPCM 4-bit Mono,44100,1,0.157,3926,6674.08,32677
+sfx_ap_30,sfx,AP SFX #30,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6580,0x00EC25C0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.636,11449,9055.41,30915
+sfx_ap_31,sfx,AP SFX #31,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6588,0x00EC6F40,PS1 SPU ADPCM 4-bit Mono,44100,1,0.919,16047,5951.06,31273
+sfx_ap_32,sfx,AP SFX #32,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6599,0x00ECD450,PS1 SPU ADPCM 4-bit Mono,44100,1,0.289,6016,5841.86,31496
+sfx_ap_33,sfx,AP SFX #33,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6603,0x00ECF910,PS1 SPU ADPCM 4-bit Mono,44100,1,0.608,11032,9226.04,31241
+sfx_ap_34,sfx,AP SFX #34,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6610,0x00ED3960,PS1 SPU ADPCM 4-bit Mono,44100,1,0.953,16465,9015.96,30820
+sfx_ap_35,sfx,AP SFX #35,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6622,0x00EDA7A0,PS1 SPU ADPCM 4-bit Mono,44100,1,1.086,18555,11458.46,32652
+sfx_ap_36,sfx,AP SFX #36,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6635,0x00EE1F10,PS1 SPU ADPCM 4-bit Mono,30868,1,0.908,16294,6986.86,30965
+sfx_ap_37,sfx,AP SFX #37,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6643,0x00EE6890,PS1 SPU ADPCM 4-bit Mono,11025,1,2.108,18973,5965.49,27458
+sfx_ap_38,sfx,AP SFX #38,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6650,0x00EEA8E0,PS1 SPU ADPCM 4-bit Mono,30868,1,1.594,27238,9130.66,31723
+sfx_ap_39,sfx,AP SFX #39,Airport Level Ambient & Object SFX,CD.WAD/ap.vab,6664,0x00EF2980,PS1 SPU ADPCM 4-bit Mono,30868,1,1.357,23206,2364.51,32509
+sfx_sub_01,sfx,SUB SFX #01,Suburbia Level Ambient & Object SFX,CD.WAD/sub.vab,6679,0x00EFB350,PS1 SPU ADPCM 4-bit Mono,44100,1,0.425,8108,10149.65,31136
+sfx_sub_02,sfx,SUB SFX #02,Suburbia Level Ambient & Object SFX,CD.WAD/sub.vab,6684,0x00EFE140,PS1 SPU ADPCM 4-bit Mono,44100,1,0.382,7272,10517.81,32478
+sfx_sub_03,sfx,SUB SFX #03,Suburbia Level Ambient & Object SFX,CD.WAD/sub.vab,6689,0x00F00F30,PS1 SPU ADPCM 4-bit Mono,44100,1,0.272,5600,12211.13,31132
+sfx_sub_04,sfx,SUB SFX #04,Suburbia Level Ambient & Object SFX,CD.WAD/sub.vab,6692,0x00F02AC0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.43,8108,8416.31,31107
+sfx_sub_05,sfx,SUB SFX #05,Suburbia Level Ambient & Object SFX,CD.WAD/sub.vab,6698,0x00F061E0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.216,4764,5516.67,27854
+sfx_sub_06,sfx,SUB SFX #06,Suburbia Level Ambient & Object SFX,CD.WAD/sub.vab,6700,0x00F07440,PS1 SPU ADPCM 4-bit Mono,30868,1,0.746,13416,11081.1,30246
+sfx_sub_07,sfx,SUB SFX #07,Suburbia Level Ambient & Object SFX,CD.WAD/sub.vab,6707,0x00F0B490,PS1 SPU ADPCM 4-bit Mono,44100,1,0.093,2674,8086.12,31934
+sfx_sub_08,sfx,SUB SFX #08,Suburbia Level Ambient & Object SFX,CD.WAD/sub.vab,6708,0x00F0BDC0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.119,3092,4229.56,30542
+sfx_sub_09,sfx,SUB SFX #09,Suburbia Level Ambient & Object SFX,CD.WAD/sub.vab,6709,0x00F0C6F0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.091,2674,5210.75,32026
+sfx_sub_10,sfx,SUB SFX #10,Suburbia Level Ambient & Object SFX,CD.WAD/sub.vab,6710,0x00F0D020,PS1 SPU ADPCM 4-bit Mono,44100,1,0.147,3510,5962.7,32149
+sfx_sub_11,sfx,SUB SFX #11,Suburbia Level Ambient & Object SFX,CD.WAD/sub.vab,6712,0x00F0E280,PS1 SPU ADPCM 4-bit Mono,44100,1,0.039,3928,7449.13,31124
+sfx_sub_12,sfx,SUB SFX #12,Suburbia Level Ambient & Object SFX,CD.WAD/sub.vab,6713,0x00F0EBB0,PS1 SPU ADPCM 4-bit Mono,30868,1,0.132,3624,5988.47,30913
+sfx_sub_13,sfx,SUB SFX #13,Suburbia Level Ambient & Object SFX,CD.WAD/sub.vab,6714,0x00F0F4E0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.622,11034,5935.05,31882
+sfx_sub_14,sfx,SUB SFX #14,Suburbia Level Ambient & Object SFX,CD.WAD/sub.vab,6722,0x00F13E60,PS1 SPU ADPCM 4-bit Mono,44100,1,0.39,7272,8451.12,30154
+sfx_sub_15,sfx,SUB SFX #15,Suburbia Level Ambient & Object SFX,CD.WAD/sub.vab,6726,0x00F16320,PS1 SPU ADPCM 4-bit Mono,44100,1,0.243,5182,10876.19,32435
+sfx_sub_16,sfx,SUB SFX #16,Suburbia Level Ambient & Object SFX,CD.WAD/sub.vab,6729,0x00F17EB0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.387,7272,7976.2,30941
+sfx_sub_17,sfx,SUB SFX #17,Suburbia Level Ambient & Object SFX,CD.WAD/sub.vab,6734,0x00F1ACA0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.636,11451,7310.98,32504
+sfx_sub_18,sfx,SUB SFX #18,Suburbia Level Ambient & Object SFX,CD.WAD/sub.vab,6742,0x00F1F620,PS1 SPU ADPCM 4-bit Mono,44100,1,0.199,4346,7875.39,31889
+sfx_sub_19,sfx,SUB SFX #19,Suburbia Level Ambient & Object SFX,CD.WAD/sub.vab,6744,0x00F20880,PS1 SPU ADPCM 4-bit Mono,30868,1,0.363,7656,7962.83,32424
+sfx_sub_20,sfx,SUB SFX #20,Suburbia Level Ambient & Object SFX,CD.WAD/sub.vab,6747,0x00F22410,PS1 SPU ADPCM 4-bit Mono,44100,1,0.278,5600,8035.95,30517
+sfx_sub_22,sfx,SUB SFX #22,Suburbia Level Ambient & Object SFX,CD.WAD/sub.vab,6751,0x00F248D0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.115,3092,7992.61,28672
+sfx_sub_25,sfx,SUB SFX #25,Suburbia Level Ambient & Object SFX,CD.WAD/sub.vab,6752,0x00F25200,PS1 SPU ADPCM 4-bit Mono,44100,1,0.159,3928,4405.86,28672
+sfx_sub_26,sfx,SUB SFX #26,Suburbia Level Ambient & Object SFX,CD.WAD/sub.vab,6754,0x00F26460,PS1 SPU ADPCM 4-bit Mono,44100,1,0.252,5182,9993.93,29036
+sfx_sub_27,sfx,SUB SFX #27,Suburbia Level Ambient & Object SFX,CD.WAD/sub.vab,6757,0x00F27FF0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.257,5182,2917.08,27392
+sfx_sub_28,sfx,SUB SFX #28,Suburbia Level Ambient & Object SFX,CD.WAD/sub.vab,6761,0x00F2A4B0,PS1 SPU ADPCM 4-bit Mono,11025,1,5.394,45306,7860.48,31044
+sfx_sub_29,sfx,SUB SFX #29,Suburbia Level Ambient & Object SFX,CD.WAD/sub.vab,6777,0x00F337B0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.157,3928,6674.08,32677
+sfx_sub_30,sfx,SUB SFX #30,Suburbia Level Ambient & Object SFX,CD.WAD/sub.vab,6779,0x00F34A10,PS1 SPU ADPCM 4-bit Mono,44100,1,1.438,24408,6179.55,30214
+sfx_sub_31,sfx,SUB SFX #31,Suburbia Level Ambient & Object SFX,CD.WAD/sub.vab,6797,0x00F3EF70,PS1 SPU ADPCM 4-bit Mono,44100,1,1.089,18557,7124.54,28672
+sfx_sub_32,sfx,SUB SFX #32,Suburbia Level Ambient & Object SFX,CD.WAD/sub.vab,6810,0x00F466E0,PS1 SPU ADPCM 4-bit Mono,30868,1,2.779,46248,6931.9,31672
+sfx_sub_33,sfx,SUB SFX #33,Suburbia Level Ambient & Object SFX,CD.WAD/sub.vab,6834,0x00F54360,PS1 SPU ADPCM 4-bit Mono,44100,1,0.778,13541,8429.79,32581
+sfx_sub_34,sfx,SUB SFX #34,Suburbia Level Ambient & Object SFX,CD.WAD/sub.vab,6844,0x00F59F40,PS1 SPU ADPCM 4-bit Mono,44100,1,0.485,8944,6459.25,30127
+sfx_jap_01,sfx,JAP SFX #01,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,6855,0x00F60450,PS1 SPU ADPCM 4-bit Mono,22050,1,1.271,21897,7237.23,28672
+sfx_jap_02,sfx,JAP SFX #02,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,6862,0x00F644A0,PS1 SPU ADPCM 4-bit Mono,22050,1,0.763,13956,10517.81,32478
+sfx_jap_03,sfx,JAP SFX #03,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,6867,0x00F67290,PS1 SPU ADPCM 4-bit Mono,44100,1,0.272,5597,12211.13,31132
+sfx_jap_04,sfx,JAP SFX #04,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,6870,0x00F68E20,PS1 SPU ADPCM 4-bit Mono,44100,1,0.43,8105,8416.31,31107
+sfx_jap_05,sfx,JAP SFX #05,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,6876,0x00F6C540,PS1 SPU ADPCM 4-bit Mono,17636,1,1.589,27813,7310.98,32504
+sfx_jap_06,sfx,JAP SFX #06,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,6884,0x00F70EC0,PS1 SPU ADPCM 4-bit Mono,17636,1,1.305,23205,11081.1,30246
+sfx_jap_07,sfx,JAP SFX #07,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,6890,0x00F745E0,PS1 SPU ADPCM 4-bit Mono,22050,1,0.187,4761,8086.12,31934
+sfx_jap_08,sfx,JAP SFX #08,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,6891,0x00F74F10,PS1 SPU ADPCM 4-bit Mono,22050,1,0.239,5597,4229.56,30542
+sfx_jap_09,sfx,JAP SFX #09,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,6893,0x00F76170,PS1 SPU ADPCM 4-bit Mono,44100,1,0.091,2671,5210.75,32026
+sfx_jap_10,sfx,JAP SFX #10,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,6894,0x00F76AA0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.147,3507,5962.7,32149
+sfx_jap_11,sfx,JAP SFX #11,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,6896,0x00F77D00,PS1 SPU ADPCM 4-bit Mono,17636,1,0.098,3621,7449.13,31124
+sfx_jap_12,sfx,JAP SFX #12,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,6896,0x00F77D00,PS1 SPU ADPCM 4-bit Mono,17636,1,0.23,5925,5988.47,30913
+sfx_jap_13,sfx,JAP SFX #13,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,6897,0x00F78630,PS1 SPU ADPCM 4-bit Mono,44100,1,0.723,12702,6340.86,28672
+sfx_jap_14,sfx,JAP SFX #14,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,6906,0x00F7D8E0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.39,7269,8451.12,30154
+sfx_jap_15,sfx,JAP SFX #15,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,6911,0x00F806D0,PS1 SPU ADPCM 4-bit Mono,22050,1,0.485,9359,10876.19,32435
+sfx_jap_16,sfx,JAP SFX #16,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,6914,0x00F82260,PS1 SPU ADPCM 4-bit Mono,44100,1,0.387,7269,7976.2,30941
+sfx_jap_18,sfx,JAP SFX #18,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,6919,0x00F85050,PS1 SPU ADPCM 4-bit Mono,17636,1,0.497,9957,7875.39,31889
+sfx_jap_19,sfx,JAP SFX #19,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,6921,0x00F862B0,PS1 SPU ADPCM 4-bit Mono,17636,1,0.635,12261,7962.83,32424
+sfx_jap_20,sfx,JAP SFX #20,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,6924,0x00F87E40,PS1 SPU ADPCM 4-bit Mono,44100,1,0.278,5597,8035.95,30517
+sfx_jap_21,sfx,JAP SFX #21,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,6928,0x00F8A300,PS1 SPU ADPCM 4-bit Mono,22050,1,1.271,21897,14780.87,30847
+sfx_jap_22,sfx,JAP SFX #22,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,6935,0x00F8E350,PS1 SPU ADPCM 4-bit Mono,22050,1,0.23,5179,7992.61,28672
+sfx_jap_23,sfx,JAP SFX #23,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,6937,0x00F8F5B0,PS1 SPU ADPCM 4-bit Mono,22050,1,1.271,21897,10707.65,30920
+sfx_jap_24,sfx,JAP SFX #24,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,6945,0x00F93F30,PS1 SPU ADPCM 4-bit Mono,44100,1,0.636,11448,7466.72,31452
+sfx_jap_25,sfx,JAP SFX #25,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,6952,0x00F97F80,PS1 SPU ADPCM 4-bit Mono,44100,1,0.159,3925,4405.86,28672
+sfx_jap_26,sfx,JAP SFX #26,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,6954,0x00F991E0,PS1 SPU ADPCM 4-bit Mono,22050,1,0.504,9777,9993.93,29036
+sfx_jap_27,sfx,JAP SFX #27,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,6958,0x00F9B6A0,PS1 SPU ADPCM 4-bit Mono,22050,1,0.514,9777,2917.08,27392
+sfx_jap_28,sfx,JAP SFX #28,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,6961,0x00F9D230,PS1 SPU ADPCM 4-bit Mono,44100,1,1.011,17300,9566.66,29295
+sfx_jap_29,sfx,JAP SFX #29,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,6973,0x00FA4070,PS1 SPU ADPCM 4-bit Mono,44100,1,0.157,3925,6674.08,32677
+sfx_jap_33,sfx,JAP SFX #33,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,6975,0x00FA52D0,PS1 SPU ADPCM 4-bit Mono,22050,1,1.935,32764,6842.43,28672
+sfx_jap_34,sfx,JAP SFX #34,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,6987,0x00FAC110,PS1 SPU ADPCM 4-bit Mono,22050,1,1.432,24405,9805.41,32663
+sfx_jap_35,sfx,JAP SFX #35,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,6996,0x00FB13C0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.317,6433,8905.88,32612
+sfx_jap_36,sfx,JAP SFX #36,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,7000,0x00FB3880,PS1 SPU ADPCM 4-bit Mono,44100,1,0.516,9359,7473.73,32304
+sfx_jap_37,sfx,JAP SFX #37,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,7006,0x00FB6FA0,PS1 SPU ADPCM 4-bit Mono,17636,1,0.475,9957,7777.84,31970
+sfx_jap_38,sfx,JAP SFX #38,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,7009,0x00FB8B30,PS1 SPU ADPCM 4-bit Mono,17636,1,0.926,16869,8209.05,23130
+sfx_jap_39,sfx,JAP SFX #39,Tokyo Level Ambient & Object SFX,CD.WAD/jap.vab,7013,0x00FBAFF0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.919,16046,5951.06,31273
+sfx_ny_01,sfx,NY SFX #01,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7029,0x00FC42F0,PS1 SPU ADPCM 4-bit Mono,11025,1,1.699,15645,10149.65,31136
+sfx_ny_02,sfx,NY SFX #02,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7034,0x00FC70E0,PS1 SPU ADPCM 4-bit Mono,11025,1,1.526,14391,10517.81,32478
+sfx_ny_03,sfx,NY SFX #03,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7039,0x00FC9ED0,PS1 SPU ADPCM 4-bit Mono,11025,1,1.09,10630,12211.13,31132
+sfx_ny_04,sfx,NY SFX #04,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7042,0x00FCBA60,PS1 SPU ADPCM 4-bit Mono,11025,1,1.392,13137,9132.58,30972
+sfx_ny_05,sfx,NY SFX #05,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7047,0x00FCE850,PS1 SPU ADPCM 4-bit Mono,11025,1,0.863,8958,5516.67,27854
+sfx_ny_06,sfx,NY SFX #06,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7049,0x00FCFAB0,PS1 SPU ADPCM 4-bit Mono,11025,1,0.965,9794,10136.73,31809
+sfx_ny_09,sfx,NY SFX #09,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7052,0x00FD1640,PS1 SPU ADPCM 4-bit Mono,11025,1,0.373,5196,8086.12,31934
+sfx_ny_10,sfx,NY SFX #10,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7053,0x00FD1F70,PS1 SPU ADPCM 4-bit Mono,11025,1,0.477,6032,4229.56,30542
+sfx_ny_11,sfx,NY SFX #11,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7055,0x00FD31D0,PS1 SPU ADPCM 4-bit Mono,11025,1,0.363,4778,6247.56,31888
+sfx_ny_13,sfx,NY SFX #13,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7056,0x00FD3B00,PS1 SPU ADPCM 4-bit Mono,11025,1,0.589,6868,5962.7,32149
+sfx_ny_14,sfx,NY SFX #14,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7058,0x00FD4D60,PS1 SPU ADPCM 4-bit Mono,11025,1,0.157,3524,7449.13,31124
+sfx_ny_15,sfx,NY SFX #15,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7058,0x00FD4D60,PS1 SPU ADPCM 4-bit Mono,11025,1,0.368,5196,5988.47,30913
+sfx_ny_17,sfx,NY SFX #17,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7060,0x00FD5FC0,PS1 SPU ADPCM 4-bit Mono,11025,1,1.559,14391,8451.12,30154
+sfx_ny_18,sfx,NY SFX #18,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7064,0x00FD8480,PS1 SPU ADPCM 4-bit Mono,11025,1,0.97,9794,10876.19,32435
+sfx_ny_19,sfx,NY SFX #19,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7067,0x00FDA010,PS1 SPU ADPCM 4-bit Mono,11025,1,1.549,14391,7976.2,30941
+sfx_ny_20,sfx,NY SFX #20,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7072,0x00FDCE00,PS1 SPU ADPCM 4-bit Mono,11025,1,0.795,8540,7875.39,31889
+sfx_ny_21,sfx,NY SFX #21,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7075,0x00FDE990,PS1 SPU ADPCM 4-bit Mono,11025,1,1.016,10212,7962.83,32424
+sfx_ny_22,sfx,NY SFX #22,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7078,0x00FE0520,PS1 SPU ADPCM 4-bit Mono,11025,1,0.46,5614,7992.61,28672
+sfx_ny_23,sfx,NY SFX #23,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7079,0x00FE0E50,PS1 SPU ADPCM 4-bit Mono,11025,1,0.635,7286,4405.86,28672
+sfx_ny_25,sfx,NY SFX #25,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7081,0x00FE20B0,PS1 SPU ADPCM 4-bit Mono,11025,1,0.432,5614,5580.59,31572
+sfx_ny_26,sfx,NY SFX #26,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7082,0x00FE29E0,PS1 SPU ADPCM 4-bit Mono,11025,1,0.79,8540,7021.9,32737
+sfx_ny_27,sfx,NY SFX #27,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7085,0x00FE4570,PS1 SPU ADPCM 4-bit Mono,11025,1,1.3,12301,3912.09,30873
+sfx_ny_30,sfx,NY SFX #30,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7089,0x00FE6A30,PS1 SPU ADPCM 4-bit Mono,11025,1,0.577,6868,5847.54,28672
+sfx_ny_32,sfx,NY SFX #32,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7091,0x00FE7C90,PS1 SPU ADPCM 4-bit Mono,11025,1,0.688,7704,7420.64,29511
+sfx_ny_33,sfx,NY SFX #33,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7093,0x00FE8EF0,PS1 SPU ADPCM 4-bit Mono,11025,1,0.95,9794,8280.09,32732
+sfx_ny_34,sfx,NY SFX #34,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7096,0x00FEAA80,PS1 SPU ADPCM 4-bit Mono,11025,1,1.816,16481,9667.83,32683
+sfx_ny_35,sfx,NY SFX #35,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7101,0x00FED870,PS1 SPU ADPCM 4-bit Mono,11025,1,0.825,8540,5403.55,28672
+sfx_ny_36,sfx,NY SFX #36,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7104,0x00FEF400,PS1 SPU ADPCM 4-bit Mono,11025,1,1.135,11048,4113.71,30845
+sfx_ny_37,sfx,NY SFX #37,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7107,0x00FF0F90,PS1 SPU ADPCM 4-bit Mono,11025,1,0.312,4360,8339.06,32268
+sfx_ny_38,sfx,NY SFX #38,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7108,0x00FF18C0,PS1 SPU ADPCM 4-bit Mono,11025,1,0.838,8958,13590.09,31219
+sfx_ny_39,sfx,NY SFX #39,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7111,0x00FF3450,PS1 SPU ADPCM 4-bit Mono,11025,1,1.455,13555,9352.76,31012
+sfx_ny_40,sfx,NY SFX #40,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7115,0x00FF5910,PS1 SPU ADPCM 4-bit Mono,11025,1,2.281,20243,6749.43,32568
+sfx_ny_41,sfx,NY SFX #41,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7122,0x00FF9960,PS1 SPU ADPCM 4-bit Mono,11025,1,2.654,23168,7203.32,32347
+sfx_ny_42,sfx,NY SFX #42,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7131,0x00FFEC10,PS1 SPU ADPCM 4-bit Mono,11025,1,3.375,29020,8472.01,32395
+sfx_ny_43,sfx,NY SFX #43,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7141,0x010047F0,PS1 SPU ADPCM 4-bit Mono,11025,1,1.694,15645,7937.34,28672
+sfx_ny_44,sfx,NY SFX #44,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7146,0x010075E0,PS1 SPU ADPCM 4-bit Mono,11025,1,0.747,8122,11142.13,32752
+sfx_ny_45,sfx,NY SFX #45,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7149,0x01009170,PS1 SPU ADPCM 4-bit Mono,11025,1,0.366,4778,10742.45,28672
+sfx_ny_47,sfx,NY SFX #47,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7150,0x01009AA0,PS1 SPU ADPCM 4-bit Mono,11025,1,0.998,10212,11776.34,28672
+sfx_ny_48,sfx,NY SFX #48,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7153,0x0100B630,PS1 SPU ADPCM 4-bit Mono,11025,1,0.904,9376,8559.62,32461
+sfx_ny_50,sfx,NY SFX #50,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7156,0x0100D1C0,PS1 SPU ADPCM 4-bit Mono,11025,1,1.605,14809,4966.28,30782
+sfx_ny_51,sfx,NY SFX #51,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7161,0x0100FFB0,PS1 SPU ADPCM 4-bit Mono,11025,1,1.765,16063,7309.89,28672
+sfx_ny_52,sfx,NY SFX #52,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7166,0x01012DA0,PS1 SPU ADPCM 4-bit Mono,11025,1,1.008,10212,5690.99,28672
+sfx_ny_53,sfx,NY SFX #53,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7169,0x01014930,PS1 SPU ADPCM 4-bit Mono,11025,1,1.338,12719,4376.63,28672
+sfx_ny_55,sfx,NY SFX #55,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7173,0x01016DF0,PS1 SPU ADPCM 4-bit Mono,11025,1,1.468,13973,4239.69,31090
+sfx_ny_56,sfx,NY SFX #56,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7178,0x01019BE0,PS1 SPU ADPCM 4-bit Mono,11025,1,1.252,11883,10107.26,32295
+sfx_ny_57,sfx,NY SFX #57,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7182,0x0101C0A0,PS1 SPU ADPCM 4-bit Mono,11025,1,1.613,14809,11213.63,32736
+sfx_ny_58,sfx,NY SFX #58,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7187,0x0101EE90,PS1 SPU ADPCM 4-bit Mono,11025,1,0.345,4778,11214.15,31386
+sfx_ny_59,sfx,NY SFX #59,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7188,0x0101F7C0,PS1 SPU ADPCM 4-bit Mono,11025,1,1.564,14391,6515.61,30598
+sfx_ny_60,sfx,NY SFX #60,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7192,0x01021C80,PS1 SPU ADPCM 4-bit Mono,11025,1,1.016,10212,3640.9,28672
+sfx_ny_61,sfx,NY SFX #61,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7196,0x01024140,PS1 SPU ADPCM 4-bit Mono,11025,1,0.5,6032,8486.62,32069
+sfx_ny_62,sfx,NY SFX #62,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7197,0x01024A70,PS1 SPU ADPCM 4-bit Mono,11025,1,1.641,15227,9798.23,32417
+sfx_ny_63,sfx,NY SFX #63,New York (Hidden/Bonus) Level Ambient & Object SFX,CD.WAD/ny.vab,7202,0x01027860,PS1 SPU ADPCM 4-bit Mono,11025,1,0.561,6450,4061.82,28672
+sfx_sked_01,sfx,SKED SFX #01,Create-A-Park Editor SFX,CD.WAD/sked.vab,7208,0x0102AF80,PS1 SPU ADPCM 4-bit Mono,44100,1,0.425,8098,10149.65,31136
+sfx_sked_02,sfx,SKED SFX #02,Create-A-Park Editor SFX,CD.WAD/sked.vab,7213,0x0102DD70,PS1 SPU ADPCM 4-bit Mono,44100,1,0.382,7262,10517.81,32478
+sfx_sked_03,sfx,SKED SFX #03,Create-A-Park Editor SFX,CD.WAD/sked.vab,7218,0x01030B60,PS1 SPU ADPCM 4-bit Mono,35282,1,0.34,7070,12211.13,31132
+sfx_sked_04,sfx,SKED SFX #04,Create-A-Park Editor SFX,CD.WAD/sked.vab,7221,0x010326F0,PS1 SPU ADPCM 4-bit Mono,30868,1,0.615,11678,8416.31,31107
+sfx_sked_05,sfx,SKED SFX #05,Create-A-Park Editor SFX,CD.WAD/sked.vab,7227,0x01035E10,PS1 SPU ADPCM 4-bit Mono,44100,1,0.439,8098,10003.09,31145
+sfx_sked_06,sfx,SKED SFX #06,Create-A-Park Editor SFX,CD.WAD/sked.vab,7232,0x01038C00,PS1 SPU ADPCM 4-bit Mono,44100,1,0.522,9352,11081.1,30246
+sfx_sked_07,sfx,SKED SFX #07,Create-A-Park Editor SFX,CD.WAD/sked.vab,7238,0x0103C320,PS1 SPU ADPCM 4-bit Mono,30868,1,0.961,16862,10721.66,32486
+sfx_sked_09,sfx,SKED SFX #09,Create-A-Park Editor SFX,CD.WAD/sked.vab,7247,0x010415D0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.093,2664,8086.12,31934
+sfx_sked_10,sfx,SKED SFX #10,Create-A-Park Editor SFX,CD.WAD/sked.vab,7248,0x01041F00,PS1 SPU ADPCM 4-bit Mono,44100,1,0.119,3082,4229.56,30542
+sfx_sked_11,sfx,SKED SFX #11,Create-A-Park Editor SFX,CD.WAD/sked.vab,7249,0x01042830,PS1 SPU ADPCM 4-bit Mono,35282,1,0.114,3614,5210.75,32026
+sfx_sked_12,sfx,SKED SFX #12,Create-A-Park Editor SFX,CD.WAD/sked.vab,7250,0x01043160,PS1 SPU ADPCM 4-bit Mono,30868,1,0.21,4766,5962.7,32149
+sfx_sked_13,sfx,SKED SFX #13,Create-A-Park Editor SFX,CD.WAD/sked.vab,7252,0x010443C0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.039,3918,7449.13,31124
+sfx_sked_14,sfx,SKED SFX #14,Create-A-Park Editor SFX,CD.WAD/sked.vab,7253,0x01044CF0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.092,2664,5988.47,30913
+sfx_sked_15,sfx,SKED SFX #15,Create-A-Park Editor SFX,CD.WAD/sked.vab,7254,0x01045620,PS1 SPU ADPCM 4-bit Mono,30868,1,0.542,10526,7354.74,31618
+sfx_sked_16,sfx,SKED SFX #16,Create-A-Park Editor SFX,CD.WAD/sked.vab,7259,0x01048410,PS1 SPU ADPCM 4-bit Mono,11025,1,0.792,8516,6219.83,28672
+sfx_sked_17,sfx,SKED SFX #17,Create-A-Park Editor SFX,CD.WAD/sked.vab,7261,0x01049670,PS1 SPU ADPCM 4-bit Mono,44100,1,0.164,3918,7269.12,32767
+sfx_sked_18,sfx,SKED SFX #18,Create-A-Park Editor SFX,CD.WAD/sked.vab,7263,0x0104A8D0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.39,7262,8451.12,30154
+sfx_sked_19,sfx,SKED SFX #19,Create-A-Park Editor SFX,CD.WAD/sked.vab,7268,0x0104D6C0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.243,5172,10876.19,32435
+sfx_sked_20,sfx,SKED SFX #20,Create-A-Park Editor SFX,CD.WAD/sked.vab,7271,0x0104F250,PS1 SPU ADPCM 4-bit Mono,35282,1,0.484,9374,7976.2,30941
+sfx_sked_21,sfx,SKED SFX #21,Create-A-Park Editor SFX,CD.WAD/sked.vab,7276,0x01052040,PS1 SPU ADPCM 4-bit Mono,30868,1,0.284,5918,7875.39,31889
+sfx_sked_22,sfx,SKED SFX #22,Create-A-Park Editor SFX,CD.WAD/sked.vab,7278,0x010532A0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.254,5172,7962.83,32424
+sfx_sked_23,sfx,SKED SFX #23,Create-A-Park Editor SFX,CD.WAD/sked.vab,7281,0x01054E30,PS1 SPU ADPCM 4-bit Mono,44100,1,0.115,3082,7992.61,28672
+sfx_sked_26,sfx,SKED SFX #26,Create-A-Park Editor SFX,CD.WAD/sked.vab,7283,0x01056090,PS1 SPU ADPCM 4-bit Mono,30868,1,0.227,5342,4405.86,28672
+sfx_sked_27,sfx,SKED SFX #27,Create-A-Park Editor SFX,CD.WAD/sked.vab,7285,0x010572F0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.252,5172,9993.93,29036
+sfx_sked_28,sfx,SKED SFX #28,Create-A-Park Editor SFX,CD.WAD/sked.vab,7288,0x01058E80,PS1 SPU ADPCM 4-bit Mono,44100,1,0.078,2246,8339.06,32268
+sfx_sked_29,sfx,SKED SFX #29,Create-A-Park Editor SFX,CD.WAD/sked.vab,7289,0x010597B0,PS1 SPU ADPCM 4-bit Mono,35282,1,0.175,4190,4061.82,28672
+sfx_sked_30,sfx,SKED SFX #30,Create-A-Park Editor SFX,CD.WAD/sked.vab,7290,0x0105A0E0,PS1 SPU ADPCM 4-bit Mono,30868,1,0.476,9374,6140.71,32716
+sfx_sked_31,sfx,SKED SFX #31,Create-A-Park Editor SFX,CD.WAD/sked.vab,7295,0x0105CED0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.161,3918,7535.33,32599
+sfx_sked_32,sfx,SKED SFX #32,Create-A-Park Editor SFX,CD.WAD/sked.vab,7297,0x0105E130,PS1 SPU ADPCM 4-bit Mono,44100,1,0.278,5590,8035.95,30517
+sfx_sked_33,sfx,SKED SFX #33,Create-A-Park Editor SFX,CD.WAD/sked.vab,7300,0x0105FCC0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.325,6426,3912.09,30873
+sfx_skil_01,sfx,SKIL SFX #01,Skater Island Level Ambient & Object SFX,CD.WAD/skil.vab,7309,0x01064F70,PS1 SPU ADPCM 4-bit Mono,13232,1,1.416,13230,10149.65,31136
+sfx_skil_02,sfx,SKIL SFX #02,Skater Island Level Ambient & Object SFX,CD.WAD/skil.vab,7314,0x01067D60,PS1 SPU ADPCM 4-bit Mono,13232,1,1.272,12078,10517.81,32478
+sfx_skil_03,sfx,SKIL SFX #03,Skater Island Level Ambient & Object SFX,CD.WAD/skil.vab,7319,0x0106AB50,PS1 SPU ADPCM 4-bit Mono,13232,1,1.837,16686,4415.09,29007
+sfx_skil_07,sfx,SKIL SFX #07,Skater Island Level Ambient & Object SFX,CD.WAD/skil.vab,7326,0x0106EBA0,PS1 SPU ADPCM 4-bit Mono,13232,1,0.311,4398,8086.12,31934
+sfx_skil_08,sfx,SKIL SFX #08,Skater Island Level Ambient & Object SFX,CD.WAD/skil.vab,7327,0x0106F4D0,PS1 SPU ADPCM 4-bit Mono,13232,1,0.398,5166,4229.56,30542
+sfx_skil_09,sfx,SKIL SFX #09,Skater Island Level Ambient & Object SFX,CD.WAD/skil.vab,7328,0x0106FE00,PS1 SPU ADPCM 4-bit Mono,13232,1,0.305,4398,5210.75,32026
+sfx_skil_10,sfx,SKIL SFX #10,Skater Island Level Ambient & Object SFX,CD.WAD/skil.vab,7329,0x01070730,PS1 SPU ADPCM 4-bit Mono,13232,1,0.491,5934,5962.7,32149
+sfx_skil_11,sfx,SKIL SFX #11,Skater Island Level Ambient & Object SFX,CD.WAD/skil.vab,7331,0x01071990,PS1 SPU ADPCM 4-bit Mono,44100,1,0.039,3934,7449.13,31124
+sfx_skil_14,sfx,SKIL SFX #14,Skater Island Level Ambient & Object SFX,CD.WAD/skil.vab,7332,0x010722C0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.39,7278,8451.12,30154
+sfx_skil_15,sfx,SKIL SFX #15,Skater Island Level Ambient & Object SFX,CD.WAD/skil.vab,7336,0x01074780,PS1 SPU ADPCM 4-bit Mono,13232,1,0.808,8238,10876.19,32435
+sfx_skil_16,sfx,SKIL SFX #16,Skater Island Level Ambient & Object SFX,CD.WAD/skil.vab,7339,0x01076310,PS1 SPU ADPCM 4-bit Mono,13232,1,1.291,12078,7976.2,30941
+sfx_skil_18,sfx,SKIL SFX #18,Skater Island Level Ambient & Object SFX,CD.WAD/skil.vab,7344,0x01079100,PS1 SPU ADPCM 4-bit Mono,44100,1,0.199,4352,7875.39,31889
+sfx_skil_19,sfx,SKIL SFX #19,Skater Island Level Ambient & Object SFX,CD.WAD/skil.vab,7347,0x0107AC90,PS1 SPU ADPCM 4-bit Mono,30868,1,0.363,7662,7962.83,32424
+sfx_skil_20,sfx,SKIL SFX #20,Skater Island Level Ambient & Object SFX,CD.WAD/skil.vab,7350,0x0107C820,PS1 SPU ADPCM 4-bit Mono,44100,1,0.278,5606,8035.95,30517
+sfx_skil_22,sfx,SKIL SFX #22,Skater Island Level Ambient & Object SFX,CD.WAD/skil.vab,7353,0x0107E3B0,PS1 SPU ADPCM 4-bit Mono,13232,1,0.383,4782,7992.61,28672
+sfx_skil_25,sfx,SKIL SFX #25,Skater Island Level Ambient & Object SFX,CD.WAD/skil.vab,7355,0x0107F610,PS1 SPU ADPCM 4-bit Mono,13232,1,0.529,6318,4405.86,28672
+sfx_skil_26,sfx,SKIL SFX #26,Skater Island Level Ambient & Object SFX,CD.WAD/skil.vab,7357,0x01080870,PS1 SPU ADPCM 4-bit Mono,13232,1,0.84,8622,9993.93,29036
+sfx_skil_27,sfx,SKIL SFX #27,Skater Island Level Ambient & Object SFX,CD.WAD/skil.vab,7360,0x01082400,PS1 SPU ADPCM 4-bit Mono,13232,1,1.822,16302,6477.85,32566
+sfx_skil_28,sfx,SKIL SFX #28,Skater Island Level Ambient & Object SFX,CD.WAD/skil.vab,7367,0x01086450,PS1 SPU ADPCM 4-bit Mono,13232,1,2.118,18990,6986.86,30965
+sfx_skil_29,sfx,SKIL SFX #29,Skater Island Level Ambient & Object SFX,CD.WAD/skil.vab,7374,0x0108A4A0,PS1 SPU ADPCM 4-bit Mono,13232,1,2.118,18990,10325.66,31206
+sfx_skil_30,sfx,SKIL SFX #30,Skater Island Level Ambient & Object SFX,CD.WAD/skil.vab,7382,0x0108EE20,PS1 SPU ADPCM 4-bit Mono,13232,1,1.31,12462,7002.75,31138
+sfx_skil_31,sfx,SKIL SFX #31,Skater Island Level Ambient & Object SFX,CD.WAD/skil.vab,7387,0x01091C10,PS1 SPU ADPCM 4-bit Mono,44100,1,0.458,8532,5732.35,28999
+sfx_skil_32,sfx,SKIL SFX #32,Skater Island Level Ambient & Object SFX,CD.WAD/skil.vab,7393,0x01095330,PS1 SPU ADPCM 4-bit Mono,13232,1,1.466,13614,4169.46,30366
+sfx_skil_33,sfx,SKIL SFX #33,Skater Island Level Ambient & Object SFX,CD.WAD/skil.vab,7398,0x01098120,PS1 SPU ADPCM 4-bit Mono,13232,1,3.225,27822,6842.43,28672
+sfx_skil_34,sfx,SKIL SFX #34,Skater Island Level Ambient & Object SFX,CD.WAD/skil.vab,7410,0x0109EF60,PS1 SPU ADPCM 4-bit Mono,13232,1,2.387,20910,9805.41,32663
+sfx_skil_35,sfx,SKIL SFX #35,Skater Island Level Ambient & Object SFX,CD.WAD/skil.vab,7419,0x010A4210,PS1 SPU ADPCM 4-bit Mono,13232,1,1.428,13230,5359.87,31168
+sfx_skil_36,sfx,SKIL SFX #36,Skater Island Level Ambient & Object SFX,CD.WAD/skil.vab,7424,0x010A7000,PS1 SPU ADPCM 4-bit Mono,44100,1,2.541,41968,7321.54,30955
+sfx_skil_37,sfx,SKIL SFX #37,Skater Island Level Ambient & Object SFX,CD.WAD/skil.vab,7455,0x010B8CD0,PS1 SPU ADPCM 4-bit Mono,13232,1,0.633,7086,7777.84,31970
+sfx_skil_38,sfx,SKIL SFX #38,Skater Island Level Ambient & Object SFX,CD.WAD/skil.vab,7458,0x010BA860,PS1 SPU ADPCM 4-bit Mono,13232,1,1.234,11694,8209.05,23130
+sfx_rio_01,sfx,RIO SFX #01,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7467,0x010BFB10,PS1 SPU ADPCM 4-bit Mono,22050,1,0.85,15219,10149.65,31136
+sfx_rio_02,sfx,RIO SFX #02,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7472,0x010C2900,PS1 SPU ADPCM 4-bit Mono,22050,1,0.763,13965,10517.81,32478
+sfx_rio_03,sfx,RIO SFX #03,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7477,0x010C56F0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.272,5606,12211.13,31132
+sfx_rio_04,sfx,RIO SFX #04,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7480,0x010C7280,PS1 SPU ADPCM 4-bit Mono,44100,1,0.43,8114,8416.31,31107
+sfx_rio_05,sfx,RIO SFX #05,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7485,0x010CA070,PS1 SPU ADPCM 4-bit Mono,17636,1,0.54,10542,5516.67,27854
+sfx_rio_06,sfx,RIO SFX #06,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7488,0x010CBC00,PS1 SPU ADPCM 4-bit Mono,17636,1,1.305,23214,11081.1,30246
+sfx_rio_07,sfx,RIO SFX #07,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7494,0x010CF320,PS1 SPU ADPCM 4-bit Mono,22050,1,0.187,4770,8086.12,31934
+sfx_rio_08,sfx,RIO SFX #08,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7496,0x010D0580,PS1 SPU ADPCM 4-bit Mono,22050,1,0.239,5606,4229.56,30542
+sfx_rio_09,sfx,RIO SFX #09,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7497,0x010D0EB0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.091,2680,5210.75,32026
+sfx_rio_10,sfx,RIO SFX #10,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7498,0x010D17E0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.147,3516,5962.7,32149
+sfx_rio_11,sfx,RIO SFX #11,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7500,0x010D2A40,PS1 SPU ADPCM 4-bit Mono,17636,1,0.098,3630,7449.13,31124
+sfx_rio_12,sfx,RIO SFX #12,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7500,0x010D2A40,PS1 SPU ADPCM 4-bit Mono,17636,1,0.23,5934,5988.47,30913
+sfx_rio_13,sfx,RIO SFX #13,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7502,0x010D3CA0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.636,11457,7310.98,32504
+sfx_rio_14,sfx,RIO SFX #14,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7509,0x010D7CF0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.39,7278,8451.12,30154
+sfx_rio_15,sfx,RIO SFX #15,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7514,0x010DAAE0,PS1 SPU ADPCM 4-bit Mono,22050,1,0.485,9368,10876.19,32435
+sfx_rio_16,sfx,RIO SFX #16,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7517,0x010DC670,PS1 SPU ADPCM 4-bit Mono,44100,1,0.387,7278,7976.2,30941
+sfx_rio_18,sfx,RIO SFX #18,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7522,0x010DF460,PS1 SPU ADPCM 4-bit Mono,17636,1,0.497,9966,7875.39,31889
+sfx_rio_19,sfx,RIO SFX #19,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7524,0x010E06C0,PS1 SPU ADPCM 4-bit Mono,17636,1,0.635,12270,7962.83,32424
+sfx_rio_20,sfx,RIO SFX #20,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7528,0x010E2B80,PS1 SPU ADPCM 4-bit Mono,44100,1,0.278,5606,8035.95,30517
+sfx_rio_22,sfx,RIO SFX #22,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7531,0x010E4710,PS1 SPU ADPCM 4-bit Mono,22050,1,0.23,5188,7992.61,28672
+sfx_rio_25,sfx,RIO SFX #25,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7533,0x010E5970,PS1 SPU ADPCM 4-bit Mono,44100,1,0.159,3934,4405.86,28672
+sfx_rio_26,sfx,RIO SFX #26,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7534,0x010E62A0,PS1 SPU ADPCM 4-bit Mono,22050,1,0.504,9786,9993.93,29036
+sfx_rio_27,sfx,RIO SFX #27,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7538,0x010E8760,PS1 SPU ADPCM 4-bit Mono,22050,1,0.514,9786,2917.08,27392
+sfx_rio_29,sfx,RIO SFX #29,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7541,0x010EA2F0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.157,3934,6674.08,32677
+sfx_rio_33,sfx,RIO SFX #33,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7543,0x010EB550,PS1 SPU ADPCM 4-bit Mono,22050,1,1.935,32773,6842.43,28672
+sfx_rio_34,sfx,RIO SFX #34,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7555,0x010F2390,PS1 SPU ADPCM 4-bit Mono,22050,1,1.432,24414,9805.41,32663
+sfx_rio_35,sfx,RIO SFX #35,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7564,0x010F7640,PS1 SPU ADPCM 4-bit Mono,44100,1,0.317,6442,8905.88,32612
+sfx_rio_36,sfx,RIO SFX #36,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7567,0x010F91D0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.516,9368,7473.73,32304
+sfx_rio_37,sfx,RIO SFX #37,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7574,0x010FD220,PS1 SPU ADPCM 4-bit Mono,17636,1,0.475,9966,7777.84,31970
+sfx_rio_38,sfx,RIO SFX #38,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7576,0x010FE480,PS1 SPU ADPCM 4-bit Mono,17636,1,0.926,16878,8209.05,23130
+sfx_rio_39,sfx,RIO SFX #39,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7581,0x01101270,PS1 SPU ADPCM 4-bit Mono,44100,1,0.919,16055,5951.06,31273
+sfx_rio_41,sfx,RIO SFX #41,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7592,0x01107780,PS1 SPU ADPCM 4-bit Mono,17636,1,2.964,49710,6803.68,32263
+sfx_rio_42,sfx,RIO SFX #42,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7607,0x01110150,PS1 SPU ADPCM 4-bit Mono,44100,1,0.828,14383,3488.18,24576
+sfx_rio_43,sfx,RIO SFX #43,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7617,0x01115D30,PS1 SPU ADPCM 4-bit Mono,44100,1,0.551,10204,4415.09,29007
+sfx_rio_44,sfx,RIO SFX #44,Rio De Janeiro Level Ambient & Object SFX,CD.WAD/rio.vab,7624,0x01119D80,PS1 SPU ADPCM 4-bit Mono,22050,1,1.167,20235,10878.16,31049
+sfx_down_01,sfx,DOWN SFX #01,Downhill Level Ambient & Object SFX,CD.WAD/down.vab,7635,0x01120290,PS1 SPU ADPCM 4-bit Mono,44100,1,0.425,8109,10149.65,31136
+sfx_down_02,sfx,DOWN SFX #02,Downhill Level Ambient & Object SFX,CD.WAD/down.vab,7640,0x01123080,PS1 SPU ADPCM 4-bit Mono,44100,1,0.382,7273,10517.81,32478
+sfx_down_03,sfx,DOWN SFX #03,Downhill Level Ambient & Object SFX,CD.WAD/down.vab,7645,0x01125E70,PS1 SPU ADPCM 4-bit Mono,44100,1,0.272,5601,12211.13,31132
+sfx_down_04,sfx,DOWN SFX #04,Downhill Level Ambient & Object SFX,CD.WAD/down.vab,7649,0x01128330,PS1 SPU ADPCM 4-bit Mono,44100,1,0.43,8109,8416.31,31107
+sfx_down_05,sfx,DOWN SFX #05,Downhill Level Ambient & Object SFX,CD.WAD/down.vab,7654,0x0112B120,PS1 SPU ADPCM 4-bit Mono,44100,1,0.216,4765,5516.67,27854
+sfx_down_06,sfx,DOWN SFX #06,Downhill Level Ambient & Object SFX,CD.WAD/down.vab,7656,0x0112C380,PS1 SPU ADPCM 4-bit Mono,44100,1,0.522,9363,11081.1,30246
+sfx_down_07,sfx,DOWN SFX #07,Downhill Level Ambient & Object SFX,CD.WAD/down.vab,7663,0x011303D0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.093,2675,8086.12,31934
+sfx_down_08,sfx,DOWN SFX #08,Downhill Level Ambient & Object SFX,CD.WAD/down.vab,7664,0x01130D00,PS1 SPU ADPCM 4-bit Mono,44100,1,0.119,3093,4229.56,30542
+sfx_down_09,sfx,DOWN SFX #09,Downhill Level Ambient & Object SFX,CD.WAD/down.vab,7666,0x01131F60,PS1 SPU ADPCM 4-bit Mono,44100,1,0.091,2675,5210.75,32026
+sfx_down_10,sfx,DOWN SFX #10,Downhill Level Ambient & Object SFX,CD.WAD/down.vab,7667,0x01132890,PS1 SPU ADPCM 4-bit Mono,44100,1,0.147,3511,5962.7,32149
+sfx_down_11,sfx,DOWN SFX #11,Downhill Level Ambient & Object SFX,CD.WAD/down.vab,7669,0x01133AF0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.039,3929,7449.13,31124
+sfx_down_12,sfx,DOWN SFX #12,Downhill Level Ambient & Object SFX,CD.WAD/down.vab,7669,0x01133AF0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.092,2675,5988.47,30913
+sfx_down_13,sfx,DOWN SFX #13,Downhill Level Ambient & Object SFX,CD.WAD/down.vab,7670,0x01134420,PS1 SPU ADPCM 4-bit Mono,44100,1,0.636,11452,7310.98,32504
+sfx_down_14,sfx,DOWN SFX #14,Downhill Level Ambient & Object SFX,CD.WAD/down.vab,7678,0x01138DA0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.39,7273,8451.12,30154
+sfx_down_15,sfx,DOWN SFX #15,Downhill Level Ambient & Object SFX,CD.WAD/down.vab,7683,0x0113BB90,PS1 SPU ADPCM 4-bit Mono,44100,1,0.243,5183,10876.19,32435
+sfx_down_16,sfx,DOWN SFX #16,Downhill Level Ambient & Object SFX,CD.WAD/down.vab,7686,0x0113D720,PS1 SPU ADPCM 4-bit Mono,44100,1,0.387,7273,7976.2,30941
+sfx_down_17,sfx,DOWN SFX #17,Downhill Level Ambient & Object SFX,CD.WAD/down.vab,7691,0x01140510,PS1 SPU ADPCM 4-bit Mono,11025,1,3.876,33186,4488.14,31407
+sfx_down_18,sfx,DOWN SFX #18,Downhill Level Ambient & Object SFX,CD.WAD/down.vab,7702,0x01146A20,PS1 SPU ADPCM 4-bit Mono,44100,1,0.199,4347,7875.39,31889
+sfx_down_19,sfx,DOWN SFX #19,Downhill Level Ambient & Object SFX,CD.WAD/down.vab,7705,0x011485B0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.254,5183,7962.83,32424
+sfx_down_20,sfx,DOWN SFX #20,Downhill Level Ambient & Object SFX,CD.WAD/down.vab,7708,0x0114A140,PS1 SPU ADPCM 4-bit Mono,44100,1,0.278,5601,8035.95,30517
+sfx_down_22,sfx,DOWN SFX #22,Downhill Level Ambient & Object SFX,CD.WAD/down.vab,7711,0x0114BCD0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.115,3093,7992.61,28672
+sfx_down_25,sfx,DOWN SFX #25,Downhill Level Ambient & Object SFX,CD.WAD/down.vab,7713,0x0114CF30,PS1 SPU ADPCM 4-bit Mono,44100,1,0.159,3929,4405.86,28672
+sfx_down_26,sfx,DOWN SFX #26,Downhill Level Ambient & Object SFX,CD.WAD/down.vab,7715,0x0114E190,PS1 SPU ADPCM 4-bit Mono,44100,1,0.252,5183,9993.93,29036
+sfx_down_27,sfx,DOWN SFX #27,Downhill Level Ambient & Object SFX,CD.WAD/down.vab,7718,0x0114FD20,PS1 SPU ADPCM 4-bit Mono,44100,1,0.257,5183,2917.08,27392
+sfx_down_29,sfx,DOWN SFX #29,Downhill Level Ambient & Object SFX,CD.WAD/down.vab,7721,0x011518B0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.157,3929,6674.08,32677
+sfx_down_39,sfx,DOWN SFX #39,Downhill Level Ambient & Object SFX,CD.WAD/down.vab,7723,0x01152B10,PS1 SPU ADPCM 4-bit Mono,44100,1,0.919,16050,5951.06,31273
+sfx_down_41,sfx,DOWN SFX #41,Downhill Level Ambient & Object SFX,CD.WAD/down.vab,7735,0x01159950,PS1 SPU ADPCM 4-bit Mono,44100,1,0.662,11870,8977.1,31668
+sfx_down_42,sfx,DOWN SFX #42,Downhill Level Ambient & Object SFX,CD.WAD/down.vab,7743,0x0115E2D0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.828,14378,3488.18,24576
+sfx_down_43,sfx,DOWN SFX #43,Downhill Level Ambient & Object SFX,CD.WAD/down.vab,7753,0x01163EB0,PS1 SPU ADPCM 4-bit Mono,44100,1,0.658,11870,9572.49,32690
+sfx_down_44,sfx,DOWN SFX #44,Downhill Level Ambient & Object SFX,CD.WAD/down.vab,7761,0x01168830,PS1 SPU ADPCM 4-bit Mono,44100,1,0.503,9363,3912.53,21175
+sfx_down_45,sfx,DOWN SFX #45,Downhill Level Ambient & Object SFX,CD.WAD/down.vab,7767,0x0116BF50,PS1 SPU ADPCM 4-bit Mono,44100,1,1.616,26917,7127.92,31151

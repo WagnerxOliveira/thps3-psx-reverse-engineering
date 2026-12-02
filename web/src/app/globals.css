@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+:root {
+  --bg-obsidian: #07090f;
+  --bg-panel: #0d131f;
+  --accent-cyan: #00e5ff;
+  --accent-amber: #ffb020;
+  --accent-rose: #ff3366;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-obsidian);
+  color: #e2e8f0;
+}
+
+body {
+  background-color: var(--bg-obsidian);
+  background-image:
+    radial-gradient(circle at 15% 0%, rgba(0, 229, 255, 0.08), transparent 40%),
+    radial-gradient(circle at 85% 15%, rgba(255, 176, 32, 0.06), transparent 35%);
+  min-height: 100dvh;
+  overflow-x: hidden;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #07090f;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0ea5e9;
+}

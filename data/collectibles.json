@@ -1,0 +1,2536 @@
+{
+  "disc_id": "SLUS-01419",
+  "total_collectibles": 110,
+  "collectibles": [
+    {
+      "collectible_id": 0,
+      "level_id": "foundry",
+      "level_name": "Foundry",
+      "node_index": 1,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": 6842,
+        "y": 169,
+        "z": 193
+      },
+      "xyz_meters": {
+        "x_m": 130.34,
+        "y_m": -3.22,
+        "z_m": -3.68
+      },
+      "source_file": "CD.WAD/aafoun_t.trg",
+      "file_offset_hex": "0x001454",
+      "wad_offset_hex": "0x1D79454",
+      "raw_bytes_hex": "05001a0000000000ba1a0000a9000000c100000000000100",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 1,
+      "level_id": "foundry",
+      "level_name": "Foundry",
+      "node_index": 365,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -49807360,
+        "y": -278462465,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": -948830.9,
+        "y_m": 5304713.83,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aafoun_t.trg",
+      "file_offset_hex": "0x0030FE",
+      "wad_offset_hex": "0x1D7B0FE",
+      "raw_bytes_hex": "05001a000000680c000008fdffff66efffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 2,
+      "level_id": "foundry",
+      "level_name": "Foundry",
+      "node_index": 366,
+      "subtype_id": 10,
+      "label": "Letter 'T' (S-K-A-T-E)",
+      "xyz_ps1": {
+        "x": 62324736,
+        "y": 75104256,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": 1187287.09,
+        "y_m": -1430737.12,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/aafoun_t.trg",
+      "file_offset_hex": "0x003116",
+      "wad_offset_hex": "0x1D7B116",
+      "raw_bytes_hex": "05000a000000bf260000b70300007a04000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 3,
+      "level_id": "foundry",
+      "level_name": "Foundry",
+      "node_index": 367,
+      "subtype_id": 15,
+      "label": "Letter 'E' (S-K-A-T-E)",
+      "xyz_ps1": {
+        "x": 69599232,
+        "y": 251461632,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": 1325866.34,
+        "y_m": -4790347.59,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/aafoun_t.trg",
+      "file_offset_hex": "0x00312E",
+      "wad_offset_hex": "0x1D7B12E",
+      "raw_bytes_hex": "05000f0000000229000026040000fd0e000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 4,
+      "level_id": "foundry",
+      "level_name": "Foundry",
+      "node_index": 368,
+      "subtype_id": 4,
+      "label": "Letter 'S' (S-K-A-T-E)",
+      "xyz_ps1": {
+        "x": 84606976,
+        "y": 127860736,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": 1611764.07,
+        "y_m": -2435748.8,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/aafoun_t.trg",
+      "file_offset_hex": "0x003146",
+      "wad_offset_hex": "0x1D7B146",
+      "raw_bytes_hex": "050004000000b31a00000b0500009f07000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 5,
+      "level_id": "foundry",
+      "level_name": "Foundry",
+      "node_index": 369,
+      "subtype_id": 6,
+      "label": "Letter 'A' (S-K-A-T-E)",
+      "xyz_ps1": {
+        "x": 42598400,
+        "y": 499646464,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": 811500.11,
+        "y_m": -9518272.09,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/aafoun_t.trg",
+      "file_offset_hex": "0x00315E",
+      "wad_offset_hex": "0x1D7B15E",
+      "raw_bytes_hex": "050006000000fa0e00008a020000c81d000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 6,
+      "level_id": "foundry",
+      "level_name": "Foundry",
+      "node_index": 370,
+      "subtype_id": 5,
+      "label": "Letter 'K' (S-K-A-T-E)",
+      "xyz_ps1": {
+        "x": 61472768,
+        "y": -372047872,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": 1171057.09,
+        "y_m": 7087517.14,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aafoun_t.trg",
+      "file_offset_hex": "0x003176",
+      "wad_offset_hex": "0x1D7B176",
+      "raw_bytes_hex": "050005000000b71a0000aa030000d3e9ffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 7,
+      "level_id": "foundry",
+      "level_name": "Foundry",
+      "node_index": 371,
+      "subtype_id": 16,
+      "label": "Secret Tape",
+      "xyz_ps1": {
+        "x": -75038720,
+        "y": 151388159,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -1429488.66,
+        "y_m": -2883946.53,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/aafoun_t.trg",
+      "file_offset_hex": "0x00318E",
+      "wad_offset_hex": "0x1D7B18E",
+      "raw_bytes_hex": "050010000000b41a000087fbffff0509000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 8,
+      "level_id": "foundry",
+      "level_name": "Foundry",
+      "node_index": 372,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -27787264,
+        "y": 613089279,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -529347.77,
+        "y_m": -11679359.29,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/aafoun_t.trg",
+      "file_offset_hex": "0x0031A6",
+      "wad_offset_hex": "0x1D7B1A6",
+      "raw_bytes_hex": "05001a000000460f000058feffff8a24000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 9,
+      "level_id": "foundry",
+      "level_name": "Foundry",
+      "node_index": 373,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -56098816,
+        "y": -697827329,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": -1068683.22,
+        "y_m": 13293620.32,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aafoun_t.trg",
+      "file_offset_hex": "0x0031BE",
+      "wad_offset_hex": "0x1D7B1BE",
+      "raw_bytes_hex": "05001a000000362b0000a8fcffff67d6ffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 10,
+      "level_id": "foundry",
+      "level_name": "Foundry",
+      "node_index": 374,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": 22413312,
+        "y": 675217408,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": 426973.91,
+        "y_m": -12862901.01,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/aafoun_t.trg",
+      "file_offset_hex": "0x0031D6",
+      "wad_offset_hex": "0x1D7B1D6",
+      "raw_bytes_hex": "05001a000000bc1a0000560100003f28000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 11,
+      "level_id": "foundry",
+      "level_name": "Foundry",
+      "node_index": 375,
+      "subtype_id": 24,
+      "label": "Hidden Deck / Board Pickup",
+      "xyz_ps1": {
+        "x": -73334784,
+        "y": -119734273,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": -1397028.66,
+        "y_m": 2280939.57,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aafoun_t.trg",
+      "file_offset_hex": "0x0031EE",
+      "wad_offset_hex": "0x1D7B1EE",
+      "raw_bytes_hex": "0500180000009b1a0000a1fbffffdcf8ffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 12,
+      "level_id": "los_angeles",
+      "level_name": "Los Angeles",
+      "node_index": 665,
+      "subtype_id": 16,
+      "label": "Secret Tape",
+      "xyz_ps1": {
+        "x": 5084,
+        "y": -1460,
+        "z": -7786
+      },
+      "xyz_meters": {
+        "x_m": 96.85,
+        "y_m": 27.81,
+        "z_m": 148.32
+      },
+      "source_file": "CD.WAD/aala_t.trg",
+      "file_offset_hex": "0x004D94",
+      "wad_offset_hex": "0x1C2AD94",
+      "raw_bytes_hex": "0500100000000000dc1300004cfaffff96e1ffff00000100",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 13,
+      "level_id": "los_angeles",
+      "level_name": "Los Angeles",
+      "node_index": 666,
+      "subtype_id": 10,
+      "label": "Letter 'T' (S-K-A-T-E)",
+      "xyz_ps1": {
+        "x": 78708736,
+        "y": -54591488,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": 1499402.52,
+        "y_m": 1039968.61,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aala_t.trg",
+      "file_offset_hex": "0x004DAE",
+      "wad_offset_hex": "0x1C2ADAE",
+      "raw_bytes_hex": "05000a0000005b200000b1040000bffcffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 14,
+      "level_id": "los_angeles",
+      "level_name": "Los Angeles",
+      "node_index": 667,
+      "subtype_id": 15,
+      "label": "Letter 'E' (S-K-A-T-E)",
+      "xyz_ps1": {
+        "x": 43384831,
+        "y": -699596800,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": 826481.63,
+        "y_m": 13327328.77,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aala_t.trg",
+      "file_offset_hex": "0x004DC6",
+      "wad_offset_hex": "0x1C2ADC6",
+      "raw_bytes_hex": "05000f00000067f8ffff950200004dd6ffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 15,
+      "level_id": "los_angeles",
+      "level_name": "Los Angeles",
+      "node_index": 668,
+      "subtype_id": 6,
+      "label": "Letter 'A' (S-K-A-T-E)",
+      "xyz_ps1": {
+        "x": 81264639,
+        "y": -471859200,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": 1548092.5,
+        "y_m": 8988924.32,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aala_t.trg",
+      "file_offset_hex": "0x004DDE",
+      "wad_offset_hex": "0x1C2ADDE",
+      "raw_bytes_hex": "050006000000c4dfffffd7040000e0e3ffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 16,
+      "level_id": "los_angeles",
+      "level_name": "Los Angeles",
+      "node_index": 669,
+      "subtype_id": 4,
+      "label": "Letter 'S' (S-K-A-T-E)",
+      "xyz_ps1": {
+        "x": 40632320,
+        "y": -504299520,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": 774046.26,
+        "y_m": 9606912.87,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aala_t.trg",
+      "file_offset_hex": "0x004DF6",
+      "wad_offset_hex": "0x1C2ADF6",
+      "raw_bytes_hex": "0500040000001b0e00006c020000f1e1ffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 17,
+      "level_id": "los_angeles",
+      "level_name": "Los Angeles",
+      "node_index": 670,
+      "subtype_id": 5,
+      "label": "Letter 'K' (S-K-A-T-E)",
+      "xyz_ps1": {
+        "x": 43712512,
+        "y": -30474240,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": 832723.96,
+        "y_m": 580534.7,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aala_t.trg",
+      "file_offset_hex": "0x004E0E",
+      "wad_offset_hex": "0x1C2AE0E",
+      "raw_bytes_hex": "0500050000005e1300009b0200002ffeffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 18,
+      "level_id": "los_angeles",
+      "level_name": "Los Angeles",
+      "node_index": 681,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -4277,
+        "y": 459,
+        "z": -2873
+      },
+      "xyz_meters": {
+        "x_m": -81.48,
+        "y_m": -8.74,
+        "z_m": 54.73
+      },
+      "source_file": "CD.WAD/aala_t.trg",
+      "file_offset_hex": "0x004EE0",
+      "wad_offset_hex": "0x1C2AEE0",
+      "raw_bytes_hex": "05001a00000000004befffffcb010000c7f4ffff00000100",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 19,
+      "level_id": "los_angeles",
+      "level_name": "Los Angeles",
+      "node_index": 682,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -44302336,
+        "y": -39124993,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": -843960.12,
+        "y_m": 745331.66,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aala_t.trg",
+      "file_offset_hex": "0x004EFA",
+      "wad_offset_hex": "0x1C2AEFA",
+      "raw_bytes_hex": "05001a0000002d1700005cfdffffaafdffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 20,
+      "level_id": "los_angeles",
+      "level_name": "Los Angeles",
+      "node_index": 683,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": 42074112,
+        "y": -417923072,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": 801512.42,
+        "y_m": 7961440.33,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aala_t.trg",
+      "file_offset_hex": "0x004F12",
+      "wad_offset_hex": "0x1C2AF12",
+      "raw_bytes_hex": "05001a000000ab2300008202000017e7ffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 21,
+      "level_id": "los_angeles",
+      "level_name": "Los Angeles",
+      "node_index": 684,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": 45613055,
+        "y": -112263168,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": 868929.33,
+        "y_m": 2138614.91,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aala_t.trg",
+      "file_offset_hex": "0x004F2A",
+      "wad_offset_hex": "0x1C2AF2A",
+      "raw_bytes_hex": "05001a000000f0f3ffffb70200004ff9ffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 22,
+      "level_id": "los_angeles",
+      "level_name": "Los Angeles",
+      "node_index": 685,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": 36372480,
+        "y": -617742336,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": 692896.25,
+        "y_m": 11768000.09,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aala_t.trg",
+      "file_offset_hex": "0x004F42",
+      "wad_offset_hex": "0x1C2AF42",
+      "raw_bytes_hex": "05001a000000fb0a00002b0200002edbffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 23,
+      "level_id": "los_angeles",
+      "level_name": "Los Angeles",
+      "node_index": 686,
+      "subtype_id": 24,
+      "label": "Hidden Deck / Board Pickup",
+      "xyz_ps1": {
+        "x": -98828289,
+        "y": 265420799,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -1882680.28,
+        "y_m": -5056269.91,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/aala_t.trg",
+      "file_offset_hex": "0x004F5A",
+      "wad_offset_hex": "0x1C2AF5A",
+      "raw_bytes_hex": "0500180000004efbffff1bfaffffd10f000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 24,
+      "level_id": "rio",
+      "level_name": "Rio De Janeiro",
+      "node_index": 818,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -30015488,
+        "y": 65929215,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -571795.46,
+        "y_m": -1255952.46,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/aario_t.trg",
+      "file_offset_hex": "0x005C46",
+      "wad_offset_hex": "0x20EFC46",
+      "raw_bytes_hex": "05001a0000004034000036feffffed03000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 25,
+      "level_id": "rio",
+      "level_name": "Rio De Janeiro",
+      "node_index": 819,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -55836672,
+        "y": 195821567,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -1063689.38,
+        "y_m": -3730403.57,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/aario_t.trg",
+      "file_offset_hex": "0x005C5E",
+      "wad_offset_hex": "0x20EFC5E",
+      "raw_bytes_hex": "05001a000000b5300000acfcffffab0b000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 26,
+      "level_id": "rio",
+      "level_name": "Rio De Janeiro",
+      "node_index": 820,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -20381696,
+        "y": -116260865,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": -388271.59,
+        "y_m": 2214771.1,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aario_t.trg",
+      "file_offset_hex": "0x005C76",
+      "wad_offset_hex": "0x20EFC76",
+      "raw_bytes_hex": "05001a0000002e110000c9feffff11f9ffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 27,
+      "level_id": "rio",
+      "level_name": "Rio De Janeiro",
+      "node_index": 821,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -29163520,
+        "y": 271253503,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -555565.46,
+        "y_m": -5167383.0,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/aario_t.trg",
+      "file_offset_hex": "0x005C8E",
+      "wad_offset_hex": "0x20EFC8E",
+      "raw_bytes_hex": "05001a0000000e47000043feffff2a10000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 28,
+      "level_id": "rio",
+      "level_name": "Rio De Janeiro",
+      "node_index": 822,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -36896769,
+        "y": 604962815,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -702883.96,
+        "y_m": -11524550.04,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/aario_t.trg",
+      "file_offset_hex": "0x005CA6",
+      "wad_offset_hex": "0x20EFCA6",
+      "raw_bytes_hex": "05001a00000064fcffffccfdffff0e24000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 29,
+      "level_id": "rio",
+      "level_name": "Rio De Janeiro",
+      "node_index": 823,
+      "subtype_id": 24,
+      "label": "Hidden Deck / Board Pickup",
+      "xyz_ps1": {
+        "x": -97714176,
+        "y": 579665919,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -1861456.41,
+        "y_m": -11042643.82,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/aario_t.trg",
+      "file_offset_hex": "0x005CBE",
+      "wad_offset_hex": "0x20EFCBE",
+      "raw_bytes_hex": "050018000000c52600002dfaffff8c22000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 30,
+      "level_id": "suburbia",
+      "level_name": "Suburbia",
+      "node_index": 576,
+      "subtype_id": 5,
+      "label": "Letter 'K' (S-K-A-T-E)",
+      "xyz_ps1": {
+        "x": 22806528,
+        "y": 28901376,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": 434464.68,
+        "y_m": -550571.61,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/aaburb_t.trg",
+      "file_offset_hex": "0x003FA6",
+      "wad_offset_hex": "0x18EA7A6",
+      "raw_bytes_hex": "0500050000000c0200005c010000b901000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 31,
+      "level_id": "suburbia",
+      "level_name": "Suburbia",
+      "node_index": 577,
+      "subtype_id": 4,
+      "label": "Letter 'S' (S-K-A-T-E)",
+      "xyz_ps1": {
+        "x": -44433409,
+        "y": 170065919,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -846457.06,
+        "y_m": -3239758.12,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/aaburb_t.trg",
+      "file_offset_hex": "0x003FBE",
+      "wad_offset_hex": "0x18EA7BE",
+      "raw_bytes_hex": "050004000000bbd8ffff59fdffff220a000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 32,
+      "level_id": "suburbia",
+      "level_name": "Suburbia",
+      "node_index": 578,
+      "subtype_id": 6,
+      "label": "Letter 'A' (S-K-A-T-E)",
+      "xyz_ps1": {
+        "x": -16711681,
+        "y": 741539839,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -318357.76,
+        "y_m": -14126344.25,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/aaburb_t.trg",
+      "file_offset_hex": "0x003FD6",
+      "wad_offset_hex": "0x18EA7D6",
+      "raw_bytes_hex": "05000600000012eeffff00ffffff322c000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 33,
+      "level_id": "suburbia",
+      "level_name": "Suburbia",
+      "node_index": 579,
+      "subtype_id": 15,
+      "label": "Letter 'E' (S-K-A-T-E)",
+      "xyz_ps1": {
+        "x": 22806528,
+        "y": 591527936,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": 434464.68,
+        "y_m": -11268615.41,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/aaburb_t.trg",
+      "file_offset_hex": "0x003FEE",
+      "wad_offset_hex": "0x18EA7EE",
+      "raw_bytes_hex": "05000f0000001a2300005c0100004223000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 34,
+      "level_id": "suburbia",
+      "level_name": "Suburbia",
+      "node_index": 580,
+      "subtype_id": 10,
+      "label": "Letter 'T' (S-K-A-T-E)",
+      "xyz_ps1": {
+        "x": -10485760,
+        "y": 448593919,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -199753.87,
+        "y_m": -8545720.4,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/aaburb_t.trg",
+      "file_offset_hex": "0x004006",
+      "wad_offset_hex": "0x18EA806",
+      "raw_bytes_hex": "05000a000000bf04000060ffffffbc1a000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 35,
+      "level_id": "suburbia",
+      "level_name": "Suburbia",
+      "node_index": 720,
+      "subtype_id": 16,
+      "label": "Secret Tape",
+      "xyz_ps1": {
+        "x": 28,
+        "y": -119,
+        "z": -2138
+      },
+      "xyz_meters": {
+        "x_m": 0.53,
+        "y_m": 2.27,
+        "z_m": 40.73
+      },
+      "source_file": "CD.WAD/aaburb_t.trg",
+      "file_offset_hex": "0x004CB8",
+      "wad_offset_hex": "0x18EB4B8",
+      "raw_bytes_hex": "05001000000000001c00000089ffffffa6f7ffff00000100",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 36,
+      "level_id": "suburbia",
+      "level_name": "Suburbia",
+      "node_index": 721,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -59244544,
+        "y": 522190847,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -1128609.39,
+        "y_m": -9947742.9,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/aaburb_t.trg",
+      "file_offset_hex": "0x004CD2",
+      "wad_offset_hex": "0x18EB4D2",
+      "raw_bytes_hex": "05001a0000000406000078fcffff1f1f000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 37,
+      "level_id": "suburbia",
+      "level_name": "Suburbia",
+      "node_index": 722,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -57868288,
+        "y": -261160961,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": -1102391.69,
+        "y_m": 4975119.94,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aaburb_t.trg",
+      "file_offset_hex": "0x004CEA",
+      "wad_offset_hex": "0x18EB4EA",
+      "raw_bytes_hex": "05001a000000050a00008dfcffff6ef0ffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 38,
+      "level_id": "suburbia",
+      "level_name": "Suburbia",
+      "node_index": 723,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -26935297,
+        "y": 613285887,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -513117.78,
+        "y_m": -11683104.68,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/aaburb_t.trg",
+      "file_offset_hex": "0x004D02",
+      "wad_offset_hex": "0x18EB502",
+      "raw_bytes_hex": "05001a000000adedffff64feffff8d24000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 39,
+      "level_id": "suburbia",
+      "level_name": "Suburbia",
+      "node_index": 724,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -50069504,
+        "y": -85458945,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": -953824.75,
+        "y_m": 1627994.09,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aaburb_t.trg",
+      "file_offset_hex": "0x004D1A",
+      "wad_offset_hex": "0x18EB51A",
+      "raw_bytes_hex": "05001a000000ea1d000004fdffffe7faffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 40,
+      "level_id": "suburbia",
+      "level_name": "Suburbia",
+      "node_index": 725,
+      "subtype_id": 24,
+      "label": "Hidden Deck / Board Pickup",
+      "xyz_ps1": {
+        "x": -43909120,
+        "y": -26279937,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": -836469.35,
+        "y_m": 500633.17,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aaburb_t.trg",
+      "file_offset_hex": "0x004D32",
+      "wad_offset_hex": "0x18EB532",
+      "raw_bytes_hex": "050018000000e30f000062fdffff6efeffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 41,
+      "level_id": "suburbia",
+      "level_name": "Suburbia",
+      "node_index": 948,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -8646,
+        "y": -18,
+        "z": 11341
+      },
+      "xyz_meters": {
+        "x_m": -164.71,
+        "y_m": 0.34,
+        "z_m": -216.05
+      },
+      "source_file": "CD.WAD/aaburb_t.trg",
+      "file_offset_hex": "0x0061E0",
+      "wad_offset_hex": "0x18EC9E0",
+      "raw_bytes_hex": "05001a00000000003adeffffeeffffff4d2c000000000100",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 42,
+      "level_id": "airport",
+      "level_name": "Airport",
+      "node_index": 340,
+      "subtype_id": 10,
+      "label": "Letter 'T' (S-K-A-T-E)",
+      "xyz_ps1": {
+        "x": 61669375,
+        "y": -1481375744,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": 1174802.45,
+        "y_m": 28220228.52,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aaair_t.trg",
+      "file_offset_hex": "0x003132",
+      "wad_offset_hex": "0x1B15132",
+      "raw_bytes_hex": "05000a0000004ee6ffffac030000b4a7ffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 43,
+      "level_id": "airport",
+      "level_name": "Airport",
+      "node_index": 341,
+      "subtype_id": 4,
+      "label": "Letter 'S' (S-K-A-T-E)",
+      "xyz_ps1": {
+        "x": 6094848,
+        "y": -310181888,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": 116106.94,
+        "y_m": 5908969.28,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aaair_t.trg",
+      "file_offset_hex": "0x00314A",
+      "wad_offset_hex": "0x1B1514A",
+      "raw_bytes_hex": "050004000000091500005d00000083edffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 44,
+      "level_id": "airport",
+      "level_name": "Airport",
+      "node_index": 342,
+      "subtype_id": 6,
+      "label": "Letter 'A' (S-K-A-T-E)",
+      "xyz_ps1": {
+        "x": 6291456,
+        "y": -734003200,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": 119852.32,
+        "y_m": 13982771.17,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aaair_t.trg",
+      "file_offset_hex": "0x003162",
+      "wad_offset_hex": "0x1B15162",
+      "raw_bytes_hex": "050006000000820f00006000000040d4ffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 45,
+      "level_id": "airport",
+      "level_name": "Airport",
+      "node_index": 343,
+      "subtype_id": 5,
+      "label": "Letter 'K' (S-K-A-T-E)",
+      "xyz_ps1": {
+        "x": -92667904,
+        "y": 487129087,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -1765324.86,
+        "y_m": -9279815.88,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/aaair_t.trg",
+      "file_offset_hex": "0x00317A",
+      "wad_offset_hex": "0x1B1517A",
+      "raw_bytes_hex": "050005000000241600007afaffff081d000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 46,
+      "level_id": "airport",
+      "level_name": "Airport",
+      "node_index": 344,
+      "subtype_id": 15,
+      "label": "Letter 'E' (S-K-A-T-E)",
+      "xyz_ps1": {
+        "x": -24313856,
+        "y": -1083703297,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": -463179.29,
+        "y_m": 20644562.88,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aaair_t.trg",
+      "file_offset_hex": "0x003192",
+      "wad_offset_hex": "0x1B15192",
+      "raw_bytes_hex": "05000f000000561200008dfeffff67bfffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 47,
+      "level_id": "airport",
+      "level_name": "Airport",
+      "node_index": 345,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -141295616,
+        "y": 447873023,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -2691683.45,
+        "y_m": -8531987.32,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/aaair_t.trg",
+      "file_offset_hex": "0x0031AA",
+      "wad_offset_hex": "0x1B151AA",
+      "raw_bytes_hex": "05001a000000121a000094f7ffffb11a000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 48,
+      "level_id": "airport",
+      "level_name": "Airport",
+      "node_index": 346,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -90963968,
+        "y": -86245377,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": -1732864.86,
+        "y_m": 1642975.63,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aaair_t.trg",
+      "file_offset_hex": "0x0031C2",
+      "wad_offset_hex": "0x1B151C2",
+      "raw_bytes_hex": "05001a0000002416000094faffffdbfaffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 49,
+      "level_id": "airport",
+      "level_name": "Airport",
+      "node_index": 347,
+      "subtype_id": 24,
+      "label": "Hidden Deck / Board Pickup",
+      "xyz_ps1": {
+        "x": -99155968,
+        "y": 731381759,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -1888922.57,
+        "y_m": -13932832.68,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/aaair_t.trg",
+      "file_offset_hex": "0x0031DA",
+      "wad_offset_hex": "0x1B151DA",
+      "raw_bytes_hex": "0500180000005206000017faffff972b000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 50,
+      "level_id": "airport",
+      "level_name": "Airport",
+      "node_index": 348,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -13434880,
+        "y": -348520449,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": -255934.65,
+        "y_m": 6639319.4,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aaair_t.trg",
+      "file_offset_hex": "0x0031F2",
+      "wad_offset_hex": "0x1B151F2",
+      "raw_bytes_hex": "05001a000000e210000033ffffff39ebffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 51,
+      "level_id": "airport",
+      "level_name": "Airport",
+      "node_index": 349,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": 31850495,
+        "y": -1493237760,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": 606752.37,
+        "y_m": 28446200.09,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aaair_t.trg",
+      "file_offset_hex": "0x00320A",
+      "wad_offset_hex": "0x1B1520A",
+      "raw_bytes_hex": "05001a000000e0dbffffe5010000ffa6ffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 52,
+      "level_id": "airport",
+      "level_name": "Airport",
+      "node_index": 1020,
+      "subtype_id": 16,
+      "label": "Secret Tape",
+      "xyz_ps1": {
+        "x": 10289151,
+        "y": -1438580736,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": 196008.47,
+        "y_m": 27404983.03,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aaair_t.trg",
+      "file_offset_hex": "0x006A2E",
+      "wad_offset_hex": "0x1B18A2E",
+      "raw_bytes_hex": "0500100000003bdfffff9c00000041aaffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 53,
+      "level_id": "airport",
+      "level_name": "Airport",
+      "node_index": 1319,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -7755,
+        "y": 212,
+        "z": -19090
+      },
+      "xyz_meters": {
+        "x_m": -147.73,
+        "y_m": -4.04,
+        "z_m": 363.66
+      },
+      "source_file": "CD.WAD/aaair_t.trg",
+      "file_offset_hex": "0x0082B0",
+      "wad_offset_hex": "0x1B1A2B0",
+      "raw_bytes_hex": "05001a0000000000b5e1ffffd40000006eb5ffff00000100",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 54,
+      "level_id": "skater_island",
+      "level_name": "Skater Island",
+      "node_index": 640,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -40697857,
+        "y": -118489089,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": -775294.74,
+        "y_m": 2257218.79,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aaskil_t.trg",
+      "file_offset_hex": "0x00464E",
+      "wad_offset_hex": "0x1FC4E4E",
+      "raw_bytes_hex": "05001a0000004dfaffff92fdffffeff8ffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 55,
+      "level_id": "skater_island",
+      "level_name": "Skater Island",
+      "node_index": 641,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -38666240,
+        "y": -19529729,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": -736592.41,
+        "y_m": 372041.61,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aaskil_t.trg",
+      "file_offset_hex": "0x004666",
+      "wad_offset_hex": "0x1FC4E66",
+      "raw_bytes_hex": "05001a000000d10b0000b2fdffffd5feffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 56,
+      "level_id": "skater_island",
+      "level_name": "Skater Island",
+      "node_index": 642,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -49217537,
+        "y": -223215617,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": -937594.76,
+        "y_m": 4252260.61,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aaskil_t.trg",
+      "file_offset_hex": "0x00467E",
+      "wad_offset_hex": "0x1FC4E7E",
+      "raw_bytes_hex": "05001a00000020faffff10fdffffb1f2ffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 57,
+      "level_id": "skater_island",
+      "level_name": "Skater Island",
+      "node_index": 643,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -67764224,
+        "y": -113704961,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": -1290909.41,
+        "y_m": 2166081.09,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aaskil_t.trg",
+      "file_offset_hex": "0x004696",
+      "wad_offset_hex": "0x1FC4E96",
+      "raw_bytes_hex": "05001a000000ba380000f6fbffff38f9ffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 58,
+      "level_id": "skater_island",
+      "level_name": "Skater Island",
+      "node_index": 644,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -55705600,
+        "y": 161087487,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -1061192.45,
+        "y_m": -3068718.87,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/aaskil_t.trg",
+      "file_offset_hex": "0x0046AE",
+      "wad_offset_hex": "0x1FC4EAE",
+      "raw_bytes_hex": "05001a0000005f260000aefcffff9909000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 59,
+      "level_id": "skater_island",
+      "level_name": "Skater Island",
+      "node_index": 649,
+      "subtype_id": 24,
+      "label": "Hidden Deck / Board Pickup",
+      "xyz_ps1": {
+        "x": -74645504,
+        "y": -150011905,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": -1421997.89,
+        "y_m": 2857728.88,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aaskil_t.trg",
+      "file_offset_hex": "0x00472A",
+      "wad_offset_hex": "0x1FC4F2A",
+      "raw_bytes_hex": "0500180000005d3a00008dfbffff0ef7ffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 60,
+      "level_id": "canada",
+      "level_name": "Canada",
+      "node_index": 513,
+      "subtype_id": 5,
+      "label": "Letter 'K' (S-K-A-T-E)",
+      "xyz_ps1": {
+        "x": 2097152,
+        "y": -743899136,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": 39950.77,
+        "y_m": 14171288.89,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aacana_t.trg",
+      "file_offset_hex": "0x003B02",
+      "wad_offset_hex": "0x1A25302",
+      "raw_bytes_hex": "0500050000000e00000020000000a9d3ffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 61,
+      "level_id": "canada",
+      "level_name": "Canada",
+      "node_index": 514,
+      "subtype_id": 4,
+      "label": "Letter 'S' (S-K-A-T-E)",
+      "xyz_ps1": {
+        "x": 29163519,
+        "y": -242810880,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": 555565.44,
+        "y_m": 4625550.64,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aacana_t.trg",
+      "file_offset_hex": "0x003B1A",
+      "wad_offset_hex": "0x1A2531A",
+      "raw_bytes_hex": "05000400000033f0ffffbc01000087f1ffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 62,
+      "level_id": "canada",
+      "level_name": "Canada",
+      "node_index": 515,
+      "subtype_id": 6,
+      "label": "Letter 'A' (S-K-A-T-E)",
+      "xyz_ps1": {
+        "x": -43646977,
+        "y": 560398335,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -831475.52,
+        "y_m": -10675596.07,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/aacana_t.trg",
+      "file_offset_hex": "0x003B32",
+      "wad_offset_hex": "0x1A25332",
+      "raw_bytes_hex": "050006000000a7feffff65fdffff6621000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 63,
+      "level_id": "canada",
+      "level_name": "Canada",
+      "node_index": 516,
+      "subtype_id": 15,
+      "label": "Letter 'E' (S-K-A-T-E)",
+      "xyz_ps1": {
+        "x": -1245184,
+        "y": -249167873,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": -23720.77,
+        "y_m": 4746651.45,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aacana_t.trg",
+      "file_offset_hex": "0x003B4A",
+      "wad_offset_hex": "0x1A2534A",
+      "raw_bytes_hex": "05000f00000011340000edffffff25f1ffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 64,
+      "level_id": "canada",
+      "level_name": "Canada",
+      "node_index": 517,
+      "subtype_id": 10,
+      "label": "Letter 'T' (S-K-A-T-E)",
+      "xyz_ps1": {
+        "x": -18612225,
+        "y": -38993921,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": -354563.15,
+        "y_m": 742834.74,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aacana_t.trg",
+      "file_offset_hex": "0x003B62",
+      "wad_offset_hex": "0x1A25362",
+      "raw_bytes_hex": "05000a000000c4f2ffffe3feffffacfdffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 65,
+      "level_id": "canada",
+      "level_name": "Canada",
+      "node_index": 518,
+      "subtype_id": 16,
+      "label": "Secret Tape",
+      "xyz_ps1": {
+        "x": -147259392,
+        "y": -888471553,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": -2805293.47,
+        "y_m": 16925395.44,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aacana_t.trg",
+      "file_offset_hex": "0x003B7A",
+      "wad_offset_hex": "0x1A2537A",
+      "raw_bytes_hex": "0500100000008b34000039f7ffff0acbffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 66,
+      "level_id": "canada",
+      "level_name": "Canada",
+      "node_index": 712,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -58327041,
+        "y": -986382337,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": -1111130.94,
+        "y_m": 18790597.24,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aacana_t.trg",
+      "file_offset_hex": "0x004AB2",
+      "wad_offset_hex": "0x1A262B2",
+      "raw_bytes_hex": "05001a000000fdfdffff85fcffff34c5ffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 67,
+      "level_id": "canada",
+      "level_name": "Canada",
+      "node_index": 714,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -65994753,
+        "y": -795148289,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": -1257200.96,
+        "y_m": 15147585.96,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aacana_t.trg",
+      "file_offset_hex": "0x004ADE",
+      "wad_offset_hex": "0x1A262DE",
+      "raw_bytes_hex": "05001a00000077f8ffff10fcffff9ad0ffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 68,
+      "level_id": "canada",
+      "level_name": "Canada",
+      "node_index": 715,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -60882944,
+        "y": -228458497,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": -1159820.93,
+        "y_m": 4352137.54,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aacana_t.trg",
+      "file_offset_hex": "0x004AF6",
+      "wad_offset_hex": "0x1A262F6",
+      "raw_bytes_hex": "05001a000000ce2400005ffcffff61f2ffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 69,
+      "level_id": "canada",
+      "level_name": "Canada",
+      "node_index": 716,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": 4325376,
+        "y": 90832896,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": 82398.47,
+        "y_m": -1730367.93,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/aacana_t.trg",
+      "file_offset_hex": "0x004B0E",
+      "wad_offset_hex": "0x1A2630E",
+      "raw_bytes_hex": "05001a0000000b040000420000006a05000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 70,
+      "level_id": "canada",
+      "level_name": "Canada",
+      "node_index": 717,
+      "subtype_id": 24,
+      "label": "Hidden Deck / Board Pickup",
+      "xyz_ps1": {
+        "x": -11403264,
+        "y": -1061552129,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": -217232.34,
+        "y_m": 20222582.82,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aacana_t.trg",
+      "file_offset_hex": "0x004B26",
+      "wad_offset_hex": "0x1A26326",
+      "raw_bytes_hex": "050018000000c10d000052ffffffb9c0ffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 71,
+      "level_id": "canada",
+      "level_name": "Canada",
+      "node_index": 947,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -2292,
+        "y": -38,
+        "z": -8597
+      },
+      "xyz_meters": {
+        "x_m": -43.66,
+        "y_m": 0.72,
+        "z_m": 163.77
+      },
+      "source_file": "CD.WAD/aacana_t.trg",
+      "file_offset_hex": "0x00608C",
+      "wad_offset_hex": "0x1A2788C",
+      "raw_bytes_hex": "05001a00000000000cf7ffffdaffffff6bdeffff00000100",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 72,
+      "level_id": "tokyo",
+      "level_name": "Tokyo",
+      "node_index": 204,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -84803585,
+        "y": 57147391,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -1615509.47,
+        "y_m": -1088658.59,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/aajap_t.trg",
+      "file_offset_hex": "0x0021CA",
+      "wad_offset_hex": "0x1EAF1CA",
+      "raw_bytes_hex": "05001a0000007de7fffff1faffff6703000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 73,
+      "level_id": "tokyo",
+      "level_name": "Tokyo",
+      "node_index": 206,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": 4688,
+        "y": -1951,
+        "z": 12272
+      },
+      "xyz_meters": {
+        "x_m": 89.31,
+        "y_m": 37.17,
+        "z_m": -233.78
+      },
+      "source_file": "CD.WAD/aajap_t.trg",
+      "file_offset_hex": "0x0021F8",
+      "wad_offset_hex": "0x1EAF1F8",
+      "raw_bytes_hex": "05001a00000000005012000061f8fffff02f000000000100",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 74,
+      "level_id": "tokyo",
+      "level_name": "Tokyo",
+      "node_index": 207,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -114688000,
+        "y": 69861375,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -2184807.99,
+        "y_m": -1330860.17,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/aajap_t.trg",
+      "file_offset_hex": "0x002212",
+      "wad_offset_hex": "0x1EAF212",
+      "raw_bytes_hex": "05001a000000c91200002af9ffff2904000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 75,
+      "level_id": "tokyo",
+      "level_name": "Tokyo",
+      "node_index": 208,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -91553793,
+        "y": -320405505,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": -1744101.03,
+        "y_m": 6103729.33,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aajap_t.trg",
+      "file_offset_hex": "0x00222A",
+      "wad_offset_hex": "0x1EAF22A",
+      "raw_bytes_hex": "05001a000000b7e7ffff8afaffffe6ecffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 76,
+      "level_id": "tokyo",
+      "level_name": "Tokyo",
+      "node_index": 211,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -86573057,
+        "y": 441909247,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -1649217.94,
+        "y_m": -8418377.3,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/aajap_t.trg",
+      "file_offset_hex": "0x00226A",
+      "wad_offset_hex": "0x1EAF26A",
+      "raw_bytes_hex": "05001a000000b4ebffffd6faffff561a000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 77,
+      "level_id": "downhill",
+      "level_name": "Downhill",
+      "node_index": 726,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": 8705,
+        "y": 476,
+        "z": -7018
+      },
+      "xyz_meters": {
+        "x_m": 165.83,
+        "y_m": -9.07,
+        "z_m": 133.69
+      },
+      "source_file": "CD.WAD/aadnhl_t.trg",
+      "file_offset_hex": "0x0044F8",
+      "wad_offset_hex": "0x17EA4F8",
+      "raw_bytes_hex": "05001a000000000001220000dc01000096e4ffff00000100",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 78,
+      "level_id": "downhill",
+      "level_name": "Downhill",
+      "node_index": 727,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": 453115904,
+        "y": 1997012992,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": 8631864.27,
+        "y_m": -38043125.27,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aadnhl_t.trg",
+      "file_offset_hex": "0x004512",
+      "wad_offset_hex": "0x17EA512",
+      "raw_bytes_hex": "05001a000000ef150000021b00000877ffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 79,
+      "level_id": "downhill",
+      "level_name": "Downhill",
+      "node_index": 728,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": 477954048,
+        "y": 1930362880,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": 9105031.26,
+        "y_m": -36773439.71,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aadnhl_t.trg",
+      "file_offset_hex": "0x00452A",
+      "wad_offset_hex": "0x17EA52A",
+      "raw_bytes_hex": "05001a000000d31400007d1c00000f73ffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 80,
+      "level_id": "downhill",
+      "level_name": "Downhill",
+      "node_index": 729,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": 505217024,
+        "y": 1848049664,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": 9624391.33,
+        "y_m": -35205371.8,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aadnhl_t.trg",
+      "file_offset_hex": "0x004542",
+      "wad_offset_hex": "0x17EA542",
+      "raw_bytes_hex": "05001a000000321600001d1e0000276effff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 81,
+      "level_id": "downhill",
+      "level_name": "Downhill",
+      "node_index": 730,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": 421724160,
+        "y": -1742143488,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": 8033851.11,
+        "y_m": 33187857.67,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aadnhl_t.trg",
+      "file_offset_hex": "0x00455A",
+      "wad_offset_hex": "0x17EA55A",
+      "raw_bytes_hex": "05001a0000009d260000231900002998ffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 82,
+      "level_id": "downhill",
+      "level_name": "Downhill",
+      "node_index": 731,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": 428539904,
+        "y": -1788084224,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": 8163691.13,
+        "y_m": 34063029.33,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aadnhl_t.trg",
+      "file_offset_hex": "0x004572",
+      "wad_offset_hex": "0x17EA572",
+      "raw_bytes_hex": "05001a0000004e2300008b1900006c95ffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 83,
+      "level_id": "downhill",
+      "level_name": "Downhill",
+      "node_index": 732,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": 441188352,
+        "y": -1864826880,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": 8404644.24,
+        "y_m": 35524978.0,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aadnhl_t.trg",
+      "file_offset_hex": "0x00458A",
+      "wad_offset_hex": "0x17EA58A",
+      "raw_bytes_hex": "05001a000000bc1d00004c1a0000d990ffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 84,
+      "level_id": "downhill",
+      "level_name": "Downhill",
+      "node_index": 733,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": 205586432,
+        "y": -1055850496,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": 3916424.39,
+        "y_m": 20113966.63,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aadnhl_t.trg",
+      "file_offset_hex": "0x0045A2",
+      "wad_offset_hex": "0x17EA5A2",
+      "raw_bytes_hex": "05001a0000007f250000410c000011c1ffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 85,
+      "level_id": "downhill",
+      "level_name": "Downhill",
+      "node_index": 734,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": 187367424,
+        "y": -988413952,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": 3569352.03,
+        "y_m": 18829299.53,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aadnhl_t.trg",
+      "file_offset_hex": "0x0045BA",
+      "wad_offset_hex": "0x17EA5BA",
+      "raw_bytes_hex": "05001a000000152200002b0b000016c5ffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 86,
+      "level_id": "downhill",
+      "level_name": "Downhill",
+      "node_index": 735,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": 157614080,
+        "y": -896991232,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": 3002550.42,
+        "y_m": 17087695.44,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/aadnhl_t.trg",
+      "file_offset_hex": "0x0045D2",
+      "wad_offset_hex": "0x17EA5D2",
+      "raw_bytes_hex": "05001a0000007c1d00006509000089caffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 87,
+      "level_id": "new_york",
+      "level_name": "New York (Hidden/Bonus)",
+      "node_index": 329,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -71172097,
+        "y": 959315967,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -1355829.44,
+        "y_m": -18274982.51,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/skny_t.trg",
+      "file_offset_hex": "0x003086",
+      "wad_offset_hex": "0x21D4886",
+      "raw_bytes_hex": "05001a0000001411ffffc1fbffff2d39000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 88,
+      "level_id": "new_york",
+      "level_name": "New York (Hidden/Bonus)",
+      "node_index": 334,
+      "subtype_id": 10,
+      "label": "Letter 'T' (S-K-A-T-E)",
+      "xyz_ps1": {
+        "x": -39714817,
+        "y": 2050031615,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -756567.82,
+        "y_m": -39053130.77,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/skny_t.trg",
+      "file_offset_hex": "0x003126",
+      "wad_offset_hex": "0x21D4926",
+      "raw_bytes_hex": "05000a000000291dffffa1fdffff307a000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 89,
+      "level_id": "new_york",
+      "level_name": "New York (Hidden/Bonus)",
+      "node_index": 607,
+      "subtype_id": 4,
+      "label": "Letter 'S' (S-K-A-T-E)",
+      "xyz_ps1": {
+        "x": -57221,
+        "y": -637,
+        "z": 17456
+      },
+      "xyz_meters": {
+        "x_m": -1090.06,
+        "y_m": 12.13,
+        "z_m": -332.54
+      },
+      "source_file": "CD.WAD/skny_t.trg",
+      "file_offset_hex": "0x00437C",
+      "wad_offset_hex": "0x21D5B7C",
+      "raw_bytes_hex": "05000400000000007b20ffff83fdffff3044000000000100",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 90,
+      "level_id": "new_york",
+      "level_name": "New York (Hidden/Bonus)",
+      "node_index": 608,
+      "subtype_id": 6,
+      "label": "Letter 'A' (S-K-A-T-E)",
+      "xyz_ps1": {
+        "x": 6881279,
+        "y": 1366228992,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": 131088.46,
+        "y_m": -26026681.3,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/skny_t.trg",
+      "file_offset_hex": "0x004396",
+      "wad_offset_hex": "0x21D5B96",
+      "raw_bytes_hex": "0500060000001325ffff680000006f51000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 91,
+      "level_id": "new_york",
+      "level_name": "New York (Hidden/Bonus)",
+      "node_index": 609,
+      "subtype_id": 5,
+      "label": "Letter 'K' (S-K-A-T-E)",
+      "xyz_ps1": {
+        "x": -30867457,
+        "y": 1618608127,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -588025.49,
+        "y_m": -30834507.33,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/skny_t.trg",
+      "file_offset_hex": "0x0043AE",
+      "wad_offset_hex": "0x21D5BAE",
+      "raw_bytes_hex": "050005000000c314ffff28feffff7960000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 92,
+      "level_id": "new_york",
+      "level_name": "New York (Hidden/Bonus)",
+      "node_index": 610,
+      "subtype_id": 15,
+      "label": "Letter 'E' (S-K-A-T-E)",
+      "xyz_ps1": {
+        "x": 9109503,
+        "y": 1824980992,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": 173536.16,
+        "y_m": -34765913.28,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/skny_t.trg",
+      "file_offset_hex": "0x0043C6",
+      "wad_offset_hex": "0x21D5BC6",
+      "raw_bytes_hex": "05000f000000d52affff8a000000c76c000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 93,
+      "level_id": "new_york",
+      "level_name": "New York (Hidden/Bonus)",
+      "node_index": 611,
+      "subtype_id": 16,
+      "label": "Secret Tape",
+      "xyz_ps1": {
+        "x": -67371009,
+        "y": 39780351,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -1283418.66,
+        "y_m": -757816.24,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/skny_t.trg",
+      "file_offset_hex": "0x0043DE",
+      "wad_offset_hex": "0x21D5BDE",
+      "raw_bytes_hex": "050010000000641efffffbfbffff5e02000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 94,
+      "level_id": "new_york",
+      "level_name": "New York (Hidden/Bonus)",
+      "node_index": 612,
+      "subtype_id": 33,
+      "label": "Bonus / Subway Token (NY)",
+      "xyz_ps1": {
+        "x": 879886336,
+        "y": -11665409,
+        "z": 1218838527
+      },
+      "xyz_meters": {
+        "x_m": 16761846.94,
+        "y_m": 222226.2,
+        "z_m": -23218890.89
+      },
+      "source_file": "CD.WAD/skny_t.trg",
+      "file_offset_hex": "0x0043F6",
+      "wad_offset_hex": "0x21D5BF6",
+      "raw_bytes_hex": "0500210001004b0100007234ffff4dffffffa54800000000",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 95,
+      "level_id": "new_york",
+      "level_name": "New York (Hidden/Bonus)",
+      "node_index": 613,
+      "subtype_id": 33,
+      "label": "Bonus / Subway Token (NY)",
+      "xyz_ps1": {
+        "x": 759955456,
+        "y": -48234497,
+        "z": 1226178559
+      },
+      "xyz_meters": {
+        "x_m": 14477162.01,
+        "y_m": 918867.84,
+        "z_m": -23358718.6
+      },
+      "source_file": "CD.WAD/skny_t.trg",
+      "file_offset_hex": "0x004412",
+      "wad_offset_hex": "0x21D5C12",
+      "raw_bytes_hex": "0500210001004b0100004c2dffff1ffdffff154900000000",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 96,
+      "level_id": "new_york",
+      "level_name": "New York (Hidden/Bonus)",
+      "node_index": 614,
+      "subtype_id": 33,
+      "label": "Bonus / Subway Token (NY)",
+      "xyz_ps1": {
+        "x": 807075840,
+        "y": -63504385,
+        "z": 1003028479
+      },
+      "xyz_meters": {
+        "x_m": 15374805.98,
+        "y_m": 1209759.42,
+        "z_m": -19107706.47
+      },
+      "source_file": "CD.WAD/skny_t.trg",
+      "file_offset_hex": "0x00442E",
+      "wad_offset_hex": "0x21D5C2E",
+      "raw_bytes_hex": "0500210001004b0100001b30ffff36fcffffc83b00000000",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 97,
+      "level_id": "new_york",
+      "level_name": "New York (Hidden/Bonus)",
+      "node_index": 615,
+      "subtype_id": 33,
+      "label": "Bonus / Subway Token (NY)",
+      "xyz_ps1": {
+        "x": 479526912,
+        "y": -35717121,
+        "z": 1844445183
+      },
+      "xyz_meters": {
+        "x_m": 9134994.34,
+        "y_m": 680411.65,
+        "z_m": -35136706.39
+      },
+      "source_file": "CD.WAD/skny_t.trg",
+      "file_offset_hex": "0x00444A",
+      "wad_offset_hex": "0x21D5C4A",
+      "raw_bytes_hex": "0500210001004b010000951cffffdefdffffef6d00000000",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 98,
+      "level_id": "new_york",
+      "level_name": "New York (Hidden/Bonus)",
+      "node_index": 616,
+      "subtype_id": 33,
+      "label": "Bonus / Subway Token (NY)",
+      "xyz_ps1": {
+        "x": 650969088,
+        "y": -17235969,
+        "z": 1510408191
+      },
+      "xyz_meters": {
+        "x_m": 12400970.18,
+        "y_m": 328345.45,
+        "z_m": -28773297.04
+      },
+      "source_file": "CD.WAD/skny_t.trg",
+      "file_offset_hex": "0x004466",
+      "wad_offset_hex": "0x21D5C66",
+      "raw_bytes_hex": "0500210001004b010000cd26fffff8feffff065a00000000",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 99,
+      "level_id": "new_york",
+      "level_name": "New York (Hidden/Bonus)",
+      "node_index": 671,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -70223,
+        "y": -648,
+        "z": 23680
+      },
+      "xyz_meters": {
+        "x_m": -1337.75,
+        "y_m": 12.34,
+        "z_m": -451.1
+      },
+      "source_file": "CD.WAD/skny_t.trg",
+      "file_offset_hex": "0x004D88",
+      "wad_offset_hex": "0x21D6588",
+      "raw_bytes_hex": "05001a0000000000b1edfeff78fdffff805c000000000100",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 100,
+      "level_id": "new_york",
+      "level_name": "New York (Hidden/Bonus)",
+      "node_index": 672,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -69468162,
+        "y": 1814298623,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -1323369.45,
+        "y_m": -34562414.0,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/skny_t.trg",
+      "file_offset_hex": "0x004DA2",
+      "wad_offset_hex": "0x21D65A2",
+      "raw_bytes_hex": "05001a000000e2ebfeffdbfbffff236c000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 101,
+      "level_id": "new_york",
+      "level_name": "New York (Hidden/Bonus)",
+      "node_index": 673,
+      "subtype_id": 26,
+      "label": "Stat Point",
+      "xyz_ps1": {
+        "x": -55902209,
+        "y": -471793665,
+        "z": 65535
+      },
+      "xyz_meters": {
+        "x_m": -1064937.86,
+        "y_m": 8987675.88,
+        "z_m": -1248.44
+      },
+      "source_file": "CD.WAD/skny_t.trg",
+      "file_offset_hex": "0x004DBA",
+      "wad_offset_hex": "0x21D65BA",
+      "raw_bytes_hex": "05001a0000006c24ffffaafcffffe0e3ffff00000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 102,
+      "level_id": "new_york",
+      "level_name": "New York (Hidden/Bonus)",
+      "node_index": 674,
+      "subtype_id": 24,
+      "label": "Hidden Deck / Board Pickup",
+      "xyz_ps1": {
+        "x": -24510465,
+        "y": 1366360063,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -466924.7,
+        "y_m": -26029178.2,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/skny_t.trg",
+      "file_offset_hex": "0x004DD2",
+      "wad_offset_hex": "0x21D65D2",
+      "raw_bytes_hex": "0500180000001121ffff89feffff7051000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 103,
+      "level_id": "new_york",
+      "level_name": "New York (Hidden/Bonus)",
+      "node_index": 675,
+      "subtype_id": 25,
+      "label": "Level Goal Collectible",
+      "xyz_ps1": {
+        "x": -73400321,
+        "y": 731250687,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -1398277.14,
+        "y_m": -13930335.76,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/skny_t.trg",
+      "file_offset_hex": "0x004DEA",
+      "wad_offset_hex": "0x21D65EA",
+      "raw_bytes_hex": "0500190000001809ffff9ffbffff952b000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 104,
+      "level_id": "new_york",
+      "level_name": "New York (Hidden/Bonus)",
+      "node_index": 676,
+      "subtype_id": 25,
+      "label": "Level Goal Collectible",
+      "xyz_ps1": {
+        "x": -35323905,
+        "y": 1486553087,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -672920.88,
+        "y_m": -28318856.98,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/skny_t.trg",
+      "file_offset_hex": "0x004E02",
+      "wad_offset_hex": "0x21D6602",
+      "raw_bytes_hex": "050019000000f70affffe4fdffff9a58000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 105,
+      "level_id": "new_york",
+      "level_name": "New York (Hidden/Bonus)",
+      "node_index": 677,
+      "subtype_id": 25,
+      "label": "Level Goal Collectible",
+      "xyz_ps1": {
+        "x": -56426498,
+        "y": 2110128127,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -1074925.57,
+        "y_m": -40197970.16,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/skny_t.trg",
+      "file_offset_hex": "0x004E1A",
+      "wad_offset_hex": "0x21D661A",
+      "raw_bytes_hex": "05001900000053fdfeffa2fcffffc57d000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 106,
+      "level_id": "new_york",
+      "level_name": "New York (Hidden/Bonus)",
+      "node_index": 678,
+      "subtype_id": 25,
+      "label": "Level Goal Collectible",
+      "xyz_ps1": {
+        "x": -144244737,
+        "y": 1745747967,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -2747864.25,
+        "y_m": -33256523.05,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/skny_t.trg",
+      "file_offset_hex": "0x004E32",
+      "wad_offset_hex": "0x21D6632",
+      "raw_bytes_hex": "050019000000460effff66f7ffff0d68000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 107,
+      "level_id": "new_york",
+      "level_name": "New York (Hidden/Bonus)",
+      "node_index": 679,
+      "subtype_id": 25,
+      "label": "Level Goal Collectible",
+      "xyz_ps1": {
+        "x": -60751873,
+        "y": 215678975,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -1157324.03,
+        "y_m": -4108687.47,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/skny_t.trg",
+      "file_offset_hex": "0x004E4A",
+      "wad_offset_hex": "0x21D664A",
+      "raw_bytes_hex": "050019000000d715ffff60fcffffda0c000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 108,
+      "level_id": "new_york",
+      "level_name": "New York (Hidden/Bonus)",
+      "node_index": 680,
+      "subtype_id": 25,
+      "label": "Level Goal Collectible",
+      "xyz_ps1": {
+        "x": 2818047,
+        "y": 1591672832,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": 53683.83,
+        "y_m": -30321389.58,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/skny_t.trg",
+      "file_offset_hex": "0x004E62",
+      "wad_offset_hex": "0x21D6662",
+      "raw_bytes_hex": "050019000000f031ffff2a000000df5e000000000100ffff",
+      "verification_status": "binary_parsed"
+    },
+    {
+      "collectible_id": 109,
+      "level_id": "new_york",
+      "level_name": "New York (Hidden/Bonus)",
+      "node_index": 681,
+      "subtype_id": 25,
+      "label": "Level Goal Collectible",
+      "xyz_ps1": {
+        "x": -63766529,
+        "y": 249954303,
+        "z": 0
+      },
+      "xyz_meters": {
+        "x_m": -1214753.26,
+        "y_m": -4761632.95,
+        "z_m": 0.0
+      },
+      "source_file": "CD.WAD/skny_t.trg",
+      "file_offset_hex": "0x004E7A",
+      "wad_offset_hex": "0x21D667A",
+      "raw_bytes_hex": "0500190000009d2cffff32fcffffe50e000000000100ffff",
+      "verification_status": "binary_parsed"
+    }
+  ]
+}

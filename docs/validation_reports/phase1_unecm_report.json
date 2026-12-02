@@ -1,0 +1,19 @@
+{
+  "status": "OK",
+  "input_file": "Tony Hawk`s Pro Skater 3 [U] [SLUS-01419].img.ecm",
+  "output_file": "work\\SLUS-01419.img",
+  "output_size_bytes": 706037472,
+  "sectors_2352": 300186,
+  "edc_expected_hex": "0x5741495b",
+  "edc_actual_hex": "0x5741495b",
+  "edc_match": true,
+  "sha256": "412d988e1734e3ac8d2f35acc119502a1fbed2ec1153afded1b45c813abbc33f",
+  "md5": "9bd7279f361b428b60dbb7711f7a2a3a",
+  "ecm_chunk_totals": {
+    "type0_literal_bytes": 4805312,
+    "type1_mode1_sectors": 0,
+    "type2_mode2_form1_sectors": 154378,
+    "type3_mode2_form2_sectors": 145807
+  },
+  "elapsed_sec": 7.71
+}

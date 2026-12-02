@@ -1,0 +1,21 @@
+# Tony Hawk's Pro Skater 3 (USA) [SLUS-01419] — Verified RAM Modifier Cheats
+# Derived from static MIPS disassembly of SLUS_014.19 ($gp = 0x800D2CD0)
+
+[Force Licensed Soundtrack Music Mode]
+Type = Gameshark
+Activation = EndFrame
+800D5664 0001
+
+[Force Ambient Level Audio Only Mode]
+Type = Gameshark
+Activation = EndFrame
+800D5664 0000
+
+[Tony Hawk Max Starting Stats (All 10s - Static Table Override)]
+Type = Gameshark
+Activation = EndFrame
+800B7BC4 0A0A
+800B7BC6 0A0A
+800B7BC8 0A0A
+800B7BCA 0A0A
+800B7BCC 0A0A

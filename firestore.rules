@@ -1,0 +1,290 @@
+rules_version = '2';
+
+// ===============================================================
+// Assumed Data Model
+// ===============================================================
+//
+// This security rules file assumes the following data structures for the
+// Tony Hawk's Pro Skater 3 (PS1) Reverse Engineering & Browser Emulator web app:
+//
+// Architectural Assumption (Parent Document):
+//   - `users/{uid}` is a logical namespace root for owner-isolated subcollections
+//     (`saves` and `preferences`). No `users/{uid}` profile document is required
+//     or client-writable (denied by default to prevent PII exposure).
+//
+// 1. Collection: users/{uid}/saves/{slotId}
+//    Document ID: slotId matching ^[a-z0-9_-]{1,40}$ (e.g., "slot_quick", "slot_1")
+//    Access: Authenticated owner only (request.auth.uid == uid) for read/create/update/delete
+//    Fields:
+//      - slotId: string (required, immutable, must equal {slotId}) - Save slot identifier
+//      - label: string (required, 1..80 chars, non-blank, single-line) - Display label
+//      - storagePath: string (required, 1..240 chars, exact 4-segment path
+//          "users/{uid}/savestates/{fileName}" where fileName matches
+//          ^[a-zA-Z0-9._-]{1,80}$ with no "." / ".." traversal; aligns with storage.rules)
+//      - sizeBytes: int (required, 1..10485760) - Binary save size in bytes (max 10 MiB)
+//      - emulatorCore: string (required, enum: 'pcsx_rearmed' | 'mednafen_psx' | 'psx')
+//      - updatedAt: timestamp (required; serverTimestamp() == request.time on create,
+//          request.time or unchanged resource.data.updatedAt on update)
+//      - sha256: string (optional; if present, 64 hex chars ^[a-fA-F0-9]{64}$)
+//      - thumbnailUrl: string (optional; if present, 1..150000 chars, either
+//          https:// URL without whitespace or raster base64 data URI
+//          data:image/(png|jpeg|jpg|webp);base64,...)
+//
+// 2. Collection: users/{uid}/preferences/{docId}
+//    Document ID: strictly 'emulator'
+//    Access: Authenticated owner only (request.auth.uid == uid && docId == 'emulator')
+//    Fields:
+//      - hudOpacity: number (required, 0.1..1.0 inclusive; rejects NaN/Infinity)
+//      - lockOrientation: bool (required) - Lock mobile/touch screen orientation
+//      - autoRotate: bool (required) - Auto-rotate viewport flag
+//      - driveBackupEnabled: bool (required) - Google Drive backup sync preference
+//      - privateRomPath: string (optional; if present, <= 300 chars, no "..", no leading "/",
+//          no backslashes or CR/LF; if prefixed with "private_vault/" or "users/", must
+//          scope segment 2 to {uid})
+//      - updatedAt: timestamp (required; serverTimestamp() == request.time on create,
+//          request.time or unchanged resource.data.updatedAt on update)
+//
+// 3. Collection: public_catalog/{docId}
+//    Document ID: public reverse-engineering catalog document key
+//    Access: Public read-only (explicitly requested; contains zero PII or user data).
+//            All client writes denied (Admin SDK / Firebase CLI only).
+//
+// 4. All other paths (/{document=**}):
+//    Access: Default deny (read, write: false).
+//
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Core Helper Functions
+    // ===============================================================
+
+    // Check if the request comes from an authenticated Firebase Auth user
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    // Check if the authenticated user owns the path-scoped userId
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    // Verify UID field (if ever present) matches authenticated user on create
+    function uidUnchanged() {
+      return !('uid' in request.resource.data) ||
+             request.resource.data.uid == request.auth.uid;
+    }
+
+    // Ensure UID field (if ever present) cannot be modified or injected on update
+    function uidNotModified() {
+      return !('uid' in request.resource.data) ||
+             (('uid' in resource.data) && request.resource.data.uid == resource.data.uid);
+    }
+
+    // Validate that the document contains only explicitly whitelisted keys
+    function hasOnlyAllowedFields(fields) {
+      return request.resource.data.keys().hasOnly(fields);
+    }
+
+    // Validate that all required fields exist in the resulting document
+    function hasRequiredFields(fields) {
+      return request.resource.data.keys().hasAll(fields);
+    }
+
+    // Validate that immutable fields were not modified on update
+    function areImmutableFieldsUnchanged(fields) {
+      return !request.resource.data.diff(resource.data).affectedKeys().hasAny(fields);
+    }
+
+    // ===============================================================
+    // Field & Scoping Validators
+    // ===============================================================
+
+    // Validate save slot document ID format (e.g., "slot_quick", "slot_1")
+    function isValidSlotId(slotId) {
+      return slotId is string && slotId.matches('^[a-z0-9_-]{1,40}$');
+    }
+
+    // Validate exact 4-segment save state path segments under users/{uid}/savestates/{fileName}
+    function isScopedSavePathSegments(parts, uid) {
+      return parts.size() == 4 &&
+             parts[0] == 'users' &&
+             parts[1] == uid &&
+             parts[2] == 'savestates' &&
+             parts[3].matches('^[a-zA-Z0-9._-]{1,80}$') &&
+             parts[3] != '.' &&
+             parts[3] != '..' &&
+             !parts[3].matches('.*\\.\\..*');
+    }
+
+    // Validate save state storage path (type-safe short-circuit before split)
+    function isValidSaveStoragePath(path, uid) {
+      return path is string &&
+             path.size() >= 1 &&
+             path.size() <= 240 &&
+             isScopedSavePathSegments(path.split('/'), uid);
+    }
+
+    // Validate optional SHA-256 hex digest
+    function isValidSha256(hash) {
+      return hash is string &&
+             hash.size() == 64 &&
+             hash.matches('^[a-fA-F0-9]{64}$');
+    }
+
+    // Validate optional thumbnail URL: HTTPS URL or raster base64 image data URI (blocks XSS/SVG)
+    function isValidThumbnailUrl(url) {
+      return url is string &&
+             url.size() >= 1 &&
+             url.size() <= 150000 &&
+             (url.matches('^https://[^\\s]+$') ||
+              url.matches('^data:image/(png|jpeg|jpg|webp);base64,[A-Za-z0-9+/=]+$'));
+    }
+
+    // Validate optional privateRomPath segments so storage-scoped prefixes belong strictly to uid
+    function isScopedPrivateRomSegments(parts, uid) {
+      return parts.size() >= 1 &&
+             (parts[0] != 'private_vault' ||
+              (parts.size() >= 3 && parts[1] == uid && parts[parts.size() - 1].size() >= 1)) &&
+             (parts[0] != 'users' ||
+              (parts.size() >= 3 && parts[1] == uid && parts[parts.size() - 1].size() >= 1));
+    }
+
+    // Validate optional privateRomPath (type-safe short-circuit before split, prevents traversal)
+    function isValidPrivateRomPath(path, uid) {
+      return path is string &&
+             path.size() <= 300 &&
+             !path.matches('^/.*') &&
+             !path.matches('.*/$') &&
+             !path.matches('.*\\.\\..*') &&
+             !path.matches('.*\\\\.*') &&
+             path.matches('^[^\\r\\n]*$') &&
+             isScopedPrivateRomSegments(path.split('/'), uid);
+    }
+
+    // ===============================================================
+    // Domain Validators (MANDATORY: invoked on BOTH create and update)
+    // ===============================================================
+
+    function isValidSaveSlot(data, uid, slotId) {
+      return isValidSlotId(slotId) &&
+             hasOnlyAllowedFields([
+               'slotId',
+               'label',
+               'storagePath',
+               'sizeBytes',
+               'emulatorCore',
+               'sha256',
+               'updatedAt',
+               'thumbnailUrl'
+             ]) &&
+             hasRequiredFields([
+               'slotId',
+               'label',
+               'storagePath',
+               'sizeBytes',
+               'emulatorCore',
+               'updatedAt'
+             ]) &&
+             data.slotId is string &&
+             data.slotId == slotId &&
+             data.label is string &&
+             data.label.size() >= 1 &&
+             data.label.size() <= 80 &&
+             data.label.trim().size() >= 1 &&
+             data.label.matches('^[^\\r\\n]+$') &&
+             isValidSaveStoragePath(data.storagePath, uid) &&
+             data.sizeBytes is int &&
+             data.sizeBytes > 0 &&
+             data.sizeBytes <= 10485760 &&
+             data.emulatorCore is string &&
+             data.emulatorCore in ['pcsx_rearmed', 'mednafen_psx', 'psx'] &&
+             data.updatedAt is timestamp &&
+             (!('sha256' in data) || isValidSha256(data.sha256)) &&
+             (!('thumbnailUrl' in data) || isValidThumbnailUrl(data.thumbnailUrl));
+    }
+
+    function isValidEmulatorPreferences(data, uid) {
+      return hasOnlyAllowedFields([
+               'hudOpacity',
+               'lockOrientation',
+               'autoRotate',
+               'driveBackupEnabled',
+               'privateRomPath',
+               'updatedAt'
+             ]) &&
+             hasRequiredFields([
+               'hudOpacity',
+               'lockOrientation',
+               'autoRotate',
+               'driveBackupEnabled',
+               'updatedAt'
+             ]) &&
+             data.hudOpacity is number &&
+             data.hudOpacity >= 0.1 &&
+             data.hudOpacity <= 1.0 &&
+             data.lockOrientation is bool &&
+             data.autoRotate is bool &&
+             data.driveBackupEnabled is bool &&
+             (!('privateRomPath' in data) || isValidPrivateRomPath(data.privateRomPath, uid)) &&
+             data.updatedAt is timestamp;
+    }
+
+    // ===============================================================
+    // Collection Rules
+    // ===============================================================
+
+    // Per-user PS1 emulator save state metadata (strictly owner-isolated)
+    match /users/{uid}/saves/{slotId} {
+      // Allow single-doc get and owner collection queries (e.g., orderBy('updatedAt', 'desc'))
+      allow read: if isOwner(uid);
+
+      allow create: if isOwner(uid) &&
+                       uidUnchanged() &&
+                       isValidSaveSlot(request.resource.data, uid, slotId) &&
+                       request.resource.data.updatedAt == request.time;
+
+      allow update: if isOwner(uid) &&
+                       uidNotModified() &&
+                       isValidSaveSlot(request.resource.data, uid, slotId) &&
+                       areImmutableFieldsUnchanged(['slotId']) &&
+                       (request.resource.data.updatedAt == request.time ||
+                        request.resource.data.updatedAt == resource.data.updatedAt);
+
+      allow delete: if isOwner(uid);
+    }
+
+    // Per-user emulator UI & backup preferences (strictly owner-isolated, fixed 'emulator' doc)
+    match /users/{uid}/preferences/{docId} {
+      allow read: if isOwner(uid) && docId == 'emulator';
+
+      allow create: if isOwner(uid) &&
+                       docId == 'emulator' &&
+                       uidUnchanged() &&
+                       isValidEmulatorPreferences(request.resource.data, uid) &&
+                       request.resource.data.updatedAt == request.time;
+
+      allow update: if isOwner(uid) &&
+                       docId == 'emulator' &&
+                       uidNotModified() &&
+                       isValidEmulatorPreferences(request.resource.data, uid) &&
+                       (request.resource.data.updatedAt == request.time ||
+                        request.resource.data.updatedAt == resource.data.updatedAt);
+
+      allow delete: if isOwner(uid) && docId == 'emulator';
+    }
+
+    // Public read-only THPS3 PS1 reverse-engineering catalog (no PII; Admin SDK/CLI writes only)
+    match /public_catalog/{docId} {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    // Default deny all other paths and nested subcollections
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

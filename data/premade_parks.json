@@ -1,0 +1,356 @@
+{
+  "disc_id": "SLUS-01419",
+  "total_parks": 50,
+  "parks": [
+    {
+      "park_id": 0,
+      "name": "Up. Down. Repeat.",
+      "wad_index": 1256,
+      "wad_offset_hex": "0x253E800",
+      "size_bytes": 2560
+    },
+    {
+      "park_id": 1,
+      "name": "Pit of death",
+      "wad_index": 1257,
+      "wad_offset_hex": "0x253F800",
+      "size_bytes": 5120
+    },
+    {
+      "park_id": 2,
+      "name": "DDT",
+      "wad_index": 1258,
+      "wad_offset_hex": "0x2541000",
+      "size_bytes": 5120
+    },
+    {
+      "park_id": 3,
+      "name": "RADlands",
+      "wad_index": 1259,
+      "wad_offset_hex": "0x2542800",
+      "size_bytes": 5120
+    },
+    {
+      "park_id": 4,
+      "name": "Chicken's Coop",
+      "wad_index": 1260,
+      "wad_offset_hex": "0x2544000",
+      "size_bytes": 3328
+    },
+    {
+      "park_id": 5,
+      "name": "MowJow JowJow",
+      "wad_index": 1261,
+      "wad_offset_hex": "0x2545000",
+      "size_bytes": 2560
+    },
+    {
+      "park_id": 6,
+      "name": "Pungee Gardens",
+      "wad_index": 1262,
+      "wad_offset_hex": "0x2546000",
+      "size_bytes": 5120
+    },
+    {
+      "park_id": 7,
+      "name": "Westside",
+      "wad_index": 1263,
+      "wad_offset_hex": "0x2547800",
+      "size_bytes": 5120
+    },
+    {
+      "park_id": 8,
+      "name": "Picnic at the Pool",
+      "wad_index": 1264,
+      "wad_offset_hex": "0x2549000",
+      "size_bytes": 4864
+    },
+    {
+      "park_id": 9,
+      "name": "Montana",
+      "wad_index": 1265,
+      "wad_offset_hex": "0x254A800",
+      "size_bytes": 7680
+    },
+    {
+      "park_id": 10,
+      "name": "Shisky",
+      "wad_index": 1266,
+      "wad_offset_hex": "0x254C800",
+      "size_bytes": 3328
+    },
+    {
+      "park_id": 11,
+      "name": "Skoo",
+      "wad_index": 1267,
+      "wad_offset_hex": "0x254D800",
+      "size_bytes": 2560
+    },
+    {
+      "park_id": 12,
+      "name": "Snakerland",
+      "wad_index": 1268,
+      "wad_offset_hex": "0x254E800",
+      "size_bytes": 5120
+    },
+    {
+      "park_id": 13,
+      "name": "Teotihuacan",
+      "wad_index": 1269,
+      "wad_offset_hex": "0x2550000",
+      "size_bytes": 5120
+    },
+    {
+      "park_id": 14,
+      "name": "Vert Park of IC",
+      "wad_index": 1270,
+      "wad_offset_hex": "0x2551800",
+      "size_bytes": 4864
+    },
+    {
+      "park_id": 15,
+      "name": "Dedham Skatepark",
+      "wad_index": 1271,
+      "wad_offset_hex": "0x2553000",
+      "size_bytes": 3328
+    },
+    {
+      "park_id": 16,
+      "name": "Fong's Basement",
+      "wad_index": 1272,
+      "wad_offset_hex": "0x2554000",
+      "size_bytes": 2560
+    },
+    {
+      "park_id": 17,
+      "name": "Two Lane Raceway",
+      "wad_index": 1273,
+      "wad_offset_hex": "0x2555000",
+      "size_bytes": 2560
+    },
+    {
+      "park_id": 18,
+      "name": "The Dizmaker",
+      "wad_index": 1274,
+      "wad_offset_hex": "0x2556000",
+      "size_bytes": 2560
+    },
+    {
+      "park_id": 19,
+      "name": "Congested Raceway",
+      "wad_index": 1275,
+      "wad_offset_hex": "0x2557000",
+      "size_bytes": 2560
+    },
+    {
+      "park_id": 20,
+      "name": "Obstacle Course",
+      "wad_index": 1276,
+      "wad_offset_hex": "0x2558000",
+      "size_bytes": 2560
+    },
+    {
+      "park_id": 21,
+      "name": "Tag Maze",
+      "wad_index": 1277,
+      "wad_offset_hex": "0x2559000",
+      "size_bytes": 2560
+    },
+    {
+      "park_id": 22,
+      "name": "Max's Park",
+      "wad_index": 1278,
+      "wad_offset_hex": "0x255A000",
+      "size_bytes": 5120
+    },
+    {
+      "park_id": 23,
+      "name": "Chimp Palace",
+      "wad_index": 1279,
+      "wad_offset_hex": "0x255B800",
+      "size_bytes": 5120
+    },
+    {
+      "park_id": 24,
+      "name": "Pouncer's House",
+      "wad_index": 1280,
+      "wad_offset_hex": "0x255D000",
+      "size_bytes": 5120
+    },
+    {
+      "park_id": 25,
+      "name": "Trucks Skatepark",
+      "wad_index": 1281,
+      "wad_offset_hex": "0x255E800",
+      "size_bytes": 5120
+    },
+    {
+      "park_id": 26,
+      "name": "Hangar 19",
+      "wad_index": 1282,
+      "wad_offset_hex": "0x2560000",
+      "size_bytes": 5120
+    },
+    {
+      "park_id": 27,
+      "name": "Race Away",
+      "wad_index": 1283,
+      "wad_offset_hex": "0x2561800",
+      "size_bytes": 5120
+    },
+    {
+      "park_id": 28,
+      "name": "Lee Contest",
+      "wad_index": 1284,
+      "wad_offset_hex": "0x2563000",
+      "size_bytes": 5120
+    },
+    {
+      "park_id": 29,
+      "name": "HopNGrind",
+      "wad_index": 1285,
+      "wad_offset_hex": "0x2564800",
+      "size_bytes": 5120
+    },
+    {
+      "park_id": 30,
+      "name": "Props",
+      "wad_index": 1286,
+      "wad_offset_hex": "0x2566000",
+      "size_bytes": 5120
+    },
+    {
+      "park_id": 31,
+      "name": "Pyramid Grind",
+      "wad_index": 1287,
+      "wad_offset_hex": "0x2567800",
+      "size_bytes": 5120
+    },
+    {
+      "park_id": 32,
+      "name": "NFACSB",
+      "wad_index": 1288,
+      "wad_offset_hex": "0x2569000",
+      "size_bytes": 5120
+    },
+    {
+      "park_id": 33,
+      "name": "Tag Arena",
+      "wad_index": 1289,
+      "wad_offset_hex": "0x256A800",
+      "size_bytes": 5120
+    },
+    {
+      "park_id": 34,
+      "name": "Patch Sooper Jump",
+      "wad_index": 1290,
+      "wad_offset_hex": "0x256C000",
+      "size_bytes": 5120
+    },
+    {
+      "park_id": 35,
+      "name": "Wallride Court",
+      "wad_index": 1291,
+      "wad_offset_hex": "0x256D800",
+      "size_bytes": 5120
+    },
+    {
+      "park_id": 36,
+      "name": "Find the 23",
+      "wad_index": 1292,
+      "wad_offset_hex": "0x256F000",
+      "size_bytes": 5120
+    },
+    {
+      "park_id": 37,
+      "name": "SpiralPark",
+      "wad_index": 1293,
+      "wad_offset_hex": "0x2570800",
+      "size_bytes": 5120
+    },
+    {
+      "park_id": 38,
+      "name": "Chum's Pimpage",
+      "wad_index": 1294,
+      "wad_offset_hex": "0x2572000",
+      "size_bytes": 5120
+    },
+    {
+      "park_id": 39,
+      "name": "High And Low",
+      "wad_index": 1295,
+      "wad_offset_hex": "0x2573800",
+      "size_bytes": 7680
+    },
+    {
+      "park_id": 40,
+      "name": "Moat",
+      "wad_index": 1296,
+      "wad_offset_hex": "0x2575800",
+      "size_bytes": 4864
+    },
+    {
+      "park_id": 41,
+      "name": "Down in the Lab",
+      "wad_index": 1297,
+      "wad_offset_hex": "0x2577000",
+      "size_bytes": 4864
+    },
+    {
+      "park_id": 42,
+      "name": "MetalHdZ Park",
+      "wad_index": 1298,
+      "wad_offset_hex": "0x2578800",
+      "size_bytes": 4864
+    },
+    {
+      "park_id": 43,
+      "name": "Too Much Dujara",
+      "wad_index": 1299,
+      "wad_offset_hex": "0x257A000",
+      "size_bytes": 5120
+    },
+    {
+      "park_id": 44,
+      "name": "Hard Ten",
+      "wad_index": 1300,
+      "wad_offset_hex": "0x257B800",
+      "size_bytes": 5120
+    },
+    {
+      "park_id": 45,
+      "name": "Hall of Pipes",
+      "wad_index": 1301,
+      "wad_offset_hex": "0x257D000",
+      "size_bytes": 3328
+    },
+    {
+      "park_id": 46,
+      "name": "Whoop-de-doo",
+      "wad_index": 1302,
+      "wad_offset_hex": "0x257E000",
+      "size_bytes": 3328
+    },
+    {
+      "park_id": 47,
+      "name": "Coolidge Corner",
+      "wad_index": 1303,
+      "wad_offset_hex": "0x257F000",
+      "size_bytes": 3328
+    },
+    {
+      "park_id": 48,
+      "name": "The Milve Raceway",
+      "wad_index": 1304,
+      "wad_offset_hex": "0x2580000",
+      "size_bytes": 3328
+    },
+    {
+      "park_id": 49,
+      "name": "Quaglietta",
+      "wad_index": 1305,
+      "wad_offset_hex": "0x2581000",
+      "size_bytes": 3328
+    }
+  ]
+}

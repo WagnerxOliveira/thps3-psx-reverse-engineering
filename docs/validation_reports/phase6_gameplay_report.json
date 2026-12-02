@@ -1,0 +1,13 @@
+{
+  "gate": "Phase 6 Gameplay Metadata, Memory Map & Offsets",
+  "skaters_extracted": 18,
+  "tricks_extracted": 175,
+  "specials_extracted": 89,
+  "gaps_extracted": 237,
+  "collectibles_extracted": 110,
+  "premade_parks_extracted": 50,
+  "memory_map_entries": 43,
+  "master_offsets_entries": 353,
+  "pydantic_validation_passed": true,
+  "referential_integrity_passed": true
+}

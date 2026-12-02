@@ -1,0 +1,64 @@
+# ==============================================================================
+# CLEAN-ROOM & SECURITY .gitignore — THPS3 PS1 Reverse Engineering (SLUS-01419)
+# STRICT POLICY: ZERO ROMs, ZERO BIOS, ZERO RAW DISC IMAGES, ZERO CREDENTIALS!
+# ==============================================================================
+
+# Commercial disc images, ROMs, subchannels, BIOS & compressed disc archives
+*.ecm
+*.img
+*.bin
+*.iso
+*.cue
+*.ccd
+*.sub
+*.chd
+*.pbp
+*.mdf
+*.mds
+*.nrg
+*.str
+*.xa
+*.wad
+*.hed
+*.vab
+*.psx
+*.trg
+*.prk
+SCPH*.bin
+scph*.bin
+psxonpsp660.bin
+
+# Allow ONLY specific non-ROM binary/JSON/debugger artifacts if explicitly tracked
+!data/SLUS_014.19.sym
+!data/SLUS_014.19.cht
+
+# Local working / build / heavy raw extraction directories (stored in Firebase / Google Drive Vault!)
+work/
+build/
+extracted/
+tools/.venv/
+tools/bin/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets, credentials & environment variables
+.env
+.env.*
+!.env.example
+serviceAccountKey*.json
+*credentials*.json
+*client_secret*.json
+.firebase/
+.vercel/
+
+# Web build artifacts
+web/node_modules/
+web/.next/
+web/out/
+web/public/media_local/
+web/playwright-report/
+web/test-results/
+*.log
+.DS_Store
+Thumbs.db

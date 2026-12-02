@@ -1,0 +1,20 @@
+{
+  "disc_id": "SLUS-01419",
+  "disc_bytes": 706037472,
+  "disc_sectors": 300186,
+  "wad_assets": 1671,
+  "audio_total": 535,
+  "audio_soundtrack": 12,
+  "audio_ambience": 9,
+  "audio_sfx": 514,
+  "videos_total": 19,
+  "levels_total": 15,
+  "models_3d_total": 35,
+  "skaters_total": 18,
+  "tricks_total": 175,
+  "specials_total": 89,
+  "gaps_total": 237,
+  "collectibles_total": 110,
+  "memory_entries": 43,
+  "master_offsets": 353
+}
