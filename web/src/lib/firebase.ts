@@ -87,10 +87,18 @@ export interface GoogleUpgradeResult {
  * Links the current anonymous UID permanently to a Google Account (`linkWithPopup`),
  * or seamlessly signs into an already-registered Google Account and runs `onMigrateFromPreviousUid`
  * so zero saves are ever lost!
+ *
+ * CRITICAL FOR SAFARI / FIREFOX / MOBILE POPUP BLOCKERS:
+ * Zero `await` calls occur before `linkWithPopup` / `signInWithPopup` so `window.open()` executes
+ * synchronously inside the browser's transient user-activation gesture!
  */
-export async function upgradeOrSignInWithGoogle(callbacks?: {
-  onBeforeSwitch?: (currentUser: User | null) => Promise<void>;
-  onMigrateFromPreviousUid?: (targetUser: User, previousUid: string) => Promise<void>;
+export async function upgradeOrSignInWithGoogle<TSnapshot = unknown>(callbacks?: {
+  captureSnapshot?: (previousUser: User | null) => Promise<TSnapshot>;
+  onMigrateFromPreviousUid?: (
+    targetUser: User,
+    previousUid: string,
+    snapshot: TSnapshot | undefined
+  ) => Promise<void>;
 }): Promise<GoogleUpgradeResult> {
   const { auth: a } = getFirebaseClients();
   if (!a) {
@@ -103,9 +111,10 @@ export async function upgradeOrSignInWithGoogle(callbacks?: {
   const current = a.currentUser;
   const previousUid = current?.uid ?? null;
 
-  if (callbacks?.onBeforeSwitch) {
-    await callbacks.onBeforeSwitch(current);
-  }
+  // Kick off local/cloud snapshot capture in parallel WITHOUT awaiting so `linkWithPopup` keeps transient user activation!
+  const earlySnapshotPromise: Promise<TSnapshot | undefined> = callbacks?.captureSnapshot
+    ? callbacks.captureSnapshot(current).catch(() => undefined)
+    : Promise.resolve(undefined);
 
   if (current && current.isAnonymous) {
     try {
@@ -123,16 +132,40 @@ export async function upgradeOrSignInWithGoogle(callbacks?: {
         code === "auth/account-exists-with-different-credential"
       ) {
         const pendingCred = GoogleAuthProvider.credentialFromError(err as never);
-        const signedIn = pendingCred
-          ? await signInWithCredential(a, pendingCred)
-          : await signInWithPopup(a, provider);
+        if (pendingCred) {
+          // `a.currentUser` is STILL the anonymous user (`previousUid`), and `signInWithCredential` uses token XHR (no popup)!
+          const freshSnapshot = callbacks?.captureSnapshot
+            ? await callbacks.captureSnapshot(a.currentUser).catch(() => earlySnapshotPromise)
+            : await earlySnapshotPromise;
 
-        if (previousUid && previousUid !== signedIn.user.uid && callbacks?.onMigrateFromPreviousUid) {
-          await callbacks.onMigrateFromPreviousUid(signedIn.user, previousUid);
+          const signedIn = await signInWithCredential(a, pendingCred);
+          if (
+            previousUid &&
+            previousUid !== signedIn.user.uid &&
+            callbacks?.onMigrateFromPreviousUid
+          ) {
+            await callbacks.onMigrateFromPreviousUid(signedIn.user, previousUid, freshSnapshot);
+          }
+
+          return {
+            user: signedIn.user,
+            mode: "merged_existing_google",
+            previousUid,
+          };
+        }
+
+        const fallbackSignedIn = await signInWithPopup(a, provider);
+        const earlySnap = await earlySnapshotPromise;
+        if (
+          previousUid &&
+          previousUid !== fallbackSignedIn.user.uid &&
+          callbacks?.onMigrateFromPreviousUid
+        ) {
+          await callbacks.onMigrateFromPreviousUid(fallbackSignedIn.user, previousUid, earlySnap);
         }
 
         return {
-          user: signedIn.user,
+          user: fallbackSignedIn.user,
           mode: "merged_existing_google",
           previousUid,
         };

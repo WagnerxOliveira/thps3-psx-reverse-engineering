@@ -30,6 +30,7 @@ import {
 } from "lucide-react";
 import {
   isFirebaseConfigured,
+  ensureSilentAnonymousAuth,
   upgradeOrSignInWithGoogle,
   signOutUser,
   subscribeAuth,
@@ -41,6 +42,7 @@ import {
   listUnifiedSaveVault,
   captureSavesSnapshotForMigration,
   mergeSnapshotIntoAccount,
+  syncUnsyncedLocalSavesToUser,
   triggerSaveFileDownload,
   importSaveFileToVault,
   inspectPsxMemoryCard,
@@ -77,6 +79,7 @@ interface EmulatorCoreHandle {
     saveSaveFiles?: () => void;
     loadSaveFiles?: () => void;
     getFrameNum?: () => number;
+    screenshot?: () => Promise<Uint8Array>;
   };
 }
 
@@ -93,31 +96,116 @@ declare global {
     EJS_CacheLimit?: number;
     EJS_VirtualGamepadSettings?: unknown;
     EJS_emulator?: EmulatorCoreHandle;
+    EJS_ready?: () => void;
     EJS_onGameStart?: () => void;
     EJS_onSaveSave?: (payload?: { save?: Uint8Array }) => void;
   }
 }
 
-function captureCanvasThumbnailDataUrl(stageEl: HTMLElement | null): string | undefined {
+const DEFAULT_PCSX_SRM_FS_PATH = "/data/saves/PCSX-ReARMed/SLUS-01419.srm";
+const AUTO_SNAPSHOT_STORAGE_KEY = "thps3_auto_snapshot_v1";
+const AUTO_SNAPSHOT_INTERVAL_MS = 90_000;
+
+/**
+ * Captures a real non-black 160x120 JPEG thumbnail from `pcsx_rearmed`.
+ * Uses `gameManager.screenshot()` (bounded with a 450ms timeout) because Emscripten's WebGL2 `<canvas>`
+ * defaults to `preserveDrawingBuffer: false` and reads as solid black outside `requestAnimationFrame`.
+ */
+async function captureEmulatorThumbnailDataUrl(
+  stageEl: HTMLElement | null
+): Promise<string | undefined> {
+  const thumbW = 160;
+  const thumbH = 120;
+
+  try {
+    const gm = window.EJS_emulator?.gameManager;
+    if (
+      typeof document !== "undefined" &&
+      document.visibilityState === "visible" &&
+      gm &&
+      typeof gm.screenshot === "function"
+    ) {
+      const pngBytes = await Promise.race([
+        gm.screenshot(),
+        new Promise<null>((resolve) => setTimeout(() => resolve(null), 450)),
+      ]);
+      if (pngBytes && pngBytes.byteLength > 64) {
+        const copy = new ArrayBuffer(pngBytes.byteLength);
+        new Uint8Array(copy).set(pngBytes);
+        const bmp = await createImageBitmap(new Blob([copy], { type: "image/png" }));
+        try {
+          const offscreen = document.createElement("canvas");
+          offscreen.width = thumbW;
+          offscreen.height = thumbH;
+          const ctx = offscreen.getContext("2d");
+          if (ctx) {
+            ctx.drawImage(bmp, 0, 0, thumbW, thumbH);
+            const url = offscreen.toDataURL("image/jpeg", 0.72);
+            if (url.length <= 140000) return url;
+          }
+        } finally {
+          if (typeof bmp.close === "function") bmp.close();
+        }
+      }
+    }
+  } catch {
+    // Fallback to direct canvas sample below
+  }
+
   try {
     const srcCanvas =
       window.EJS_emulator?.canvas ||
       (stageEl?.querySelector("canvas") as HTMLCanvasElement | null);
     if (!srcCanvas || srcCanvas.width === 0 || srcCanvas.height === 0) return undefined;
 
-    const thumbW = 160;
-    const thumbH = 120;
     const offscreen = document.createElement("canvas");
     offscreen.width = thumbW;
     offscreen.height = thumbH;
     const ctx = offscreen.getContext("2d");
     if (!ctx) return undefined;
     ctx.drawImage(srcCanvas, 0, 0, thumbW, thumbH);
+
+    const pixels = ctx.getImageData(0, 0, thumbW, thumbH).data;
+    let hasVisiblePixels = false;
+    for (let i = 0; i < pixels.length; i += 16) {
+      if (pixels[i] > 8 || pixels[i + 1] > 8 || pixels[i + 2] > 8) {
+        hasVisiblePixels = true;
+        break;
+      }
+    }
+    if (!hasVisiblePixels) return undefined;
+
     const url = offscreen.toDataURL("image/jpeg", 0.65);
     return url.length <= 140000 ? url : undefined;
   } catch {
     return undefined;
   }
+}
+
+function writeSrmToEmscriptenFs(fs: EmscriptenFS, savePath: string, srmBytes: Uint8Array): void {
+  const parts = savePath.split("/");
+  let current = "";
+  for (let i = 0; i < parts.length - 1; i++) {
+    if (!parts[i]) continue;
+    current += "/" + parts[i];
+    if (!fs.analyzePath(current).exists) {
+      try {
+        fs.mkdir(current);
+      } catch {
+        // ignore existing dir
+      }
+    }
+  }
+
+  if (fs.analyzePath(savePath).exists) {
+    try {
+      fs.unlink(savePath);
+    } catch {
+      // ignore
+    }
+  }
+
+  fs.writeFile(savePath, srmBytes);
 }
 
 function injectSrmBytesIntoEmulator(srmBytes: Uint8Array): boolean {
@@ -126,29 +214,7 @@ function injectSrmBytesIntoEmulator(srmBytes: Uint8Array): boolean {
   const savePath = gm.getSaveFilePath();
   if (!savePath) return false;
 
-  const parts = savePath.split("/");
-  let current = "";
-  for (let i = 0; i < parts.length - 1; i++) {
-    if (!parts[i]) continue;
-    current += "/" + parts[i];
-    if (!gm.FS.analyzePath(current).exists) {
-      try {
-        gm.FS.mkdir(current);
-      } catch {
-        // ignore existing dir
-      }
-    }
-  }
-
-  if (gm.FS.analyzePath(savePath).exists) {
-    try {
-      gm.FS.unlink(savePath);
-    } catch {
-      // ignore
-    }
-  }
-
-  gm.FS.writeFile(savePath, srmBytes);
+  writeSrmToEmscriptenFs(gm.FS, savePath, srmBytes);
   if (typeof gm.loadSaveFiles === "function") {
     gm.loadSaveFiles();
   }
@@ -172,10 +238,14 @@ export default function PsxEmulatorHero() {
   const romAbortRef = useRef<AbortController | null>(null);
 
   const userRef = useRef<User | null>(null);
+  const busyActionRef = useRef<string | null>(null);
   const isCoreRunningRef = useRef<boolean>(false);
   const srmBootSyncDoneRef = useRef<boolean>(false);
   const lastSyncedSrmShaRef = useRef<string | null>(null);
   const srmSyncInFlightRef = useRef<boolean>(false);
+  const autoSnapshotEnabledRef = useRef<boolean>(true);
+  const autoSnapInFlightRef = useRef<boolean>(false);
+  const lastAutoSnapFrameRef = useRef<number | null>(null);
 
   const [user, setUser] = useState<User | null>(null);
   const [romName, setRomName] = useState<string>("");
@@ -190,6 +260,36 @@ export default function PsxEmulatorHero() {
   const [hudUltraFaint, setHudUltraFaint] = useState<boolean>(false);
   const [toast, setToast] = useState<{ text: string; kind: "ok" | "info" | "warn" } | null>(null);
   const [busyAction, setBusyAction] = useState<string | null>(null);
+  const [autoSnapshotEnabled, setAutoSnapshotEnabled] = useState<boolean>(() => {
+    if (typeof window === "undefined") return true;
+    try {
+      return window.localStorage.getItem(AUTO_SNAPSHOT_STORAGE_KEY) !== "0";
+    } catch {
+      return true;
+    }
+  });
+
+  const setBusy = useCallback((next: string | null) => {
+    busyActionRef.current = next;
+    setBusyAction(next);
+  }, []);
+
+  useEffect(() => {
+    autoSnapshotEnabledRef.current = autoSnapshotEnabled;
+  }, [autoSnapshotEnabled]);
+
+  const handleToggleAutoSnapshot = useCallback(() => {
+    setAutoSnapshotEnabled((prev) => {
+      const next = !prev;
+      autoSnapshotEnabledRef.current = next;
+      try {
+        window.localStorage.setItem(AUTO_SNAPSHOT_STORAGE_KEY, next ? "1" : "0");
+      } catch {
+        // ignore
+      }
+      return next;
+    });
+  }, []);
 
   // One-Click GitHub ROM Streamer & Local Cache State
   const [cacheProbe, setCacheProbe] = useState<LocalCacheProbe>({
@@ -351,6 +451,10 @@ export default function PsxEmulatorHero() {
           return false;
         }
 
+        const thumb = opts?.forceFlush
+          ? undefined
+          : await captureEmulatorThumbnailDataUrl(stageRef.current);
+
         const res = await saveEmulatorState(
           "slot_srm_card1",
           finalBytes,
@@ -358,7 +462,7 @@ export default function PsxEmulatorHero() {
           "Memory Card Slot 1 (.srm)",
           {
             kind: "srm",
-            thumbnailUrl: captureCanvasThumbnailDataUrl(stageRef.current),
+            thumbnailUrl: thumb,
           }
         );
 
@@ -386,39 +490,94 @@ export default function PsxEmulatorHero() {
     [refreshSaveVault, showToast]
   );
 
-  // Automatic 5-second non-intrusive `.srm` Memory Card watcher + visibilitychange / pagehide flush!
+  /**
+   * Captures `slot_auto` ("Auto Snapshot" periódico opcional / ao ocultar ou fechar a aba).
+   */
+  const captureAutoSnapshot = useCallback(
+    async (opts?: { urgent?: boolean }) => {
+      if (!autoSnapshotEnabledRef.current) return false;
+      if (!isCoreRunningRef.current || busyActionRef.current || autoSnapInFlightRef.current) {
+        return false;
+      }
+      const gm = window.EJS_emulator?.gameManager;
+      if (!gm || typeof gm.getState !== "function") return false;
+      const frameNum = typeof gm.getFrameNum === "function" ? gm.getFrameNum() : 100;
+      if (frameNum < 60) return false;
+      if (!opts?.urgent && lastAutoSnapFrameRef.current === frameNum) return false;
+
+      autoSnapInFlightRef.current = true;
+      try {
+        const raw = await gm.getState();
+        const stateBytes = raw instanceof Uint8Array ? raw : new Uint8Array(raw);
+        const thumb = opts?.urgent
+          ? undefined
+          : await captureEmulatorThumbnailDataUrl(stageRef.current);
+
+        await saveEmulatorState("slot_auto", stateBytes, userRef.current, "Auto Snapshot", {
+          kind: "state",
+          thumbnailUrl: thumb,
+        });
+        lastAutoSnapFrameRef.current = frameNum;
+        void refreshSaveVault();
+        return true;
+      } catch (err) {
+        console.warn("Auto-snapshot (slot_auto) ignorado:", err);
+        return false;
+      } finally {
+        autoSnapInFlightRef.current = false;
+      }
+    },
+    [refreshSaveVault]
+  );
+
+  // Automatic 5-second non-intrusive `.srm` Memory Card watcher + periodic/close `slot_auto` snapshot!
   useEffect(() => {
     if (!isCoreRunning) return;
 
-    const interval = setInterval(() => {
+    const srmInterval = setInterval(() => {
       void checkAndSyncMemoryCard({ silent: true });
     }, 5000);
+
+    const autoSnapInterval = autoSnapshotEnabled
+      ? setInterval(() => {
+          void captureAutoSnapshot({ urgent: false });
+        }, AUTO_SNAPSHOT_INTERVAL_MS)
+      : null;
 
     const onVisibilityChange = () => {
       if (document.visibilityState === "hidden") {
         void checkAndSyncMemoryCard({ forceFlush: true, silent: true });
+        void captureAutoSnapshot({ urgent: true });
       }
     };
     const onPageHide = () => {
       void checkAndSyncMemoryCard({ forceFlush: true, silent: true });
+      void captureAutoSnapshot({ urgent: true });
     };
 
     document.addEventListener("visibilitychange", onVisibilityChange);
     window.addEventListener("pagehide", onPageHide);
 
     return () => {
-      clearInterval(interval);
+      clearInterval(srmInterval);
+      if (autoSnapInterval) clearInterval(autoSnapInterval);
       document.removeEventListener("visibilitychange", onVisibilityChange);
       window.removeEventListener("pagehide", onPageHide);
     };
-  }, [isCoreRunning, checkAndSyncMemoryCard]);
+  }, [isCoreRunning, autoSnapshotEnabled, checkAndSyncMemoryCard, captureAutoSnapshot]);
 
   /**
    * Auto-restores the newest verified `.srm` Memory Card into Slot 1 as soon as `pcsx_rearmed` starts!
+   * Awaits silent Firebase Auth readiness on cold boots so cloud `.srm` saves are never missed!
    */
   const restoreMemoryCardOnBoot = useCallback(async () => {
     try {
-      const loaded = await loadEmulatorState("slot_srm_card1", userRef.current);
+      const activeUser =
+        userRef.current || (isFirebaseConfigured ? await ensureSilentAnonymousAuth() : null);
+      if (activeUser && !userRef.current) {
+        userRef.current = activeUser;
+      }
+      const loaded = await loadEmulatorState("slot_srm_card1", activeUser);
       if (loaded && loaded.bytes.byteLength >= 8192) {
         const injected = injectSrmBytesIntoEmulator(loaded.bytes);
         if (injected) {
@@ -455,6 +614,14 @@ export default function PsxEmulatorHero() {
       isCoreRunningRef.current = false;
       srmBootSyncDoneRef.current = false;
       lastSyncedSrmShaRef.current = null;
+      lastAutoSnapFrameRef.current = null;
+
+      // Pre-fetch newest Memory Card (.srm) in parallel so `saveDatabaseLoaded` can stage it before frame 0!
+      const prefetchedSrmPromise = (async () => {
+        const activeUser =
+          userRef.current || (isFirebaseConfigured ? await ensureSilentAnonymousAuth() : null);
+        return loadEmulatorState("slot_srm_card1", activeUser).catch(() => null);
+      })();
 
       setTimeout(() => {
         const mount = emuMountRef.current;
@@ -485,6 +652,23 @@ export default function PsxEmulatorHero() {
           delete window.EJS_biosUrl;
         }
 
+        window.EJS_ready = () => {
+          window.EJS_emulator?.on?.("saveDatabaseLoaded", (fsArg: unknown) => {
+            const fs = (fsArg as EmscriptenFS | undefined) || window.EJS_emulator?.gameManager?.FS;
+            if (!fs) return;
+            void prefetchedSrmPromise.then((preloaded) => {
+              if (preloaded && preloaded.bytes.byteLength >= 8192 && !isCoreRunningRef.current) {
+                try {
+                  writeSrmToEmscriptenFs(fs, DEFAULT_PCSX_SRM_FS_PATH, preloaded.bytes);
+                  lastSyncedSrmShaRef.current = preloaded.sha256;
+                } catch {
+                  // `restoreMemoryCardOnBoot` will inject via `getSaveFilePath()` once started
+                }
+              }
+            });
+          });
+        };
+
         window.EJS_onGameStart = () => {
           isCoreRunningRef.current = true;
           setIsCoreRunning(true);
@@ -493,17 +677,20 @@ export default function PsxEmulatorHero() {
 
         window.EJS_onSaveSave = (payload) => {
           if (payload?.save && payload.save.byteLength >= 8192) {
-            void saveEmulatorState(
-              "slot_srm_card1",
-              new Uint8Array(payload.save),
-              userRef.current,
-              "Memory Card Slot 1 (.srm)",
-              { kind: "srm", thumbnailUrl: captureCanvasThumbnailDataUrl(stageRef.current) }
-            ).then((res) => {
+            const rawSave = new Uint8Array(payload.save);
+            void (async () => {
+              const thumb = await captureEmulatorThumbnailDataUrl(stageRef.current);
+              const res = await saveEmulatorState(
+                "slot_srm_card1",
+                rawSave,
+                userRef.current,
+                "Memory Card Slot 1 (.srm)",
+                { kind: "srm", thumbnailUrl: thumb }
+              );
               lastSyncedSrmShaRef.current = res.sha256;
               setSrmSafeBadge("Memory Card salvo ✓");
               void refreshSaveVault();
-            });
+            })();
           } else {
             void checkAndSyncMemoryCard({ forceFlush: true });
           }
@@ -539,8 +726,8 @@ export default function PsxEmulatorHero() {
    * ONE-CLICK PLAY DIRECT FROM GITHUB CDN (with OPFS/IndexedDB instant <1s 2nd boot!)
    */
   const handlePlayFromGithub = async () => {
-    if (busyAction === "github_rom") return;
-    setBusyAction("github_rom");
+    if (busyActionRef.current === "github_rom") return;
+    setBusy("github_rom");
     setRomError(null);
     setRomDownloadPaused(false);
 
@@ -585,7 +772,7 @@ export default function PsxEmulatorHero() {
       }
     } finally {
       romAbortRef.current = null;
-      setBusyAction(null);
+      setBusy(null);
     }
   };
 
@@ -609,25 +796,27 @@ export default function PsxEmulatorHero() {
   };
 
   // Permanent Google Account Upgrade (`linkWithPopup` + zero-loss merge on `credential-already-in-use`)
+  // Invokes `upgradeOrSignInWithGoogle` synchronously before any `await` so Safari/Firefox never block the popup!
   const handleGoogleAccountUpgrade = async () => {
     if (!isFirebaseConfigured) {
       showToast("Modo offline: saves ativos em IndexedDB local.", "info");
       return;
     }
-    setBusyAction("auth");
+    if (busyActionRef.current) return;
+    setBusy("auth");
     try {
-      let snapshot = await captureSavesSnapshotForMigration();
       const result = await upgradeOrSignInWithGoogle({
-        onBeforeSwitch: async () => {
-          snapshot = await captureSavesSnapshotForMigration();
-        },
-        onMigrateFromPreviousUid: async (targetUser) => {
-          await mergeSnapshotIntoAccount(snapshot, targetUser);
+        captureSnapshot: (prevUser) => captureSavesSnapshotForMigration(prevUser),
+        onMigrateFromPreviousUid: async (targetUser, _prevUid, snap) => {
+          await mergeSnapshotIntoAccount(snap, targetUser);
         },
       });
 
       if (result.user) {
-        void refreshSaveVault(result.user);
+        if (result.mode === "linked_anonymous" || result.mode === "direct_signin") {
+          await syncUnsyncedLocalSavesToUser(result.user).catch(() => 0);
+        }
+        await refreshSaveVault(result.user);
         if (result.mode === "linked_anonymous") {
           showToast(`Conta vinculada permanente: ${result.user.email} ✓`, "ok");
         } else if (result.mode === "merged_existing_google") {
@@ -639,7 +828,7 @@ export default function PsxEmulatorHero() {
     } catch {
       showToast("Vínculo com Conta Google cancelado.", "warn");
     } finally {
-      setBusyAction(null);
+      setBusy(null);
     }
   };
 
@@ -744,6 +933,7 @@ export default function PsxEmulatorHero() {
    * Strictly refuses to write placeholder JSON if the WASM core has not booted!
    */
   const handleSaveToSlot = async (slotId: string, label: string) => {
+    if (busyActionRef.current) return;
     const gm = window.EJS_emulator?.gameManager;
     const coreStarted = Boolean(isCoreRunningRef.current || window.EJS_emulator?.started);
     if (!coreStarted || !gm || typeof gm.getState !== "function") {
@@ -751,18 +941,18 @@ export default function PsxEmulatorHero() {
       return;
     }
 
-    setBusyAction(`save:${slotId}`);
+    setBusy(`save:${slotId}`);
     try {
       const raw = await gm.getState();
       const stateBytes = raw instanceof Uint8Array ? raw : new Uint8Array(raw);
-      const thumb = captureCanvasThumbnailDataUrl(stageRef.current);
+      const thumb = await captureEmulatorThumbnailDataUrl(stageRef.current);
 
       const res = await saveEmulatorState(slotId, stateBytes, userRef.current, label, {
         kind: "state",
         thumbnailUrl: thumb,
       });
 
-      // Also Opportunistically sync Memory Card (.srm) at the same time
+      // Also opportunistically sync Memory Card (.srm) at the same time
       void checkAndSyncMemoryCard({ silent: true });
       await refreshSaveVault();
 
@@ -777,7 +967,7 @@ export default function PsxEmulatorHero() {
       const msg = err instanceof Error ? err.message : "Erro ao salvar estado";
       showToast(msg, "warn");
     } finally {
-      setBusyAction(null);
+      setBusy(null);
     }
   };
 
@@ -785,7 +975,8 @@ export default function PsxEmulatorHero() {
    * Loads a verified binary `.state` or `.srm` from Cloud Firestore / Local IndexedDB.
    */
   const handleLoadFromSlot = async (slotId: string) => {
-    setBusyAction(`load:${slotId}`);
+    if (busyActionRef.current) return;
+    setBusy(`load:${slotId}`);
     try {
       const loaded = await loadEmulatorState(slotId, userRef.current);
       if (!loaded) {
@@ -833,12 +1024,13 @@ export default function PsxEmulatorHero() {
       console.error(err);
       showToast("Erro ao restaurar save", "warn");
     } finally {
-      setBusyAction(null);
+      setBusy(null);
     }
   };
 
   const handleExportSlotFile = async (slotId: string, kind: SaveKind) => {
-    setBusyAction(`export:${slotId}`);
+    if (busyActionRef.current) return;
+    setBusy(`export:${slotId}`);
     try {
       // If exporting live Memory Card while playing, flush from emulator first
       if (kind === "srm" && isCoreRunningRef.current) {
@@ -852,12 +1044,13 @@ export default function PsxEmulatorHero() {
       triggerSaveFileDownload(loaded.bytes, slotId, loaded.kind);
       showToast(`Arquivo .${loaded.kind} exportado com sucesso ✓`, "ok");
     } finally {
-      setBusyAction(null);
+      setBusy(null);
     }
   };
 
   const handleImportFileSelected = async (file: File) => {
-    setBusyAction("import");
+    if (busyActionRef.current) return;
+    setBusy("import");
     try {
       const imported = await importSaveFileToVault(file, importTargetSlot, userRef.current);
       if (imported.kind === "srm" && isCoreRunningRef.current) {
@@ -881,7 +1074,7 @@ export default function PsxEmulatorHero() {
       const msg = err instanceof Error ? err.message : "Arquivo de save inválido.";
       showToast(msg, "warn");
     } finally {
-      setBusyAction(null);
+      setBusy(null);
     }
   };
 
@@ -893,15 +1086,18 @@ export default function PsxEmulatorHero() {
       : 0;
 
   return (
-    <section id="play" className="relative pt-4 pb-10">
+    <section
+      id="play"
+      className="relative pt-4 pb-10 [@media(max-height:500px)]:pt-1.5 [@media(max-height:500px)]:pb-3"
+    >
       {/* Compact Header Strip */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 mb-4 flex flex-wrap items-center justify-between gap-3">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 mb-4 [@media(max-height:500px)]:mb-1.5 flex flex-wrap items-center justify-between gap-3 [@media(max-height:500px)]:gap-2">
         <div>
-          <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-300 text-xs font-mono tracking-wider mb-2">
+          <div className="inline-flex [@media(max-height:500px)]:hidden items-center gap-2 px-2.5 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-300 text-xs font-mono tracking-wider mb-2">
             <span className="w-2 h-2 rounded-full bg-cyan-400 animate-pulse" />
             SLUS-01419 • PSX / SHABA GAMES ENGINE • WEB EMULATOR + RE LAB
           </div>
-          <h1 className="text-2xl sm:text-4xl font-bold tracking-tight text-white">
+          <h1 className="text-2xl sm:text-4xl [@media(max-height:500px)]:text-lg font-bold tracking-tight text-white">
             Tony Hawk&apos;s Pro Skater 3{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-amber-400">
               PS1 Reverse Engineering
@@ -914,7 +1110,7 @@ export default function PsxEmulatorHero() {
           {user && !user.isAnonymous ? (
             <div
               data-testid="auth-status-google"
-              className="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-xs font-mono text-emerald-300"
+              className="flex items-center gap-2 px-3 py-1.5 [@media(max-height:500px)]:py-1 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-xs font-mono text-emerald-300"
             >
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
               <span className="max-w-[180px] truncate">{user.email || "Conta Google"}</span>
@@ -932,7 +1128,7 @@ export default function PsxEmulatorHero() {
               {user?.isAnonymous && (
                 <span
                   data-testid="auth-status-anonymous"
-                  className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-cyan-500/10 border border-cyan-500/25 text-[11px] font-mono text-cyan-300"
+                  className="inline-flex items-center gap-1.5 px-2.5 py-1.5 [@media(max-height:500px)]:py-1 rounded-lg bg-cyan-500/10 border border-cyan-500/25 text-[11px] font-mono text-cyan-300"
                 >
                   <Cloud className="w-3.5 h-3.5 text-cyan-400" />
                   Backup Nuvem Auto Ativo
@@ -943,7 +1139,7 @@ export default function PsxEmulatorHero() {
                 data-testid="btn-upgrade-google"
                 onClick={handleGoogleAccountUpgrade}
                 disabled={busyAction === "auth"}
-                className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 border border-white/15 text-xs font-mono text-slate-200 transition cursor-pointer"
+                className="inline-flex items-center gap-2 px-3 py-1.5 [@media(max-height:500px)]:py-1 rounded-lg bg-white/5 hover:bg-white/10 border border-white/15 text-xs font-mono text-slate-200 transition cursor-pointer"
               >
                 <LogIn className="w-3.5 h-3.5 text-amber-400" />
                 <span>
@@ -973,9 +1169,9 @@ export default function PsxEmulatorHero() {
               ? "relative w-full h-full rounded-none border-none"
               : isPlaying
               ? isLandscape
-                ? "relative sm:rounded-2xl aspect-[16/9] max-h-[82dvh] w-full"
+                ? "relative sm:rounded-2xl aspect-[16/9] max-h-[82dvh] [@media(max-height:500px)]:max-h-[calc(100dvh-94px)] w-full"
                 : "relative sm:rounded-2xl aspect-[4/3] sm:aspect-[16/9] min-h-[340px] sm:min-h-[480px] w-full"
-              : "relative sm:rounded-2xl min-h-[390px] sm:min-h-[480px] w-full",
+              : "relative sm:rounded-2xl min-h-[390px] sm:min-h-[480px] [@media(max-height:500px)]:min-h-[268px] w-full",
             isScreenLocked ? "touch-none select-none" : "",
           ].join(" ")}
           style={{
@@ -1225,6 +1421,7 @@ export default function PsxEmulatorHero() {
                 {SAVE_SLOTS_CATALOG.map((def) => {
                   const meta = slotMap.get(def.slotId);
                   const isSrm = def.kind === "srm";
+                  const isAutoSlot = def.slotId === "slot_auto";
                   return (
                     <div
                       key={def.slotId}
@@ -1233,13 +1430,28 @@ export default function PsxEmulatorHero() {
                     >
                       <div className="flex items-start justify-between gap-2">
                         <div className="min-w-0">
-                          <div className="font-mono text-xs font-semibold text-white truncate">
-                            {def.defaultLabel}
+                          <div className="font-mono text-xs font-semibold text-white truncate flex items-center gap-2">
+                            <span className="truncate">{def.defaultLabel}</span>
+                            {isAutoSlot && (
+                              <button
+                                type="button"
+                                data-testid="btn-toggle-autosnapshot"
+                                onClick={handleToggleAutoSnapshot}
+                                className={[
+                                  "px-1.5 py-0.5 rounded text-[9px] font-mono border cursor-pointer shrink-0",
+                                  autoSnapshotEnabled
+                                    ? "bg-emerald-500/15 border-emerald-400/35 text-emerald-300"
+                                    : "bg-white/5 border-white/15 text-slate-400",
+                                ].join(" ")}
+                              >
+                                {autoSnapshotEnabled ? "AUTO ON" : "AUTO OFF"}
+                              </button>
+                            )}
                           </div>
                           {meta ? (
                             <div className="text-[10px] font-mono text-slate-400 space-y-0.5 mt-0.5">
                               <div>
-                                {new Date(meta.updatedAtIso).toLocaleString()} •{" "}
+                                {new Date(meta.updatedAtIso).toLocaleString("pt-BR")} •{" "}
                                 {Math.max(1, Math.round(meta.sizeBytes / 1024))} KB
                                 {meta.compressedSizeBytes
                                   ? ` (${Math.max(1, Math.round(meta.compressedSizeBytes / 1024))} KB Gzip)`
@@ -1256,6 +1468,8 @@ export default function PsxEmulatorHero() {
                             <div className="text-[10px] font-mono text-slate-500 mt-0.5">
                               {isSrm
                                 ? "Sincroniza automaticamente ao salvar Carreira no menu do jogo"
+                                : isAutoSlot
+                                ? "Snapshot automático a cada 90s e ao ocultar/fechar a aba"
                                 : "Slot vazio"}
                             </div>
                           )}
@@ -1264,6 +1478,7 @@ export default function PsxEmulatorHero() {
                         {meta?.thumbnailUrl && (
                           // eslint-disable-next-line @next/next/no-img-element
                           <img
+                            data-testid={`vault-thumb-${def.slotId}`}
                             src={meta.thumbnailUrl}
                             alt={def.defaultLabel}
                             className="w-16 h-12 rounded object-cover border border-white/15 shrink-0"
@@ -1350,8 +1565,8 @@ export default function PsxEmulatorHero() {
 
           {/* Pre-Launch Hero Overlay */}
           {!isPlaying && (
-            <div className="relative min-h-[390px] sm:min-h-[480px] w-full h-full flex flex-col items-center justify-center px-4 sm:px-6 pt-16 pb-8 text-center bg-[radial-gradient(ellipse_at_top,_rgba(0,229,255,0.16),_rgba(7,9,15,0.97)_68%)]">
-              <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-cyan-500/10 border border-cyan-400/30 flex items-center justify-center mb-3.5 shadow-[0_0_30px_rgba(0,229,255,0.22)]">
+            <div className="relative min-h-[390px] sm:min-h-[480px] [@media(max-height:500px)]:min-h-[268px] w-full h-full flex flex-col items-center justify-center px-4 sm:px-6 pt-16 pb-8 [@media(max-height:500px)]:pt-12 [@media(max-height:500px)]:pb-3 text-center bg-[radial-gradient(ellipse_at_top,_rgba(0,229,255,0.16),_rgba(7,9,15,0.97)_68%)]">
+              <div className="w-14 h-14 sm:w-16 sm:h-16 [@media(max-height:500px)]:hidden rounded-2xl bg-cyan-500/10 border border-cyan-400/30 flex items-center justify-center mb-3.5 shadow-[0_0_30px_rgba(0,229,255,0.22)]">
                 <Gamepad2 className="w-7 h-7 sm:w-8 sm:h-8 text-cyan-400" />
               </div>
 
@@ -1359,17 +1574,17 @@ export default function PsxEmulatorHero() {
               {cacheProbe.cached && (
                 <div
                   data-testid="badge-rom-cache"
-                  className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/40 text-emerald-300 text-[11px] font-mono mb-3"
+                  className="inline-flex items-center gap-1.5 px-3 py-1 [@media(max-height:500px)]:py-0.5 rounded-full bg-emerald-500/15 border border-emerald-400/40 text-emerald-300 text-[11px] font-mono mb-3 [@media(max-height:500px)]:mb-1.5"
                 >
                   <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
                   Cache Local Pronto ({cacheProbe.storageBackend?.toUpperCase()}) • Boot Instantâneo
                 </div>
               )}
 
-              <h2 className="text-xl sm:text-2xl font-bold text-white mb-2">
+              <h2 className="text-xl sm:text-2xl [@media(max-height:500px)]:text-base font-bold text-white mb-2 [@media(max-height:500px)]:mb-1">
                 Jogue Tony Hawk&apos;s Pro Skater 3 (PS1) em 1 Clique
               </h2>
-              <p className="text-xs sm:text-sm text-slate-300 max-w-xl mb-5 leading-relaxed">
+              <p className="text-xs sm:text-sm [@media(max-height:500px)]:text-[11px] text-slate-300 max-w-xl mb-5 [@media(max-height:500px)]:mb-2.5 leading-relaxed [@media(max-height:500px)]:leading-snug">
                 Streaming paralelo verificado por <code className="text-cyan-300">SHA-256</code> direto do GitHub com{" "}
                 <strong className="text-white">cache persistente OPFS</strong>,{" "}
                 <strong className="text-emerald-300">Memory Card (.srm) automático</strong> e{" "}
@@ -1380,9 +1595,9 @@ export default function PsxEmulatorHero() {
               {romProgress ? (
                 <div
                   data-testid="rom-download-progress"
-                  className="w-full max-w-lg rounded-2xl bg-[#0b1220]/90 border border-cyan-400/35 p-4 mb-5 text-left shadow-[0_0_30px_rgba(0,229,255,0.15)]"
+                  className="w-full max-w-lg rounded-2xl bg-[#0b1220]/90 border border-cyan-400/35 p-4 [@media(max-height:500px)]:p-2.5 mb-5 [@media(max-height:500px)]:mb-2 text-left shadow-[0_0_30px_rgba(0,229,255,0.15)]"
                 >
-                  <div className="flex items-center justify-between gap-2 text-xs font-mono mb-2">
+                  <div className="flex items-center justify-between gap-2 text-xs font-mono mb-2 [@media(max-height:500px)]:mb-1">
                     <span className="text-cyan-300 font-semibold truncate">
                       {romProgress.statusText}
                     </span>
@@ -1391,7 +1606,7 @@ export default function PsxEmulatorHero() {
                     </span>
                   </div>
 
-                  <div className="w-full h-2.5 rounded-full bg-white/10 overflow-hidden mb-2.5">
+                  <div className="w-full h-2.5 rounded-full bg-white/10 overflow-hidden mb-2.5 [@media(max-height:500px)]:mb-1.5">
                     <div
                       className="h-full bg-gradient-to-r from-cyan-400 via-sky-400 to-emerald-400 transition-all duration-150"
                       style={{ width: `${Math.max(2, Math.min(100, romProgress.percent))}%` }}
@@ -1412,7 +1627,7 @@ export default function PsxEmulatorHero() {
                     </span>
                   </div>
 
-                  <div className="mt-3 flex justify-end">
+                  <div className="mt-3 [@media(max-height:500px)]:mt-1.5 flex justify-end">
                     <button
                       type="button"
                       data-testid="btn-cancel-rom-download"
@@ -1426,13 +1641,13 @@ export default function PsxEmulatorHero() {
                 </div>
               ) : (
                 /* Primary 1-Click Play CTA + Secondary Mod Loader */
-                <div className="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-3 mb-5 w-full max-w-xl">
+                <div className="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-3 [@media(max-height:500px)]:gap-2 mb-5 [@media(max-height:500px)]:mb-2 w-full max-w-xl">
                   <button
                     type="button"
                     data-testid="btn-play-github"
                     onClick={() => void handlePlayFromGithub()}
                     disabled={busyAction === "github_rom"}
-                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-gradient-to-r from-cyan-400 to-sky-400 hover:from-cyan-300 hover:to-sky-300 text-slate-950 font-bold text-sm sm:text-base shadow-[0_0_30px_rgba(0,229,255,0.42)] transition cursor-pointer"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3.5 [@media(max-height:500px)]:px-4 [@media(max-height:500px)]:py-2 rounded-xl bg-gradient-to-r from-cyan-400 to-sky-400 hover:from-cyan-300 hover:to-sky-300 text-slate-950 font-bold text-sm sm:text-base [@media(max-height:500px)]:text-xs shadow-[0_0_30px_rgba(0,229,255,0.42)] transition cursor-pointer"
                   >
                     <Play className="w-4 h-4 fill-slate-950 shrink-0" />
                     <span>
@@ -1448,7 +1663,7 @@ export default function PsxEmulatorHero() {
                     type="button"
                     data-testid="btn-load-local-rom"
                     onClick={() => fileInputRef.current?.click()}
-                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-slate-200 font-mono text-xs transition cursor-pointer"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-2.5 [@media(max-height:500px)]:py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-slate-200 font-mono text-xs transition cursor-pointer"
                   >
                     <Upload className="w-3.5 h-3.5 text-cyan-400" />
                     Carregar ISO / CHD / Mod Local

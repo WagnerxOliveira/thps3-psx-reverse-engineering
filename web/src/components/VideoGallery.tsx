@@ -116,7 +116,7 @@ export default function VideoGallery() {
                 </div>
                 <div className="p-2.5 rounded-lg bg-white/5 border border-white/5">
                   <dt className="text-slate-500 text-[10px]">SETORES RAW</dt>
-                  <dd className="text-slate-200 mt-0.5">{selected.sector_count.toLocaleString()}</dd>
+                  <dd className="text-slate-200 mt-0.5">{selected.sector_count.toLocaleString("pt-BR")}</dd>
                 </div>
                 <div className="p-2.5 rounded-lg bg-white/5 border border-white/5">
                   <dt className="text-slate-500 text-[10px]">MP4 SIZE</dt>

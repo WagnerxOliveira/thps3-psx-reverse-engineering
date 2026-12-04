@@ -256,6 +256,29 @@ async function idbPutWithBackup(record: IdbSaveRecord): Promise<void> {
   });
 }
 
+function isRecordSyncedForUser(
+  rec: { syncedCloud?: boolean; syncedUid?: string },
+  user: User | null
+): boolean {
+  return Boolean(user && rec.syncedCloud && rec.syncedUid === user.uid);
+}
+
+const slotWriteQueues = new Map<string, Promise<unknown>>();
+
+function withSlotWriteLock<T>(slotId: string, task: () => Promise<T>): Promise<T> {
+  const previous = slotWriteQueues.get(slotId) ?? Promise.resolve();
+  const next = previous.catch(() => undefined).then(task);
+  slotWriteQueues.set(
+    slotId,
+    next.finally(() => {
+      if (slotWriteQueues.get(slotId) === next) {
+        slotWriteQueues.delete(slotId);
+      }
+    })
+  );
+  return next;
+}
+
 async function idbGetVerified(slotId: string): Promise<IdbSaveRecord | null> {
   const db = await openIdb();
   const readFromStore = (storeName: string): Promise<IdbSaveRecord | null> =>
@@ -294,14 +317,21 @@ async function idbGetVerified(slotId: string): Promise<IdbSaveRecord | null> {
     }
   }
 
-  // Automatic self-healing fallback to rotating `states_prev`
+  // Automatic self-healing fallback to rotating `states_prev` + repair primary `states` store!
   const prev = await readFromStore(STORE_PREV);
   if (prev) {
     try {
       validateSavePayload(prev.bytes, prev.kind);
       const actualSha = await sha256Hex(prev.bytes);
       if (!prev.sha256 || actualSha === prev.sha256.toLowerCase()) {
-        return { ...prev, sha256: actualSha };
+        const healed: IdbSaveRecord = { ...prev, sha256: actualSha };
+        await new Promise<void>((resolve) => {
+          const tx = db.transaction(STORE_CURRENT, "readwrite");
+          tx.objectStore(STORE_CURRENT).put(healed);
+          tx.oncomplete = () => resolve();
+          tx.onerror = () => resolve();
+        });
+        return healed;
       }
     } catch {
       // both unreadable
@@ -311,26 +341,31 @@ async function idbGetVerified(slotId: string): Promise<IdbSaveRecord | null> {
   return null;
 }
 
-async function idbListAll(): Promise<IdbSaveRecord[]> {
+async function idbListAllVerified(): Promise<IdbSaveRecord[]> {
   const db = await openIdb();
-  return new Promise((resolve, reject) => {
-    const tx = db.transaction(STORE_CURRENT, "readonly");
-    const req = tx.objectStore(STORE_CURRENT).getAll();
-    req.onsuccess = () => {
-      const rows = (req.result as IdbSaveRecord[]) || [];
-      resolve(
-        rows
-          .filter((r) => r && r.bytes && r.bytes.byteLength > 0)
-          .map((r) => ({
-            ...r,
-            kind: inferKindFromSlot(r.slotId, r.kind),
-            bytes: r.bytes instanceof Uint8Array ? r.bytes : new Uint8Array(r.bytes),
-            updatedAtMs: Number(r.updatedAtMs || Date.parse(r.updatedAtIso || "") || 0),
-          }))
-      );
+  const keys = await new Promise<string[]>((resolve, reject) => {
+    const tx = db.transaction([STORE_CURRENT, STORE_PREV], "readonly");
+    const keySet = new Set<string>();
+    const curKeysReq = tx.objectStore(STORE_CURRENT).getAllKeys();
+    const prevKeysReq = tx.objectStore(STORE_PREV).getAllKeys();
+    curKeysReq.onsuccess = () => {
+      for (const k of curKeysReq.result || []) keySet.add(String(k));
     };
-    req.onerror = () => reject(req.error);
+    prevKeysReq.onsuccess = () => {
+      for (const k of prevKeysReq.result || []) keySet.add(String(k));
+    };
+    tx.oncomplete = () => resolve(Array.from(keySet));
+    tx.onerror = () => reject(tx.error);
   });
+
+  const verified: IdbSaveRecord[] = [];
+  for (const slotId of keys) {
+    const rec = await idbGetVerified(slotId).catch(() => null);
+    if (rec && rec.bytes && rec.bytes.byteLength > 0) {
+      verified.push(rec);
+    }
+  }
+  return verified;
 }
 
 /**
@@ -577,95 +612,101 @@ export async function saveEmulatorState(
   sha256: string;
 }> {
   const kind = inferKindFromSlot(slotId, options?.kind);
-  validateSavePayload(bytes, kind);
+  const inputCopy = new Uint8Array(bytes);
+  validateSavePayload(inputCopy, kind);
 
-  // Protect against overwriting an existing active Memory Card save with a newly formatted empty card
-  if (kind === "srm" && !options?.allowEmptyMemoryCardOverwrite) {
-    const incomingMc = inspectPsxMemoryCard(bytes);
-    if (incomingMc.isFormattedMc && !incomingMc.hasActiveSaves) {
-      const existingLocal = await idbGetVerified(slotId);
-      if (existingLocal && inspectPsxMemoryCard(existingLocal.bytes).hasActiveSaves) {
-        return {
-          syncedCloud: existingLocal.syncedCloud,
-          sizeBytes: existingLocal.sizeBytes,
-          sha256: existingLocal.sha256,
-        };
+  return withSlotWriteLock(slotId, async () => {
+    // Protect against overwriting an existing active Memory Card save with a newly formatted empty card
+    if (kind === "srm" && !options?.allowEmptyMemoryCardOverwrite) {
+      const incomingMc = inspectPsxMemoryCard(inputCopy);
+      if (incomingMc.isFormattedMc && !incomingMc.hasActiveSaves) {
+        const existingLocal = await idbGetVerified(slotId);
+        if (existingLocal && inspectPsxMemoryCard(existingLocal.bytes).hasActiveSaves) {
+          return {
+            syncedCloud: isRecordSyncedForUser(existingLocal, user),
+            sizeBytes: existingLocal.sizeBytes,
+            sha256: existingLocal.sha256,
+          };
+        }
       }
     }
-  }
 
-  const digest = await sha256Hex(bytes);
-  const nowMs = Date.now();
-  const nowIso = new Date(nowMs).toISOString();
-  const cleanThumb = sanitizeThumbnailUrl(options?.thumbnailUrl);
+    const digest = await sha256Hex(inputCopy);
+    const nowMs = Date.now();
+    const nowIso = new Date(nowMs).toISOString();
+    const cleanThumb = sanitizeThumbnailUrl(options?.thumbnailUrl);
 
-  // 1. Always write to local IndexedDB (with automatic `prev` rotation) first
-  await idbPutWithBackup({
-    slotId,
-    kind,
-    label,
-    bytes: new Uint8Array(bytes),
-    sizeBytes: bytes.byteLength,
-    sha256: digest,
-    updatedAtIso: nowIso,
-    updatedAtMs: nowMs,
-    syncedCloud: false,
-    syncedUid: user?.uid,
-    thumbnailUrl: cleanThumb,
-  });
-
-  if (!user) {
-    return { syncedCloud: false, sizeBytes: bytes.byteLength, sha256: digest };
-  }
-
-  const { db } = getFirebaseClients();
-  if (!db) {
-    return { syncedCloud: false, sizeBytes: bytes.byteLength, sha256: digest };
-  }
-
-  // 2. Compress with Gzip + commit verified binary chunks atomically to Cloud Firestore
-  try {
-    const cloudRes = await uploadBinaryChunksToFirestore({
-      slotId,
-      kind,
-      label,
-      rawBytes: bytes,
-      rawSha256: digest,
-      user,
-      updatedAtMs: nowMs,
-      thumbnailUrl: cleanThumb,
-    });
-
-    // Update local record to mark confirmed cloud sync
+    // 1. Always write to local IndexedDB (with automatic `prev` rotation) first
     await idbPutWithBackup({
       slotId,
       kind,
       label,
-      bytes: new Uint8Array(bytes),
-      sizeBytes: bytes.byteLength,
+      bytes: new Uint8Array(inputCopy),
+      sizeBytes: inputCopy.byteLength,
       sha256: digest,
       updatedAtIso: nowIso,
       updatedAtMs: nowMs,
-      syncedCloud: true,
-      syncedUid: user.uid,
+      syncedCloud: false,
+      syncedUid: user?.uid,
       thumbnailUrl: cleanThumb,
     });
 
-    return {
-      syncedCloud: true,
-      sizeBytes: bytes.byteLength,
-      compressedSizeBytes: cloudRes.compressedSizeBytes,
-      chunkCount: cloudRes.chunkCount,
-      sha256: digest,
-    };
-  } catch (err) {
-    console.warn(`Falha ao sincronizar binário do slot ${slotId} na nuvem Firebase (mantido seguro localmente):`, err);
-    return {
-      syncedCloud: false,
-      sizeBytes: bytes.byteLength,
-      sha256: digest,
-    };
-  }
+    if (!user) {
+      return { syncedCloud: false, sizeBytes: inputCopy.byteLength, sha256: digest };
+    }
+
+    const { db } = getFirebaseClients();
+    if (!db) {
+      return { syncedCloud: false, sizeBytes: inputCopy.byteLength, sha256: digest };
+    }
+
+    // 2. Compress with Gzip + commit verified binary chunks atomically to Cloud Firestore
+    try {
+      const cloudRes = await uploadBinaryChunksToFirestore({
+        slotId,
+        kind,
+        label,
+        rawBytes: inputCopy,
+        rawSha256: digest,
+        user,
+        updatedAtMs: nowMs,
+        thumbnailUrl: cleanThumb,
+      });
+
+      // Update local record to mark confirmed cloud sync scoped strictly to `user.uid`
+      await idbPutWithBackup({
+        slotId,
+        kind,
+        label,
+        bytes: new Uint8Array(inputCopy),
+        sizeBytes: inputCopy.byteLength,
+        sha256: digest,
+        updatedAtIso: nowIso,
+        updatedAtMs: nowMs,
+        syncedCloud: true,
+        syncedUid: user.uid,
+        thumbnailUrl: cleanThumb,
+      });
+
+      return {
+        syncedCloud: true,
+        sizeBytes: inputCopy.byteLength,
+        compressedSizeBytes: cloudRes.compressedSizeBytes,
+        chunkCount: cloudRes.chunkCount,
+        sha256: digest,
+      };
+    } catch (err) {
+      console.warn(
+        `Falha ao sincronizar binário do slot ${slotId} na nuvem Firebase (mantido seguro localmente):`,
+        err
+      );
+      return {
+        syncedCloud: false,
+        sizeBytes: inputCopy.byteLength,
+        sha256: digest,
+      };
+    }
+  });
 }
 
 /**
@@ -812,7 +853,7 @@ export async function loadEmulatorState(
  * Lists unified save slots merging Local IndexedDB + Cloud Firestore metadata for the Vault Drawer UI.
  */
 export async function listUnifiedSaveVault(user: User | null): Promise<SaveSlotMeta[]> {
-  const localRows = await idbListAll().catch(() => [] as IdbSaveRecord[]);
+  const localRows = await idbListAllVerified().catch(() => [] as IdbSaveRecord[]);
   const bySlot = new Map<string, SaveSlotMeta>();
 
   for (const row of localRows) {
@@ -824,7 +865,7 @@ export async function listUnifiedSaveVault(user: User | null): Promise<SaveSlotM
       sizeBytes: row.sizeBytes,
       updatedAtIso: row.updatedAtIso,
       updatedAtMs: row.updatedAtMs,
-      source: row.syncedCloud ? "synced" : "local",
+      source: isRecordSyncedForUser(row, user) ? "synced" : "local",
       sha256: row.sha256,
       thumbnailUrl: row.thumbnailUrl,
       mcInfo,
@@ -906,22 +947,67 @@ export interface SaveMigrationSnapshot {
   records: IdbSaveRecord[];
 }
 
-export async function captureSavesSnapshotForMigration(): Promise<SaveMigrationSnapshot> {
-  const records = await idbListAll().catch(() => [] as IdbSaveRecord[]);
-  return {
-    records: records.map((r) => ({
+export async function captureSavesSnapshotForMigration(
+  previousUser?: User | null
+): Promise<SaveMigrationSnapshot> {
+  const localRecords = await idbListAllVerified().catch(() => [] as IdbSaveRecord[]);
+  const bySlot = new Map<string, IdbSaveRecord>();
+
+  for (const r of localRecords) {
+    bySlot.set(r.slotId, {
       ...r,
       bytes: new Uint8Array(r.bytes),
-    })),
+    });
+  }
+
+  // Also include any verified Cloud Firestore saves owned by `previousUser` that may be newer or absent locally
+  if (previousUser) {
+    const { db } = getFirebaseClients();
+    if (db) {
+      try {
+        const snap = await getDocs(collection(db, "users", previousUser.uid, "saves"));
+        for (const d of snap.docs) {
+          const slotId = String(d.data().slotId || d.id);
+          const local = bySlot.get(slotId);
+          const serverMs = d.data().updatedAt?.toMillis ? Number(d.data().updatedAt.toMillis()) : 0;
+          const clientMs = typeof d.data().clientUpdatedAtMs === "number" ? d.data().clientUpdatedAtMs : 0;
+          const cloudMs = Math.max(serverMs, clientMs) || 0;
+          if (!local || cloudMs > local.updatedAtMs) {
+            const downloaded = await downloadVerifiedSaveFromCloud(slotId, previousUser).catch(() => null);
+            if (downloaded) {
+              bySlot.set(slotId, {
+                slotId,
+                kind: downloaded.kind,
+                label: downloaded.label,
+                bytes: new Uint8Array(downloaded.bytes),
+                sizeBytes: downloaded.bytes.byteLength,
+                sha256: downloaded.sha256,
+                updatedAtIso: downloaded.updatedAtIso,
+                updatedAtMs: downloaded.updatedAtMs,
+                syncedCloud: false,
+                thumbnailUrl: downloaded.thumbnailUrl,
+              });
+            }
+          }
+        }
+      } catch {
+        // Ignore offline / permission errors during pre-switch cloud read
+      }
+    }
+  }
+
+  return {
+    records: Array.from(bySlot.values()),
   };
 }
 
 export async function mergeSnapshotIntoAccount(
-  snapshot: SaveMigrationSnapshot,
+  snapshot: SaveMigrationSnapshot | undefined,
   targetUser: User
 ): Promise<number> {
+  const effectiveSnapshot = snapshot ?? (await captureSavesSnapshotForMigration());
   let migratedCount = 0;
-  for (const rec of snapshot.records) {
+  for (const rec of effectiveSnapshot.records) {
     try {
       const existingTargetCloud = await downloadVerifiedSaveFromCloud(rec.slotId, targetUser).catch(() => null);
       if (existingTargetCloud) {
@@ -948,6 +1034,17 @@ export async function mergeSnapshotIntoAccount(
     }
   }
   return migratedCount;
+}
+
+/**
+ * Uploads any purely local (`!isRecordSyncedForUser`) saves into the authenticated user's Cloud Firestore
+ * without overwriting newer cloud saves.
+ */
+export async function syncUnsyncedLocalSavesToUser(user: User): Promise<number> {
+  const localRecords = await idbListAllVerified().catch(() => [] as IdbSaveRecord[]);
+  const unsynced = localRecords.filter((r) => !isRecordSyncedForUser(r, user));
+  if (unsynced.length === 0) return 0;
+  return mergeSnapshotIntoAccount({ records: unsynced }, user);
 }
 
 /**

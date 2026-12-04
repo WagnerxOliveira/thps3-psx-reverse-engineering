@@ -244,6 +244,12 @@ async function runSuite() {
           updatedAt: serverTimestamp(),
         })
       );
+      await assertFails(
+        updateDoc(doc(db, "users/alice_google_uid/saves/slot_quick"), {
+          kind: "srm",
+          updatedAt: serverTimestamp(),
+        })
+      );
     });
 
     await check("9. Path traversal, cross-UID storagePath, invalid SHA-256, & SVG XSS thumbnail are DENIED", async () => {

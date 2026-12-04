@@ -381,16 +381,84 @@ async function readVerifiedPartialChunk(
   }
 
   try {
-    const row = await idbGetRecord<{ key: string; bytes: ArrayBuffer | Uint8Array; sha256: string }>(
-      STORE_CHUNKS,
-      idbPartKey(manifestSha, chunk.index)
-    );
-    if (row && row.bytes) {
-      const u8 = row.bytes instanceof Uint8Array ? row.bytes : new Uint8Array(row.bytes);
-      if (u8.byteLength === chunk.sizeBytes) {
-        const sha = await sha256HexBuffer(u8);
+    const row = await idbGetRecord<{
+      key: string;
+      blob?: Blob;
+      bytes?: ArrayBuffer | Uint8Array;
+      sha256: string;
+    }>(STORE_CHUNKS, idbPartKey(manifestSha, chunk.index));
+    if (row) {
+      if (row.blob && row.blob.size === chunk.sizeBytes) {
+        const ab = await row.blob.arrayBuffer();
+        const sha = await sha256HexBuffer(ab);
         if (sha === chunk.sha256.toLowerCase()) {
-          return u8;
+          return new Uint8Array(ab);
+        }
+      } else if (row.bytes) {
+        const u8 = row.bytes instanceof Uint8Array ? row.bytes : new Uint8Array(row.bytes);
+        if (u8.byteLength === chunk.sizeBytes) {
+          const sha = await sha256HexBuffer(u8);
+          if (sha === chunk.sha256.toLowerCase()) {
+            return u8;
+          }
+        }
+      }
+    }
+  } catch {
+    // ignore
+  }
+
+  return null;
+}
+
+async function readVerifiedPartialChunkDiskBlob(
+  opfs: FileSystemDirectoryHandle | null,
+  manifestSha: string,
+  chunk: RomChunkMeta,
+  hasher: IncrementalSha256
+): Promise<Blob | null> {
+  if (opfs) {
+    try {
+      const fh = await opfs.getFileHandle(opfsPartName(manifestSha, chunk.index), { create: false });
+      const f = await fh.getFile();
+      if (f.size === chunk.sizeBytes) {
+        const buf = await f.arrayBuffer();
+        const sha = await sha256HexBuffer(buf);
+        if (sha === chunk.sha256.toLowerCase()) {
+          hasher.update(new Uint8Array(buf));
+          return f;
+        }
+      }
+    } catch {
+      // fallback to IDB
+    }
+  }
+
+  try {
+    const row = await idbGetRecord<{
+      key: string;
+      blob?: Blob;
+      bytes?: ArrayBuffer | Uint8Array;
+      sha256: string;
+    }>(STORE_CHUNKS, idbPartKey(manifestSha, chunk.index));
+    if (row) {
+      if (row.blob && row.blob.size === chunk.sizeBytes) {
+        const buf = await row.blob.arrayBuffer();
+        const sha = await sha256HexBuffer(buf);
+        if (sha === chunk.sha256.toLowerCase()) {
+          hasher.update(new Uint8Array(buf));
+          return row.blob;
+        }
+      } else if (row.bytes) {
+        const u8 = row.bytes instanceof Uint8Array ? row.bytes : new Uint8Array(row.bytes);
+        if (u8.byteLength === chunk.sizeBytes) {
+          const sha = await sha256HexBuffer(u8);
+          if (sha === chunk.sha256.toLowerCase()) {
+            hasher.update(u8);
+            const copy = new ArrayBuffer(u8.byteLength);
+            new Uint8Array(copy).set(u8);
+            return new Blob([copy], { type: "application/octet-stream" });
+          }
         }
       }
     }
@@ -420,11 +488,13 @@ async function writeVerifiedPartialChunk(
       // Fallback to IDB chunk store
     }
   }
+  const copy = new ArrayBuffer(bytes.byteLength);
+  new Uint8Array(copy).set(bytes);
   await idbPutRecord(STORE_CHUNKS, {
     key: idbPartKey(manifestSha, chunk.index),
     sha256: chunk.sha256.toLowerCase(),
     sizeBytes: chunk.sizeBytes,
-    bytes,
+    blob: new Blob([copy], { type: "application/octet-stream" }),
   });
 }
 
@@ -518,6 +588,8 @@ function getCandidateManifestUrls(primaryUrl: string): string[] {
   const urls = [primaryUrl];
   if (primaryUrl === DEFAULT_GITHUB_ROM_MANIFEST_URL) {
     urls.push(FALLBACK_GITHUB_PAGES_MANIFEST_URL);
+  } else if (primaryUrl === FALLBACK_GITHUB_PAGES_MANIFEST_URL) {
+    urls.push(DEFAULT_GITHUB_ROM_MANIFEST_URL);
   }
   return urls;
 }
@@ -909,14 +981,16 @@ export async function loadOrStreamGithubRom(options?: {
     const fallbackHasher = new IncrementalSha256();
     const blobParts: Blob[] = [];
     for (const chunk of sortedChunks) {
-      const partBytes = await readVerifiedPartialChunk(opfs, manifest.sha256, chunk);
-      if (!partBytes) {
+      const partBlob = await readVerifiedPartialChunkDiskBlob(
+        opfs,
+        manifest.sha256,
+        chunk,
+        fallbackHasher
+      );
+      if (!partBlob) {
         throw new Error(`Parte ${chunk.fileName} ausente durante montagem IndexedDB.`);
       }
-      fallbackHasher.update(partBytes);
-      const copy = new ArrayBuffer(partBytes.byteLength);
-      new Uint8Array(copy).set(partBytes);
-      blobParts.push(new Blob([copy]));
+      blobParts.push(partBlob);
     }
     const globalSha = fallbackHasher.digestHex();
     if (globalSha !== manifest.sha256.toLowerCase()) {
@@ -931,7 +1005,9 @@ export async function loadOrStreamGithubRom(options?: {
       blob: fullBlob,
       savedAtIso: new Date().toISOString(),
     });
-    finalFile = new File([fullBlob], manifest.fileName, { type: "application/octet-stream" });
+    const persisted = await readCompleteCachedRom(manifest);
+    finalFile =
+      persisted?.file ?? new File([fullBlob], manifest.fileName, { type: "application/octet-stream" });
     finalBackend = "idb";
   }
 

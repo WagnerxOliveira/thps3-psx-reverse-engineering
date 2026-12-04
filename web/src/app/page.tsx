@@ -32,7 +32,7 @@ export default function HomePage() {
     <div className="min-h-dvh flex flex-col">
       {/* STICKY GLASSMORPHIC TOP NAVIGATION */}
       <header className="sticky top-0 z-30 bg-[#07090f]/85 backdrop-blur-md border-b border-white/10">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-4">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 h-14 [@media(max-height:500px)]:h-10 flex items-center justify-between gap-4">
           <a href="#play" className="flex items-center gap-2 font-mono font-bold text-sm text-white shrink-0">
             <Disc className="w-5 h-5 text-cyan-400 animate-[spin_14s_linear_infinite]" />
             <span>THPS3<span className="text-cyan-400">_RE</span></span>

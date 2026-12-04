@@ -336,7 +336,7 @@ service cloud.firestore {
                        resource != null &&
                        uidNotModified() &&
                        isValidSaveSlot(request.resource.data, uid, slotId) &&
-                       areImmutableFieldsUnchanged(['slotId']) &&
+                       areImmutableFieldsUnchanged(['slotId', 'kind']) &&
                        (request.resource.data.updatedAt == request.time ||
                         request.resource.data.updatedAt == resource.data.updatedAt);
 
@@ -381,6 +381,7 @@ service cloud.firestore {
 
       allow update: if isOwner(uid) &&
                        docId == 'emulator' &&
+                       resource != null &&
                        uidNotModified() &&
                        isValidEmulatorPreferences(request.resource.data, uid) &&
                        (request.resource.data.updatedAt == request.time ||
