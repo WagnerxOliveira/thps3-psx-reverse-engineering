@@ -4,52 +4,58 @@ rules_version = '2';
 // Assumed Data Model
 // ===============================================================
 //
-// This security rules file assumes the following data structures for the
-// Tony Hawk's Pro Skater 3 (PS1) Reverse Engineering & Browser Emulator web app:
+// This security rules file defines access control and strict schema validation
+// for the Tony Hawk's Pro Skater 3 (PS1 — SLUS-01419) Browser Emulator & Vault:
 //
 // Architectural Assumption (Parent Document):
 //   - `users/{uid}` is a logical namespace root for owner-isolated subcollections
-//     (`saves` and `preferences`). No `users/{uid}` profile document is required
-//     or client-writable (denied by default to prevent PII exposure).
+//     (`saves` and `preferences`). Works identically for silent Firebase Anonymous
+//     Auth sessions and permanent linked Google Auth accounts (`request.auth.uid == uid`).
+//     Direct reads/writes on `users/{uid}` are denied by default to prevent PII leaks.
 //
 // 1. Collection: users/{uid}/saves/{slotId}
-//    Document ID: slotId matching ^[a-z0-9_-]{1,40}$ (e.g., "slot_quick", "slot_1")
+//    Document ID: slotId matching ^[a-z0-9_-]{1,40}$
+//      (e.g. "slot_srm_card1", "slot_quick", "slot_auto", "slot_1", "slot_2", "slot_3")
 //    Access: Authenticated owner only (request.auth.uid == uid) for read/create/update/delete
 //    Fields:
-//      - slotId: string (required, immutable, must equal {slotId}) - Save slot identifier
-//      - label: string (required, 1..80 chars, non-blank, single-line) - Display label
-//      - storagePath: string (required, 1..240 chars, exact 4-segment path
-//          "users/{uid}/savestates/{fileName}" where fileName matches
-//          ^[a-zA-Z0-9._-]{1,80}$ with no "." / ".." traversal; aligns with storage.rules)
-//      - sizeBytes: int (required, 1..10485760) - Binary save size in bytes (max 10 MiB)
+//      - slotId: string (required, immutable, must equal {slotId})
+//      - kind: string (required, enum: 'srm' | 'state')
+//      - label: string (required, 1..80 chars, non-blank, single-line)
+//      - storageBackend: string (required, enum: 'firestore_chunks' | 'firebase_storage')
+//      - storagePath: string (required, 1..240 chars, exact 4-segment scoped path
+//          "users/{uid}/savestates/{fileName}", no "." or ".." traversal)
+//      - rawSizeBytes: int (required, 1..10485760 — max 10 MiB uncompressed)
+//      - sizeBytes: int (required, 1..10485760, must equal rawSizeBytes)
+//      - compressedSizeBytes: int (required when storageBackend == 'firestore_chunks', 1..6000000)
+//      - chunkCount: int (required when storageBackend == 'firestore_chunks', 1..8)
+//      - rawSha256: string (required, 64 hex chars ^[a-fA-F0-9]{64}$)
+//      - compressedSha256: string (required when storageBackend == 'firestore_chunks', 64 hex chars)
+//      - sha256: string (optional; if present, 64 hex chars matching rawSha256)
 //      - emulatorCore: string (required, enum: 'pcsx_rearmed' | 'mednafen_psx' | 'psx')
-//      - updatedAt: timestamp (required; serverTimestamp() == request.time on create,
-//          request.time or unchanged resource.data.updatedAt on update)
-//      - sha256: string (optional; if present, 64 hex chars ^[a-fA-F0-9]{64}$)
-//      - thumbnailUrl: string (optional; if present, 1..150000 chars, either
-//          https:// URL without whitespace or raster base64 data URI
-//          data:image/(png|jpeg|jpg|webp);base64,...)
+//      - clientUpdatedAtMs: int (optional; if present, 1..9999999999999)
+//      - updatedAt: timestamp (required; request.time on create, request.time or unchanged on update)
+//      - thumbnailUrl: string (optional; 1..150000 chars, HTTPS URL or raster base64 data URI)
 //
-// 2. Collection: users/{uid}/preferences/{docId}
+// 2. Subcollection: users/{uid}/saves/{slotId}/chunks/{chunkId}
+//    Document ID: chunkId restricted strictly to valid indices '0'..'7' (^[0-7]$)
+//    Access: Authenticated owner only (request.auth.uid == uid); create/update require parent
+//            save document to exist or be atomically written in the same batch (`getAfter`).
+//    Fields:
+//      - index: int (required, immutable, 0..7, string(index) == {chunkId})
+//      - slotId: string (required, immutable, must equal {slotId})
+//      - data: bytes (required, 1..750000 bytes — Gzipped binary slice)
+//      - sizeBytes: int (required, 1..750000, must equal data.size())
+//      - sha256: string (required, 64 hex chars ^[a-fA-F0-9]{64}$)
+//      - updatedAt: timestamp (required; request.time on create, request.time or unchanged on update)
+//
+// 3. Collection: users/{uid}/preferences/{docId}
 //    Document ID: strictly 'emulator'
 //    Access: Authenticated owner only (request.auth.uid == uid && docId == 'emulator')
-//    Fields:
-//      - hudOpacity: number (required, 0.1..1.0 inclusive; rejects NaN/Infinity)
-//      - lockOrientation: bool (required) - Lock mobile/touch screen orientation
-//      - autoRotate: bool (required) - Auto-rotate viewport flag
-//      - driveBackupEnabled: bool (required) - Google Drive backup sync preference
-//      - privateRomPath: string (optional; if present, <= 300 chars, no "..", no leading "/",
-//          no backslashes or CR/LF; if prefixed with "private_vault/" or "users/", must
-//          scope segment 2 to {uid})
-//      - updatedAt: timestamp (required; serverTimestamp() == request.time on create,
-//          request.time or unchanged resource.data.updatedAt on update)
 //
-// 3. Collection: public_catalog/{docId}
-//    Document ID: public reverse-engineering catalog document key
-//    Access: Public read-only (explicitly requested; contains zero PII or user data).
-//            All client writes denied (Admin SDK / Firebase CLI only).
+// 4. Collection: public_catalog/{docId}
+//    Access: Public read-only reverse-engineering metadata (zero PII). Client writes denied.
 //
-// 4. All other paths (/{document=**}):
+// 5. All other paths (/{document=**}):
 //    Access: Default deny (read, write: false).
 //
 // ===============================================================
@@ -61,7 +67,7 @@ service cloud.firestore {
     // Core Helper Functions
     // ===============================================================
 
-    // Check if the request comes from an authenticated Firebase Auth user
+    // Check if the request comes from an authenticated Firebase Auth user (Anonymous or Google)
     function isAuthenticated() {
       return request.auth != null;
     }
@@ -102,9 +108,14 @@ service cloud.firestore {
     // Field & Scoping Validators
     // ===============================================================
 
-    // Validate save slot document ID format (e.g., "slot_quick", "slot_1")
+    // Validate save slot document ID format (e.g., "slot_srm_card1", "slot_quick", "slot_1")
     function isValidSlotId(slotId) {
       return slotId is string && slotId.matches('^[a-z0-9_-]{1,40}$');
+    }
+
+    // Validate binary chunk document ID strictly in '0'..'7'
+    function isValidChunkId(chunkId) {
+      return chunkId is string && chunkId.matches('^[0-7]$');
     }
 
     // Validate exact 4-segment save state path segments under users/{uid}/savestates/{fileName}
@@ -127,7 +138,7 @@ service cloud.firestore {
              isScopedSavePathSegments(path.split('/'), uid);
     }
 
-    // Validate optional SHA-256 hex digest
+    // Validate SHA-256 hex digest (strictly 64 hex chars)
     function isValidSha256(hash) {
       return hash is string &&
              hash.size() == 64 &&
@@ -164,6 +175,12 @@ service cloud.firestore {
              isScopedPrivateRomSegments(path.split('/'), uid);
     }
 
+    // Ensure chunk writes cannot create orphaned subcollection docs without a valid parent save slot
+    function parentSaveExistsOrInBatch(uid, slotId) {
+      return exists(/databases/$(database)/documents/users/$(uid)/saves/$(slotId)) ||
+             getAfter(/databases/$(database)/documents/users/$(uid)/saves/$(slotId)) != null;
+    }
+
     // ===============================================================
     // Domain Validators (MANDATORY: invoked on BOTH create and update)
     // ===============================================================
@@ -172,38 +189,108 @@ service cloud.firestore {
       return isValidSlotId(slotId) &&
              hasOnlyAllowedFields([
                'slotId',
+               'kind',
                'label',
+               'storageBackend',
                'storagePath',
+               'rawSizeBytes',
                'sizeBytes',
-               'emulatorCore',
+               'compressedSizeBytes',
+               'chunkCount',
+               'rawSha256',
+               'compressedSha256',
                'sha256',
+               'emulatorCore',
+               'clientUpdatedAtMs',
                'updatedAt',
                'thumbnailUrl'
              ]) &&
              hasRequiredFields([
                'slotId',
+               'kind',
                'label',
+               'storageBackend',
                'storagePath',
+               'rawSizeBytes',
                'sizeBytes',
+               'rawSha256',
                'emulatorCore',
                'updatedAt'
              ]) &&
              data.slotId is string &&
              data.slotId == slotId &&
+             data.kind is string &&
+             data.kind in ['srm', 'state'] &&
              data.label is string &&
              data.label.size() >= 1 &&
              data.label.size() <= 80 &&
              data.label.trim().size() >= 1 &&
              data.label.matches('^[^\\r\\n]+$') &&
+             data.storageBackend is string &&
+             data.storageBackend in ['firestore_chunks', 'firebase_storage'] &&
              isValidSaveStoragePath(data.storagePath, uid) &&
+             data.rawSizeBytes is int &&
+             data.rawSizeBytes > 0 &&
+             data.rawSizeBytes <= 10485760 &&
              data.sizeBytes is int &&
-             data.sizeBytes > 0 &&
-             data.sizeBytes <= 10485760 &&
+             data.sizeBytes == data.rawSizeBytes &&
+             isValidSha256(data.rawSha256) &&
+             (!('sha256' in data) || (isValidSha256(data.sha256) && data.sha256 == data.rawSha256)) &&
+             (data.storageBackend != 'firestore_chunks' || (
+               ('compressedSizeBytes' in data) &&
+               data.compressedSizeBytes is int &&
+               data.compressedSizeBytes > 0 &&
+               data.compressedSizeBytes <= 6000000 &&
+               ('chunkCount' in data) &&
+               data.chunkCount is int &&
+               data.chunkCount >= 1 &&
+               data.chunkCount <= 8 &&
+               ('compressedSha256' in data) &&
+               isValidSha256(data.compressedSha256)
+             )) &&
              data.emulatorCore is string &&
              data.emulatorCore in ['pcsx_rearmed', 'mednafen_psx', 'psx'] &&
+             (!('clientUpdatedAtMs' in data) || (
+               data.clientUpdatedAtMs is int &&
+               data.clientUpdatedAtMs > 0 &&
+               data.clientUpdatedAtMs <= 9999999999999
+             )) &&
              data.updatedAt is timestamp &&
-             (!('sha256' in data) || isValidSha256(data.sha256)) &&
              (!('thumbnailUrl' in data) || isValidThumbnailUrl(data.thumbnailUrl));
+    }
+
+    function isValidSaveChunk(data, slotId, chunkId) {
+      return isValidSlotId(slotId) &&
+             isValidChunkId(chunkId) &&
+             hasOnlyAllowedFields([
+               'index',
+               'slotId',
+               'data',
+               'sizeBytes',
+               'sha256',
+               'updatedAt'
+             ]) &&
+             hasRequiredFields([
+               'index',
+               'slotId',
+               'data',
+               'sizeBytes',
+               'sha256',
+               'updatedAt'
+             ]) &&
+             data.index is int &&
+             data.index >= 0 &&
+             data.index <= 7 &&
+             string(data.index) == chunkId &&
+             data.slotId is string &&
+             data.slotId == slotId &&
+             data.data is bytes &&
+             data.data.size() >= 1 &&
+             data.data.size() <= 750000 &&
+             data.sizeBytes is int &&
+             data.sizeBytes == data.data.size() &&
+             isValidSha256(data.sha256) &&
+             data.updatedAt is timestamp;
     }
 
     function isValidEmulatorPreferences(data, uid) {
@@ -236,9 +323,8 @@ service cloud.firestore {
     // Collection Rules
     // ===============================================================
 
-    // Per-user PS1 emulator save state metadata (strictly owner-isolated)
+    // Per-user PS1 emulator save metadata & Gzipped binary chunk subcollection (strictly owner-isolated)
     match /users/{uid}/saves/{slotId} {
-      // Allow single-doc get and owner collection queries (e.g., orderBy('updatedAt', 'desc'))
       allow read: if isOwner(uid);
 
       allow create: if isOwner(uid) &&
@@ -247,6 +333,7 @@ service cloud.firestore {
                        request.resource.data.updatedAt == request.time;
 
       allow update: if isOwner(uid) &&
+                       resource != null &&
                        uidNotModified() &&
                        isValidSaveSlot(request.resource.data, uid, slotId) &&
                        areImmutableFieldsUnchanged(['slotId']) &&
@@ -254,6 +341,32 @@ service cloud.firestore {
                         request.resource.data.updatedAt == resource.data.updatedAt);
 
       allow delete: if isOwner(uid);
+
+      // Binary Gzip chunks (max 750 KB per doc, indices 0..7)
+      match /chunks/{chunkId} {
+        allow read: if isOwner(uid) &&
+                       isValidSlotId(slotId) &&
+                       isValidChunkId(chunkId);
+
+        allow create: if isOwner(uid) &&
+                         uidUnchanged() &&
+                         parentSaveExistsOrInBatch(uid, slotId) &&
+                         isValidSaveChunk(request.resource.data, slotId, chunkId) &&
+                         request.resource.data.updatedAt == request.time;
+
+        allow update: if isOwner(uid) &&
+                         resource != null &&
+                         uidNotModified() &&
+                         parentSaveExistsOrInBatch(uid, slotId) &&
+                         isValidSaveChunk(request.resource.data, slotId, chunkId) &&
+                         areImmutableFieldsUnchanged(['slotId', 'index']) &&
+                         (request.resource.data.updatedAt == request.time ||
+                          request.resource.data.updatedAt == resource.data.updatedAt);
+
+        allow delete: if isOwner(uid) &&
+                         isValidSlotId(slotId) &&
+                         isValidChunkId(chunkId);
+      }
     }
 
     // Per-user emulator UI & backup preferences (strictly owner-isolated, fixed 'emulator' doc)
